@@ -6,7 +6,7 @@ podcast_title: Dwarkesh Podcast
 url: "https://pocketcasts.com/podcast/dwarkesh-podcast/6d554750-84ac-0138-ee2b-0acc26574db2/ai-researchers-debate-what-we-should-do-next-daniel-kokotajlo-and-ege-erdil/fe54d6e2-76a1-42f9-b636-137b472aa8ef"
 audio_url: "https://pocketcasts.com/podcast/dwarkesh-podcast/6d554750-84ac-0138-ee2b-0acc26574db2/ai-researchers-debate-what-we-should-do-next-daniel-kokotajlo-and-ege-erdil/fe54d6e2-76a1-42f9-b636-137b472aa8ef"
 feed_guid: null
-feed_url: "https://apple.dwarkesh-podcast.workers.dev/feed.rss"
+feed_url: null
 published_at: null
 published_local_date: null
 played_date: 2026-11-27
@@ -14,8 +14,8 @@ played_at: "2026-11-27T12:00:00Z"
 play_count: 1
 duration_seconds: 3000
 source: pocketcasts-history-browser
-played_label: Yesterday
-history_order: 1
+played_label: November 27
+history_order: 2
 played_at_precision: date-from-history-label
 progress_percent: null
 listened_seconds: null
