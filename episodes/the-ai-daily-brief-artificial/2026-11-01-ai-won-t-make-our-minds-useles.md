@@ -15,7 +15,7 @@ play_count: 1
 duration_seconds: 1560
 source: pocketcasts-history-browser
 played_label: November 1
-history_order: 38
+history_order: 42
 played_at_precision: date-from-history-label
 progress_percent: null
 listened_seconds: null
@@ -30,8 +30,8 @@ summary_status: ready
 item_status: ready
 wealth_eligible: false
 summary_model: Qwen3.8-Flash-Next-UD-Q4_K_XL
-tagging_model: failed
-proposed_tags: []
+tagging_model: kev-latest
+proposed_tags: [.research.json, research/*.md, primary-source-video, "system:cognitive"]
 proposed_entities: []
 status: new
 routed_to: null
@@ -39,9 +39,9 @@ routed_to: null
 
 ## Summary
 
-Venkatesh Rao’s essay “cognitive mercantilism,” discussed on The AI Daily Brief, argues that AI panic mirrors 17th-century mercantilism: intelligence is treated as scarce bullion to be hoarded by elites, ordinary people are distrusted, supply-side control of brains/IP/AI dominates, and most people are assumed to be intellectually useless if automated. Rao uses Joyce Appleby’s The Relentless Revolution and 400 years of economic history to compare capitalism’s emergence to AI’s transition: early modern Britain escaped zero-sum thinking when wealth was seen as creatable, agricultural productivity freed most people from farming, and new consumer desires for tobacco, tea, sugar, and Indian cottons raised voluntary work from about 250 to 300 days per year. The host connects this to demand elasticity—price, access, complexity, continuity, personalization, and relational—and to the “infinite backlog” idea, while sponsor segments mention Robots and Pencils, CData, Granola, and Blitzcy. The episode also contrasts AI Malthusian fears that intelligence will outrun human absorption with a cognitive-capitalist view of almost limitless demand, claiming AI may create a “cognitive industrious revolution” in which abundant intelligence expands demand, makes previously impossible projects feasible, and shifts politics from preserving cognitive jobs to securing fair access to intelligence, rather than producing “useless minds.”
+Venkatesh Rao’s essay “cognitive mercantilism,” discussed by host NLW in The AI Daily Brief, frames AI anxiety through 400 years of economic history and Joyce Appleby’s The Relentless Revolution, arguing that fears of abundant intelligence mirror mercantilist beliefs that wealth was finite, ordinary people needed elite control, supply mattered more than demand, and most people were fit only for subsistence work. The episode maps those beliefs onto AI: hoarding talent, intellectual property, and model capability; treating less-skilled people as cognitively untrustworthy; focusing on controlling intelligence production; and imagining billions of “useless minds” if cognitive work is automated. It cites Appleby’s account of early modern England, where agricultural productivity reduced the farming share of population and consumer goods such as tobacco, tea, sugar, and Indian cottons helped raise annual work from about 250 to 300 days voluntarily, creating a virtuous cycle of demand, surplus, and productivity. The host adds his earlier “new jobs AI will create” framework, emphasizing demand elasticity across price, access, complexity, continuity, personalization, and relational dimensions, and contrasts “AI Malthusianism” — fear that intelligence supply will outrun human absorption — with a “cognitive capitalist” view in which abundant intelligence expands desire, voluntary cognitive effort, and new political demands for fair access to intelligence, potentially moving from 80% subsistence cognition to 95% people satisfying previously unfulfillable cognitive demands.
 
-Actionable takeaways: treat AI adoption as a demand-side experiment, not just automation; map tasks where AI lowers price, access, complexity, continuity, personalization, or relational barriers, then test whether those changes unlock new projects, customers, or learning rather than only cutting labor. For personal work, decide which parts of the “infinite backlog” to automate and which to keep as human judgment, and set explicit stopping rules to avoid the transcript’s “can’t sleep because I want to build one more thing” pattern; monitor sleep, stress, and compulsive productivity as health risks. Research leads include Appleby’s The Relentless Revolution, Rao’s “cognitive mercantilism,” demand-elasticity frameworks, and the analogy between agricultural labor liberation and cognitive labor liberation. Follow-up questions: Which intelligence products would ordinary people consume if they could command them? Which institutions gate access to AI? How should access, training, IP, open weights, and safety be governed so abundance does not become elite hoarding? What metrics show cognitive abundance—new projects, learning, creative output, well-being—rather than only output volume?
+For the user, the actionable takeaway is to evaluate AI less as a replacement for human thought and more as a demand-side lever: ask which projects, questions, services, or creative pursuits were previously blocked by cost, access, complexity, discontinuity, lack of personalization, or weak trust, then deliberately test AI in those gaps. Concrete decisions include choosing AI tools that expand access to expertise, building workflows that convert saved cognitive effort into higher-value judgment, curiosity, and relationships, and setting explicit boundaries around the “infinite backlog” so agents do not create compulsive overwork or sleep loss. Health implications include managing anxiety about relevance, cognitive overload, and the temptation to work harder because more is possible; the episode suggests treating attention as the scarce resource and protecting rest while using AI to increase returns on thought. Useful follow-up questions are: Who gets fair access to abundant intelligence? How can institutions prevent elite capture of AI capability? What new forms of cognitive labor, consumption, and politics will emerge? Research leads include Appleby’s The Relentless Revolution, Rao’s “cognitive mercantilism,” demand elasticity, consumer revolutions, open-weight diffusion, and the politics of cognitive abundance.
 
 ## Transcript
 

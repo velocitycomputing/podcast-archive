@@ -15,7 +15,7 @@ play_count: 1
 duration_seconds: 120
 source: pocketcasts-history-browser
 played_label: Feb 13, 2023
-history_order: 12
+history_order: 13
 played_at_precision: date-from-history-label
 progress_percent: null
 listened_seconds: null
@@ -30,8 +30,8 @@ summary_status: ready
 item_status: ready
 wealth_eligible: false
 summary_model: Qwen3.8-Flash-Next-UD-Q4_K_XL
-tagging_model: failed
-proposed_tags: []
+tagging_model: kev-latest
+proposed_tags: [.research.json, research/*.md]
 proposed_entities: []
 status: new
 routed_to: null
@@ -39,9 +39,9 @@ routed_to: null
 
 ## Summary
 
-Frannie Bach, host of the Webby-winning series Spiral, promotes The Lindbergh Conspiracies, a six-part Free Press series hosted by Joan Sarah that revisits the 1932 disappearance of Charles Lindbergh’s infant son and the rumors, press sensationalism, and conspiracy theories surrounding the case, including whether DNA could resolve the almost-century-old mystery. The trailer then shifts to The Witch Trials of J.K. Rowling, hosted by Megan Phelps Roper, using Harry Potter fans’ praise of acceptance, love, friendship, forgiveness, and working toward the common good, followed by Rowling’s claim that she never set out to upset anyone, was profoundly misunderstood, and has faced social-media backlash over the last decade, especially the last two to three years, with critics saying she ruined a beloved legacy.
+Frannie Bach, host of Spiral, promotes The Lindbergh Conspiracies, a six-part Free Press Investigates series hosted by Joan Sarah about the 1932 disappearance of Charles Lindbergh’s infant son, the press sensationalism, widespread rumors, and whether DNA could finally resolve the case; episodes are released every Tuesday, with subscribers able to binge the series ad-free. The trailer then shifts to The Witch Trials of J.K. Rowling, hosted by Megan Phelps Roper, featuring Harry Potter fans who describe the series as teaching acceptance, love, friendship, forgiveness, and working toward the common good despite disagreement, followed by J.K. Rowling saying she never set out to upset anyone, was not uncomfortable “getting off my pedestal,” and has been accused over the last 10 years—especially the last two or three years on social media—of ruining her legacy and being profoundly misunderstood.
 
-For the user, the actionable takeaways are to decide whether to subscribe to Free Press for ad-free binge access or wait for weekly Tuesday episodes, and to treat the trailer as a prompt to research the Lindbergh kidnapping’s primary sources, DNA or genealogy claims, and media-sensationalism history before accepting conspiracy narratives. It also raises follow-up questions about what specific statements by J.K. Rowling triggered backlash, how fan communities process disappointment with beloved authors, and whether online pile-ons, parasocial attachment, or public-figure stress have mental-health implications for fans, creators, or people targeted by harassment; useful next steps include listening for evidence versus rhetoric, checking Rowling’s actual statements and reputable reporting, and noting how the series frames controversy, legacy, and public forgiveness.
+Actionable next steps are to decide whether to listen to The Witch Trials of J.K. Rowling, whether to subscribe to the Free Press to binge The Lindbergh Conspiracies ad-free, and whether to research the 1932 Lindbergh kidnapping, historical media sensationalism, and DNA’s role in reopening old cases. Useful follow-up questions include what specific Rowling statements or controversies the series examines, how fan and public reactions have shaped her legacy, and what evidence or claims the Lindbergh series uses to assess conspiracy theories and DNA-based explanations; the material contains no direct health implications.
 
 ## Transcript
 
