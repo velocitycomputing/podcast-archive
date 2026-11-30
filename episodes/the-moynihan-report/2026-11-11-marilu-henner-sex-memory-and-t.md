@@ -15,7 +15,7 @@ play_count: 1
 duration_seconds: 3420
 source: pocketcasts-history-browser
 played_label: November 11
-history_order: 27
+history_order: 28
 played_at_precision: date-from-history-label
 progress_percent: null
 listened_seconds: null
@@ -26,11 +26,11 @@ transcript_content_hash: 5e403cc97ebfb52d496a5d700855f8d9abffbead4dc59173f7c8a63
 analysis_mode: health
 summary_source: local
 model_source: local
-summary_status: ready
-item_status: ready
+summary_status: failed
+item_status: failed
 wealth_eligible: false
-summary_model: Qwen3.8-Flash-Next-UD-Q4_K_XL
-tagging_model: failed
+summary_model: failed
+tagging_model: skipped
 proposed_tags: []
 proposed_entities: []
 status: new

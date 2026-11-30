@@ -15,7 +15,7 @@ play_count: 1
 duration_seconds: 4440
 source: pocketcasts-history-browser
 played_label: November 7
-history_order: 35
+history_order: 36
 played_at_precision: date-from-history-label
 progress_percent: null
 listened_seconds: null
@@ -30,8 +30,8 @@ summary_status: ready
 item_status: ready
 wealth_eligible: false
 summary_model: Qwen3.8-Flash-Next-UD-Q4_K_XL
-tagging_model: failed
-proposed_tags: []
+tagging_model: kev-latest
+proposed_tags: [research/*.md, geopolitics, primary-source-video, us-decline]
 proposed_entities: []
 status: new
 routed_to: null
@@ -39,9 +39,9 @@ routed_to: null
 
 ## Summary
 
-The All-In panel—Chamath, Sacks, Friedberg, and Brad Gerstner—treated the midterms as a Democratic sweep of both chambers, with Democrats winning at least 29 governor races, likely 54–56 Senate seats, and at least 250 House seats, while Republicans lost deeply red states including Texas, Kansas, Iowa, and South Carolina and lost ground across every voter group, even white men. Sacks and Jay Cal attributed the loss to the Iran war and its affordability shock: gas rising from about $3 to over $4, diesel and fertilizer costs rising, inflation moving from 2.4% to 3.7%, no rate cuts and a rate hike, and mortgages near 7.12%, despite unemployment at 4.1%, GDP growth around 2.1–2.5% in the first half and 3.7% Q3 tracking, and real post-tax household income up 3.1%. Friedberg tied the result to DOGE’s June 5, 2025 end, a $7 trillion budget and $2 trillion deficit, and an AI-oligarchy narrative, citing Gallup AI optimism at 93% in China versus 36% in the U.S., fourth-last and worse than Afghanistan. Chamath argued ideology failed—campaign money and gerrymandering did not work, Democrats won 11 of 15 redrawn GOP seats, young males flipped 36 points, and Trump’s net approval fell from +5 to -28 across tariffs/Liberation Day, ICE, Epstein files, and war—making economic populism the 2028 path; the episode also named Ted Cruz, Rahm Emanuel, Shane Copelan/Polymarket, Taylor Lorenz, Ben Shapiro, JD Vance, Elon, Nate Silver, and Rick Rubin, and flagged AI-trade cracking, a $4T AI sell-off, and a data-center freeze.
+The midterm blood bath, $4T AI sell-off, data-center freeze, and Trump’s next two years frame a postmortem in which All-In hosts and guests discuss Democrats sweeping Congress, winning at least 29 governor races, taking 54-56 Senate seats and 250-260 House seats, and flipping Texas, Kansas, Iowa, and South Carolina; they cite Ted Cruz’s “Watergate-level repudiation,” JD Vance’s Iran-war explanation, and claims that Republicans lost every voter group, including white men, with young males flipping 36 points. Sacks attributes the loss to war-driven inflation—gas from about $3 to over $4, CPI from 2.4% to 3.7%, mortgages near 7.12%, and lost rate cuts—despite unemployment at 4.1%, GDP tracking 3.7%, and real post-tax household income up 3.1%; Friedberg argues DOGE’s June 5, 2025 end, a $7T budget and $2T deficit, and unaddressed cost-of-living pain fueled socialist/AI-oligarchy backlash, citing Gallup AI optimism at 93% in China versus 36% in the U.S.; Chamath says ideology, money, and gerrymandering failed—Democrats won 11 of 15 redrawn GOP seats—and predicts an economic-populist 2028 platform, while Sacks notes Trump’s net approval fell from +5 to -28 amid tariffs, ICE, Epstein files, and war, and the panel references Nate Silver, Poly Market, Elon, Tucker Carlson, Joe Rogan, Theo Von, Megyn Kelly, Taylor Loren, Brad Gerstner, Ben Shapiro, Rahm Emanuel, Shane Copelan, and Rick Rubin.
 
-For practical follow-up, no direct health guidance appears; the health-adjacent implication is household stress from gas, food, mortgage, and healthcare affordability, so track gas/diesel prices, grocery inflation, mortgage rates, Fed policy, real household income, unemployment, and GDPNow as leading indicators of political and market risk. Watch AI/data-center capex, financing, energy constraints, and the claimed $4T AI sell-off/data-center freeze as tests of whether AI optimism is decoupling from public sentiment, and monitor Gallup-style AI sentiment and regulatory/political attacks on AI as an oligarchy. For decisions, investors should stress-test AI/tech exposure against inflation resurgence, delayed rate cuts, and data-center capex pauses; voters/citizens should evaluate candidates on concrete wage, housing, healthcare, tax, student-debt, and government-spending plans rather than culture-war signals. Useful questions: Did the Iran war end and oil prices fall? Will the Fed cut rates? What specific policies reduce cost of living? How will Democrats use majorities? What evidence supports the $4T AI sell-off and data-center freeze? What is the source and methodology for the 36% U.S. AI optimism figure?
+No direct health implications are present; actionable follow-ups are to monitor gas/diesel prices, CPI, Fed rate expectations, mortgage rates, real household income, and AI/data-center capex or political backlash, especially if the user has AI, energy, housing, or rate-sensitive exposure. Research leads include Gallup’s AI optimism survey, Nate Silver/Silver Bulletin polling, Poly Market election markets, DOGE/government-spending analyses, and Democratic legislative priorities after the sweep. Decisions to consider include stress-testing portfolios against a data-center freeze or AI-valuation correction, watching whether the war ends and oil falls, and evaluating whether new policy proposals—closing loopholes, ending federal loan underwriting, eliminating student debt, or zeroing federal taxes under $150k—gain traction. Follow-up questions: Did the $4T AI sell-off and data-center freeze materialize in the full episode? Will Democrats legislate economic fairness or focus on impeachment? Will Republicans adopt an economic-populist platform? How will AI sentiment shift if wage-earner affordability improves or worsens?
 
 ## Transcript
 
