@@ -15,7 +15,7 @@ play_count: 1
 duration_seconds: 2340
 source: pocketcasts-history-browser
 played_label: November 15
-history_order: 14
+history_order: 21
 played_at_precision: date-from-history-label
 progress_percent: null
 listened_seconds: null
@@ -30,8 +30,8 @@ summary_status: ready
 item_status: ready
 wealth_eligible: false
 summary_model: Qwen3.8-Flash-Next-UD-Q4_K_XL
-tagging_model: failed
-proposed_tags: []
+tagging_model: kev-latest
+proposed_tags: [china-decline, geopolitics, "marker:<lab>"]
 proposed_entities: []
 status: new
 routed_to: null
@@ -39,9 +39,9 @@ routed_to: null
 
 ## Summary
 
-Scott Galloway’s story about defecating in his Tesla to spite Elon Musk, audience laughter, and the host’s framing of populism as emotion-driven, self-destructive “mental illness”; I’ve Had It hosts’ laughter over Dad Moreau’s Charlie Kirk joke, their apology, Everytown for Gun Safety donation, sponsor pullbacks, and claims about shooter Tyler Robinson’s MAGA family, trans relationship, and bullet inscription; Dave Chappelle’s joke that he felt relieved after Kirk’s killing, contrasted with his George Floyd response; NVIDIA/Jensen Huang’s stock decline, Kistenmacher v. NVIDIA in the Northern District of California for Oct. 9-Nov. 8, 2025 purchases, alleged MegaSpeed/Alice Huang affair, U.S. intelligence/Rubio/Trump scrutiny, China H200 sales (~1% of revenue), $7.97/share drop, stock already 25.3% below October record, and a congressional hearing reportedly set for the 18th; AI claims about Fable/Mythos 5.2, Anthropic security flags, fast takeoff, and an AI reportedly building an OS in 8 days with no human intervention; and ad reads for Carvana, Taylor Brands, Quince, Pipedrive, ButcherBox, and Unlock.
+The episode centered on political violence, populism, and reputational fallout, citing Scott Galloway’s claim that he defecated in a Tesla to protest Elon Musk, audience laughter, and the host’s argument that such behavior is emotional, self-destructive, and not uniquely left or right; it also discussed the “I’ve Had It” podcast hosts laughing about Charlie Kirk’s killing, attempts to frame alleged shooter Tyler Robinson as MAGA despite the bullet inscription “hey fascist catch” and his relationship with a transgender woman, sponsor pullback, and an apology/donation to Everytown for Gun Safety. It compared Dave Chappelle’s joke about feeling relieved after Kirk’s killing to his response to George Floyd’s death, warning that celebrating assassinations may escalate political violence. The episode then covered NVIDIA’s stock decline and the securities case “Kistenmacher v. NVIDIA” in the Northern District of California, filed by a retail investor with about $20,000 in purchases for an October 9–November 8, 2025 class window, alleging misleading statements that NVIDIA chips were not diverted through MegaSpeed, tied to Jensen Huang’s affair with Alice Huang, U.S. intelligence/Rubio/Trump China-trip scrutiny, H200 chip sales to China said to be about 1% of revenue, a $7.97/share drop, and the stock already being 25.3% below its October record before the scandal. It also mentioned AI model “Fable and Mythos 5.2,” an operating system reportedly built in eight days without human intervention, Anthropic’s security flag/fast-takeoff concern, and sponsor reads for Carvana, Taylor Brands, Quince, Pipedrive, ButcherBox, and Unlock.
 
-Actionable: treat celebration of political violence as a mental-health and conflict-escalation signal—monitor anger, resentment, schadenfreude, and doomscrolling; set media boundaries and seek support if distress persists; research populism, political violence, media effects, AI fast-takeoff safety, export controls, and securities litigation; if holding NVIDIA stock, separate moral judgment from provable fraud claims and watch the hearing, amended complaint, damages window, MegaSpeed chip-diversion evidence, relationship timeline, and AI-correction context; if running a side hustle, decide whether an LLC/EIN/registered agent/bookkeeping stack via Taylor Brands is worth it; if selling a car, compare Carvana’s instant offer with local bids; if running sales, trial Pipedrive; if considering ButcherBox or Unlock, compare sourcing, total cost, and home-equity terms; follow up on whether the AI OS claim was independently verified and whether sponsor fallout or congressional testimony changes the NVIDIA narrative.
+Actionable takeaways: treat outrage-driven media as a mental-health and judgment risk, especially if it produces anger, schadenfreude, or intrusive violent thoughts, and consider reducing exposure or seeking mental-health support if political content is causing persistent stress or rage. Research leads include populism and emotional reasoning, media effects on radicalization, political violence rhetoric, securities-fraud disclosure standards, China chip-export policy, and AI “fast takeoff” safety evaluations. Decisions to consider: if holding NVIDIA stock, separate the affair narrative from fundamentals and monitor the lawsuit window, MegaSpeed investigation, congressional hearing on the 18th, export-control changes, and broader AI-stock correction; if adopting AI tools, test claims of autonomous OS building and ask vendors about human oversight, evals, and Anthropic-style safety flags; if starting a business, consider formalizing with an LLC/EIN/banking but compare Taylor Brands with alternatives. Follow-up questions: verify Tyler Robinson’s actual political orientation, whether MegaSpeed diverted chips, when the affair began, whether Huang knew of intelligence suspicions, how the court narrows the class period, and what evidence supports the “AI built an OS in 8 days” claim.
 
 ## Transcript
 

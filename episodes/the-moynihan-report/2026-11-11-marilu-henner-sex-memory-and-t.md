@@ -15,7 +15,7 @@ play_count: 1
 duration_seconds: 3420
 source: pocketcasts-history-browser
 played_label: November 11
-history_order: 28
+history_order: 32
 played_at_precision: date-from-history-label
 progress_percent: null
 listened_seconds: null
@@ -26,12 +26,12 @@ transcript_content_hash: 5e403cc97ebfb52d496a5d700855f8d9abffbead4dc59173f7c8a63
 analysis_mode: health
 summary_source: local
 model_source: local
-summary_status: failed
-item_status: failed
+summary_status: ready
+item_status: ready
 wealth_eligible: false
-summary_model: failed
-tagging_model: skipped
-proposed_tags: []
+summary_model: Qwen3.8-Flash-Next-UD-Q4_K_XL
+tagging_model: kev-latest
+proposed_tags: [.research.json, research/*.md, primary-source-video, "system:cognitive", "marker:hscrp", "condition:<name>", "condition:cognitive-symptoms"]
 proposed_entities: []
 status: new
 routed_to: null
@@ -39,9 +39,9 @@ routed_to: null
 
 ## Summary
 
-Marilu Henner appeared on The Moynihan Report and discussed her highly superior autobiographical memory (HSAM), which she says is distinct from “hypermnesia,” claiming about 100 people worldwide have been identified, that her brain was scanned with 300 measurements, and that nine areas were 10 times larger than normal, with a 95–99 percentile rank and relaxed criteria. The conversation covered her ability to recall dates, songs, and daily events; her memoir’s opening about Sting and Jay Leno; her marriage to Rob and sexual confidence; the “PF”/“penis factor” idea as an inclusive alternative to “Big Dick Energy”; her father’s death and the deaths of her first two husbands within eight days in 2003; her early stage work in Greece with John Travolta, Jeff Conaway, Jerry Zach, Judy Kay, Michael Lebeck, and Richard Gear; Taxi’s July 5, 1978 first table read and enduring cast closeness with Jim Brooks, Danny DeVito, Judd Hirsch, Carol Kane, and Christopher Lloyd; her dating history with Travolta, Tony Danza, and Judd Hirsch; and her discomfort with David Letterman’s Andy Kaufman questions, her claim that Man on the Moon was not successful because it was not authentic, and Jim Carrey’s portrayal.
+Marilu Henner, on The Moynihan Report, discusses her highly superior autobiographical memory, or HSAM, and explicitly rejects the older label “hyperthymesia,” saying it sounds too much like a disease. She claims she is one of about 100 people worldwide identified by researchers as having HSAM, says her brain was scanned and measured in 300 places, and claims nine areas were 10 times larger than normal, with comparisons attributed to Dr. James McGaw. She demonstrates date recall, identifying August 3, 1989 as a Thursday, recalling a Gloria Estefan song heard the night before, and saying she took photographs that day for her book; she also gives July 5, 1978, a Wednesday, as the first day the Taxi cast met. The material covers her career and relationships: Taxi cast members Danny DeVito, Tony Danza, Judd Hirsch, Jim Brooks, Christopher Lloyd, and Carol Kane; her ongoing Zoom calls and daily Taxi text chain; her early stage work in Greece with John Travolta, Jeff Conaway, Jerry Zach, Judy Kay, Michael Lebeck, and Richard Gear; dating Travolta, Danza, and Hirsch; meeting Alec Baldwin; her memoir’s frank sexuality, including “PF” as an inclusive alternative to “BDE,” her admiration for Danny DeVito, and claims about sexual frequency with her husband. It also covers her father’s death, her first two husbands or longtime partners Rob and Freddy dying within eight days of each other in 2003, and Andy Kaufman: her discomfort with Letterman/Tonight Show questions about him, his cancer death in 1983 or 1984, her presence near the end, and her dislike of Man on the Moon as inauthentic.
 
-For the user, the actionable leads are to research HSAM using the correct term and to verify Henner’s interview claims against peer-reviewed studies on autobiographical memory, MRI findings, diagnostic thresholds, and the role of Dr. James McGaw; treat the “nine areas 10 times larger” and “100 people worldwide” figures as claims needing sourcing. Health-wise, the episode suggests memory is strongly tied to adrenaline and emotion, so vivid recall can be a blessing or a burden; if intrusive or distressing memories are a concern, a clinician or memory specialist is a reasonable follow-up. For relationship or sexuality questions, the “PF” concept is presented as a playful, inclusive framework, but it is not a clinical model, so users should distinguish humor from evidence-based sexual health guidance. For cultural research, useful follow-up questions include how Henner’s HSAM shaped her grief and relationships, whether the Taxi cast’s closeness was exceptional, how Andy Kaufman’s real-life reputation differs from Man on the Moon, and whether the 1970s–80s Hollywood gender dynamics she describes can be corroborated by memoirs, interviews, and industry records.
+For the user, the practical follow-ups are to treat the memory claims as research leads rather than settled science: verify HSAM prevalence, diagnostic criteria, the 95-to-99 percentile framing, and the neuroimaging claims about 300 measurements and nine enlarged brain areas against peer-reviewed autobiographical-memory literature. Health-wise, the episode’s point that memory is tied to adrenaline is useful: emotionally intense highs and lows are more memorable, but if intrusive or distressing memories are causing suffering, the right decision may be a mental-health evaluation for trauma, anxiety, or rumination rather than assuming superior memory is purely beneficial. In relationships, the actionable takeaway is to discuss memory asymmetries directly—what gets remembered, what gets forgiven, and whether recall is used as evidence in conflicts. For sexual well-being, the “PF” framing suggests focusing on mutual desire, compatibility, and communication rather than size-based or gendered “BDE” ideas; concerns about libido, frequency, or satisfaction merit a clinician or sex therapist. Follow-up questions worth pursuing: what tests distinguish HSAM from ordinary vivid memory? Are the claimed brain-size differences replicated? How do people with HSAM manage negative memories? What primary sources exist on Andy Kaufman, Taxi cast dynamics, and the accuracy of Man on the Moon?
 
 ## Transcript
 

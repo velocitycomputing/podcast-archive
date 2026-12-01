@@ -15,7 +15,7 @@ play_count: 1
 duration_seconds: 1440
 source: pocketcasts-history-browser
 played_label: November 2
-history_order: 35
+history_order: 43
 played_at_precision: date-from-history-label
 progress_percent: null
 listened_seconds: null
@@ -30,8 +30,8 @@ summary_status: ready
 item_status: ready
 wealth_eligible: false
 summary_model: Qwen3.8-Flash-Next-UD-Q4_K_XL
-tagging_model: failed
-proposed_tags: []
+tagging_model: kev-latest
+proposed_tags: [geopolitics]
 proposed_entities: []
 status: new
 routed_to: null
@@ -39,9 +39,9 @@ routed_to: null
 
 ## Summary
 
-Adam Harris, Gabby Deutch, and David Graham examined the final stretch of the election, centering on Michigan’s Senate race after Haley Stevens, the Democratic primary loser to Abdul El-Sayed, endorsed Republican Mike Rogers and appeared with him at church following a contentious ad from an outside group tying grocery prices to U.S. military support for Israel. They discussed late-October polling from Fox News, the Financial Times, and CNBC showing corruption atop voters’ issue lists, alongside affordability, health care, and the Iran war; Deutch reported Pennsylvania and Ohio voters, including two 21- and 22-year-old Trump voters at East Stroudsburg University, expressing anger over perceived lies about wars and costs, including a fraternity brother deployed to the Middle East. Named figures and races included Josh Shapiro’s reported 25-point Pennsylvania lead, Paige Cognetti vs. Rob Bresnahan, Janelle Stelson vs. Scott Perry, El-Sayed vs. Rogers, Jocelyn Benson, Sherrod Brown, Roy Cooper, Trump’s Kansas and Iowa rallies and reflecting-pool closing pitch, and bellwether Senate races involving Chris Pappas, Annie Andrews, and Darlene Graham. The discussion also covered Epstein files, hidden donations to a White House ballroom, congressional stock-trading bans, and possible efforts to reverse Trump-era Medicare and Medicaid cuts.
+Adam Harris, Gabby Deutch, and David Graham discussed the final days before the November 3 election, centering on Michigan’s Senate race after Haley Stevens, who lost the Democratic primary to Abdul El-Sayed, endorsed Republican Mike Rogers and appeared at church with him; the episode linked the episode’s “anger election” framing to corruption, affordability, health care, and the war in Iran, citing Fox News, Financial Times, and CNBC polls in mid-to-late October that found corruption topping voters’ issue lists. Named examples included Stevens’ criticism of an outside ad tying grocery prices to U.S. military support for Israel, El-Sayed’s attempt to distance himself from the ad, Jewish and pro-Israel Democrats in Michigan who had opposed El-Sayed, two Trump-voting East Stroudsburg University students upset that a fraternity brother was deployed to the Middle East, and Democratic candidates such as Sherrod Brown, Roy Cooper, Josh Shapiro, Paige Cognetti, Janelle Stelson, and Chris Pappas running on lower prices, ending the Iran war, opposing tariffs, banning congressional stock trading, and checking Trump. The hosts also flagged Trump’s late-campaign rallies in Kansas, Iowa, and at Washington’s reflecting pool as evidence of Republican defensiveness, and identified election-night indicators including Shapiro’s reported 25-point lead in Pennsylvania, the Michigan gap between El-Sayed and gubernatorial candidate Jocelyn Benson, and margins in New Hampshire and South Carolina Senate races involving Pappas, Darlene Graham, and Annie Andrews.
 
-Actionable follow-up: if tracking political or policy outcomes, watch whether Stevens’ endorsement shifts Michigan turnout among Jewish and pro-Israel Democrats, whether Benson’s stronger polling helps El-Sayed, and whether Pennsylvania swing seats flip; use New Hampshire and South Carolina Senate margins as early indicators, but avoid overreacting to early returns as in 2018. For research or civic decisions, prioritize corruption-related proposals with plausible bipartisan paths, especially a congressional stock-trading ban, and track whether Democrats pursue investigations, impeachment threats, or concrete legislative reversals of health-care cuts. Health implications center on Medicare and Medicaid reductions and potential coverage losses, while cost-of-living promises—gas prices, groceries, tariffs—and Iran-war-related deployments are key voter concerns. Follow-up questions: Can anger sustain a governing coalition through 2026 and 2028? Will divided government produce policy or only investigations? Which health-care cuts are realistically reversible?
+Actionable follow-up is to watch whether Stevens’ endorsement actually moves Jewish Democrats, pro-Israel Democrats, or other El-Sayed holdouts in Michigan, and whether anger over corruption, war, and prices translates into turnout for Democrats in swing congressional seats and statewide races. Concrete decisions include tracking early results cautiously rather than declaring a wave or collapse, comparing El-Sayed’s margin with Benson’s, monitoring Pennsylvania races such as Cognetti versus Rob Bresnahan and Janelle Stelson versus Scott Perry, and using New Hampshire and South Carolina margins as early indicators. For health and household-cost implications, follow proposals to reverse Medicare and Medicaid cuts, lower gas and everyday prices, and end the Iran war, while asking whether a congressional stock-trading ban could gain bipartisan support and whether Democratic control of one or both chambers would produce investigations, impeachment efforts, or limited legislative change given Trump’s threatened vetoes and divided government.
 
 ## Transcript
 
