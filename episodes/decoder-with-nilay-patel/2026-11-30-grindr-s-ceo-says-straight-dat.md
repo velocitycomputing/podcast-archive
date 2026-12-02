@@ -6,7 +6,7 @@ podcast_title: Decoder with Nilay Patel
 url: "https://pocketcasts.com/podcast/decoder-with-nilay-patel/01a33f10-fcfe-0132-18b7-059c869cc4eb/grindrs-ceo-says-straight-dating-apps-are-doing-it-wrong/42376eda-04b0-4589-930a-6bb2b66d5694"
 audio_url: "https://pocketcasts.com/podcast/decoder-with-nilay-patel/01a33f10-fcfe-0132-18b7-059c869cc4eb/grindrs-ceo-says-straight-dating-apps-are-doing-it-wrong/42376eda-04b0-4589-930a-6bb2b66d5694"
 feed_guid: null
-feed_url: "https://feeds.megaphone.fm/recodedecode"
+feed_url: null
 published_at: null
 published_local_date: null
 played_date: 2026-11-30
@@ -14,8 +14,8 @@ played_at: "2026-11-30T12:00:00Z"
 play_count: 1
 duration_seconds: 4260
 source: pocketcasts-history-browser
-played_label: Yesterday
-history_order: 3
+played_label: November 30
+history_order: 5
 played_at_precision: date-from-history-label
 progress_percent: null
 listened_seconds: null
