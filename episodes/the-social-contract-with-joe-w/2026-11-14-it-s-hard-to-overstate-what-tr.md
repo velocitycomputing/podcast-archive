@@ -15,7 +15,7 @@ play_count: 1
 duration_seconds: 1620
 source: pocketcasts-history-browser
 played_label: November 14
-history_order: 20
+history_order: 22
 played_at_precision: date-from-history-label
 progress_percent: null
 listened_seconds: null
@@ -26,12 +26,12 @@ transcript_content_hash: 815814b7a5359bb2e7911437e3fe3c938f538aeee087a04b1641d82
 analysis_mode: health
 summary_source: local
 model_source: local
-summary_status: failed
-item_status: failed
+summary_status: ready
+item_status: ready
 wealth_eligible: false
-summary_model: failed
-tagging_model: skipped
-proposed_tags: []
+summary_model: Qwen3.8-Flash-Next-UD-Q4_K_XL
+tagging_model: kev-latest
+proposed_tags: [research/*.md, us-decline, "marker:apob", "intervention:procedure"]
 proposed_entities: []
 status: new
 routed_to: null
@@ -39,9 +39,9 @@ routed_to: null
 
 ## Summary
 
-Cliff Schechter and Joe Walsh, on Tequila Talk, argue that Trump’s recent actions and an election nine days earlier produced a third-largest Democratic win of the last century, after Franklin Roosevelt in 1934 and the 1974 midterms, and that Democrats temporarily hold a coalition from far left to center-right. They cite high Black turnout, Trump’s independent approval below 20%, a 49-49 tie in the white vote, and 56% support in a referenced measure, and they point to wins in Mississippi, Kansas, Ohio, Iowa, and farm-belt states as evidence that voters punished Trump. Named figures include Simon Rosenberg, Keith Ellison, Andre Carson, Graham Plattner, John Fetterman, Rashida Tlaib, Adam Hamilton, Mitch McConnell, Nancy Pelosi, Glenn Kirshner, Roger Stone, Netanyahu, and Cindy Hyde-Smith; claims include that corruption, inflation, defense contracts involving Trump’s sons, and a lawless administration require daily policy bills and congressional oversight, that the filibuster should be abolished or replaced with a talking filibuster, that the Justice Department is compromised, and that Democrats must avoid zealotry while delivering universal health care through models such as Germany’s, Belgium’s, the UK’s, or Canada’s. The transcript also contains ad reads for Grow Therapy, Wayfair, Monday.com, and PreNuvo, including claims that therapy sessions average $21 with insurance, some cost $0, availability varies by state and plan, Monday.com can transcribe meetings into action items, and PreNuvo’s whole-body MRI screens over 500 conditions and over 80 biomarkers in under an hour with no radiation or contrast while asserting that only 14% of U.S. cancers are caught through routine screenings.
+Cliff Schechter and Joe Walsh frame a recent election, occurring nine days earlier, as a massive Democratic backlash against Trump and MAGA, calling it the third-biggest Democratic election of the last century after FDR in 1934 and 1974, and arguing Democrats now hold a fragile coalition from far left to center-right. They cite data points including black turnout, independents, Trump approval below 20% among independents, a 49-49 tie in the white vote, a 56% vote share, and wins in Mississippi, Kansas, Ohio, and Iowa; they name Simon Rosenberg, Keith Ellison, Andre Carson, Graham Plattner, John Fetterman, Rashida Tlaib, Adam Hamilton, Mitch McConnell, Nancy Pelosi, Ted Kennedy, John Cornyn, Lindsey Graham, Glenn Kirshner, Roger Stone, America Garland, Netanyahu, Cindy Hyde-Smith, and PreNuvo. Claims include that Democrats must deliver policy and oversight, that the Senate filibuster should be eliminated or reformed, that Trump administration corruption connects to defense contracts and inflation, that rule-of-law failures repeat via figures like Stone and Iran-Contra/Iraq-Gate-linked people, and that a DOJ office should independently review politically charged prosecutions. Ad reads promote Grow Therapy, Wayfair, Monday.com, and PreNuvo, including claims that therapy sessions average $21 with insurance and can start in two days, that Monday.com turns meetings into action items, and that PreNuvo’s whole-body MRI screens over 500 conditions and 80 biomarkers because only 14% of U.S. cancers are caught through routine screenings.
 
-For the user, the actionable health and decision-making leads are to treat the ad claims as leads rather than medical advice: if holiday stress, family conflict, or low energy is recurring, consider checking insurance coverage for licensed therapy and compare Grow Therapy’s advertised $21 average, two-day start, and possible $0 cost with local providers; if considering PreNuvo, ask a clinician whether whole-body MRI or biomarker panels are appropriate for personal risk factors, what false-positive and incidental-finding risks are, whether follow-up scans or biopsies could be triggered, and whether insurance covers it. Politically, the episode suggests concrete follow-up questions: verify the cited election statistics (white vote 49-49, 56% figure, Black turnout, independent approval), ask whether Democrats can sustain a broad coalition while passing policy, whether to support filibuster reform or talking filibuster, how Congress can conduct oversight without becoming partisan, and whether an independent DOJ accountability unit is needed. It also invites decisions about whether to support Democrats as an anti-Trump coalition, push for universal health care without fixating on one delivery model, and prioritize accountability investigations alongside legislative wins.
+For the user, the actionable health leads are to treat the therapy and MRI ads as options to verify rather than proven necessities: if holiday stress or family conflict is affecting functioning, check whether Grow Therapy accepts your insurance, confirm network status, cost, wait time, and therapist fit, since availability and coverage vary by state and plan; if considering PreNuvo’s whole-body MRI, ask a clinician whether the test is evidence-based for your age, sex, family history, and risk factors, and specifically ask about sensitivity, specificity, false positives, incidental findings, downstream biopsies or radiation, cost, and whether it improves mortality, because broad screening can create anxiety and unnecessary procedures. Political and research follow-ups include tracking whether the white-vote tie, independent turnout, and 56% figure translate into durable coalitions; studying filibuster reform, congressional oversight strategy, DOJ independence mechanisms, and universal-healthcare models such as Germany, Belgium, the UK, and Canada; and asking which Mississippi and Kansas races, margins, and candidate messages the hosts are using to support their claims.
 
 ## Transcript
 

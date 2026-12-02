@@ -6,7 +6,7 @@ podcast_title: Hidden Forces
 url: "https://pocketcasts.com/podcast/hidden-forces/a53d8b10-d5ba-0134-ebdd-4114446340cb/how-to-manage-our-state-of-insecurity-and-upheaval-chase-taylor/7e1817c3-37d4-44ef-8cb9-8f23f23a40d9"
 audio_url: "https://pocketcasts.com/podcast/hidden-forces/a53d8b10-d5ba-0134-ebdd-4114446340cb/how-to-manage-our-state-of-insecurity-and-upheaval-chase-taylor/7e1817c3-37d4-44ef-8cb9-8f23f23a40d9"
 feed_guid: null
-feed_url: "https://rss.libsyn.com/shows/91567/destinations/457899.xml"
+feed_url: null
 published_at: null
 published_local_date: null
 played_date: 2026-11-30
@@ -14,8 +14,8 @@ played_at: "2026-11-30T12:00:00Z"
 play_count: 1
 duration_seconds: 2700
 source: pocketcasts-history-browser
-played_label: Yesterday
-history_order: 5
+played_label: November 30
+history_order: 7
 played_at_precision: date-from-history-label
 progress_percent: null
 listened_seconds: null

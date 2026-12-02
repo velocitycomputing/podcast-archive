@@ -6,7 +6,7 @@ podcast_title: The Gray Area with Sean Illing
 url: "https://pocketcasts.com/podcast/the-gray-area-with-sean-illing/1d3ce9a0-ae3d-0133-2e33-6dc413d6d41d/has-ai-killed-math/c40e73fb-0f67-4e21-bc4e-9d82fa8fb054"
 audio_url: "https://pocketcasts.com/podcast/the-gray-area-with-sean-illing/1d3ce9a0-ae3d-0133-2e33-6dc413d6d41d/has-ai-killed-math/c40e73fb-0f67-4e21-bc4e-9d82fa8fb054"
 feed_guid: null
-feed_url: "https://feeds.megaphone.fm/theezrakleinshow"
+feed_url: null
 published_at: null
 published_local_date: null
 played_date: 2026-11-30
@@ -14,8 +14,8 @@ played_at: "2026-11-30T12:00:00Z"
 play_count: 1
 duration_seconds: 3300
 source: pocketcasts-history-browser
-played_label: Yesterday
-history_order: 4
+played_label: November 30
+history_order: 6
 played_at_precision: date-from-history-label
 progress_percent: null
 listened_seconds: null
