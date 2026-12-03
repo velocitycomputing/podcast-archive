@@ -12,10 +12,10 @@ published_local_date: null
 played_date: 2026-11-18
 played_at: "2026-11-18T12:00:00Z"
 play_count: 1
-duration_seconds: 1800
+duration_seconds: 1500
 source: pocketcasts-history-browser
 played_label: November 18
-history_order: 17
+history_order: 1
 played_at_precision: date-from-history-label
 progress_percent: null
 listened_seconds: null
