@@ -9,13 +9,13 @@ feed_guid: null
 feed_url: null
 published_at: null
 published_local_date: null
-played_date: 2026-11-26
-played_at: "2026-11-26T16:11:00Z"
+played_date: 2026-12-03
+played_at: "2026-12-03T16:10:47Z"
 play_count: 1
 duration_seconds: null
 source: pocketcasts-history-browser
 played_label: 22 mins
-history_order: 41
+history_order: 42
 played_at_precision: date-from-history-label
 progress_percent: null
 listened_seconds: null
@@ -30,8 +30,8 @@ summary_status: ready
 item_status: ready
 wealth_eligible: false
 summary_model: Qwen3.8-Flash-Next-UD-Q4_K_XL
-tagging_model: failed
-proposed_tags: []
+tagging_model: kev-latest
+proposed_tags: [us-decline, "marker:apob"]
 proposed_entities: []
 status: new
 routed_to: null
@@ -39,9 +39,9 @@ routed_to: null
 
 ## Summary
 
-A.G. Sulzberger's appeal to support original journalism introduces a discussion of Democrats' historic midterm victories in Kansas, Texas, Iowa, South Carolina, and Ohio governorships, plus a potentially competitive Mississippi Senate race, which Ezra Klein and Aaron Redica interpret as proof that the red-blue map is fake and a Big Tent is real. They claim Trump led Republicans to defeat by raising costs through tariffs, pursuing new wars, creating border disorder with ICE, and refusing to pivot, while Democrats won by listening, staying focused on affordability and the Iran War, and fielding candidates who fit their states: Josh Turek, Adam Hamilton, James Tallarico, Dr. Annie Andrews, Scott Collum, Roy Cooper (+20), John Ossif (+18), Bobby Polito (+25), and others. They cite New York Times House data showing male voters swung 17 points toward Democrats, voters aged 18-29 32 points, and Hispanic voters 28 points, plus Democrats controlling governorships worth 392 electoral votes. They also debate progressive candidates' performance (Abdul Sayed, Peggy Flanagan, Angie Nixon, Troy Jackson), the value of moderates such as Jared Golden, Howard Dean's 50-state strategy, Sarah Cliff's reporting on Roger Marshall's medical-bill pursuit, and historical midterm-to-presidential patterns including 2006 and 2018 versus 1994 and 2010.
+A.G. Sulzberger opens by urging listeners to support any news organization doing original, fact-based reporting, then, with Aaron Redica, analyzes a claimed historic Democratic midterm wave, arguing the “Big Tent is real, and the political map is fake” after Democrats won or were competitive in Kansas, Texas, Iowa, South Carolina, Mississippi, Ohio, Georgia, North Carolina, Alaska, Michigan, Maine, and Minnesota, while Florida was treated as winnable but lost. They attribute the result to Trump’s failure to listen—tariffs, new wars, border disorder, ICE actions, attacks on Latino voters, and interventions such as backing Ken Paxton and Darlene Graham—and cite his late-night claim that he would have won in a landslide if on the ballot as evidence he treats Republican losses as proof of his importance. They also credit Democrats’ candidate-centered strategy, with Hakeem Jeffries and Chuck Schumer focused on affordability and the Iran War, of running people who fit their states: Adam Hamilton in Kansas, James Tallarico in Texas, Josh Turek in Iowa, Dr. Annie Andrews in South Carolina, Scott Collum in Mississippi, Roy Cooper in North Carolina, John Ossif in Georgia, Rob Sand in Iowa, Keisha Lance Bottoms in Georgia, and Bobby Polito in Texas. Key data cited include male voters swinging 17 points toward Democrats, voters aged 18–29 swinging 32 points, Hispanic voters swinging 28 points, Cooper winning by about 20 points, Ossif by about 18, Polito by 25, Abdul Sayed by roughly 7–8, Peggy Flanagan by 9–10, and Democrats controlling governorships in states worth 392 electoral votes. The conversation also weighs whether the election ends Trumpism, vindicates Howard Dean’s 50-state strategy, shows the limits of DSA-backed candidates such as Angie Nixon and Troy Jackson, treats Elizabeth Warren and Abdul Sayed as important idea figures even if not electoral overperformers, and treats identity milestones—first openly gay male senator, first Muslim senator, first Black female governor, a senator with spina bifida—as evidence that unpopular positions, not candidate identity, drive losses.
 
-No direct clinical health advice appears, but the material makes affordability, healthcare access, medical debt, reproductive freedom, and disability representation actionable health-policy leads: watch Dr. Annie Andrews' progressive healthcare appeal, Sarah Cliff's reporting on Roger Marshall's medical-bill pursuit, Adam Hamilton and Scott Collum's pro-life Democratic framing of reproductive freedom, and Josh Turek's candidacy as a Paralympian with a disability. The user should follow up by checking whether demographic swings reflect persuasion or turnout, tracking Democrats' 50-state strategy in Florida, Mississippi, Kansas, Texas, and Alaska, watching how Republicans respond to Trump's electoral liability, and researching whether midterm waves translate into presidential victories. Decisions to consider include supporting local or national news organizations doing original reporting, evaluating candidates by their record of winning needed voters rather than by ideology or identity alone, and asking whether progressive ideas can be packaged with state-specific candidates without sacrificing electoral performance.
+For the user, the actionable leads are to treat the episode as a political-analysis checklist rather than health advice: track whether reported swings reflect persuasion or turnout, especially among young, male, and Hispanic voters; watch affordability, tariffs, gas and diesel prices, immigration enforcement, and the Iran war as concrete cost-of-living and civic-risk indicators; evaluate candidates by whether they have a record of appealing to the voters they need, not by labels like moderate or progressive; and follow health-related threads such as Dr. Annie Andrews’s healthcare platform, Sarah Cliff’s reporting on Roger Marshall’s medical-debt collection, and the pro-life Democratic framing of reproductive freedom. Decisions to consider include supporting local or national news organizations doing original reporting, monitoring whether Democrats protect vulnerable incumbents like Jared Golden, and asking follow-up questions about whether the 2026 wave becomes a durable realignment, how Trump’s interventions shape Republican primaries, and whether progressive ideas can win without the same electoral overperformance as candidate-fit races.
 
 ## Transcript
 

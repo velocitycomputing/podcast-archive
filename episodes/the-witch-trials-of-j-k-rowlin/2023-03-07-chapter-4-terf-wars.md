@@ -12,10 +12,10 @@ published_local_date: null
 played_date: 2023-03-07
 played_at: "2023-03-07T12:00:00Z"
 play_count: 1
-duration_seconds: 2640
+duration_seconds: 3660
 source: pocketcasts-history-browser
 played_label: Mar 7, 2023
-history_order: 14
+history_order: 10
 played_at_precision: date-from-history-label
 progress_percent: null
 listened_seconds: null
