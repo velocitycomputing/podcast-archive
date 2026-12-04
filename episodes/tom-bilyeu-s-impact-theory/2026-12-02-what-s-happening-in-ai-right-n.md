@@ -6,7 +6,7 @@ podcast_title: "Tom Bilyeu's Impact Theory"
 url: "https://pocketcasts.com/podcast/tom-bilyeus-impact-theory/260af430-b4ea-0134-106e-25324e2a541d/whats-happening-in-ai-right-now-is-going-to-change-the-global-economy-far-more-than-people-realize-the-tom-bilyeu-show-live/cf8c466a-7814-4fe4-b9b2-61614a5f4401"
 audio_url: "https://pocketcasts.com/podcast/tom-bilyeus-impact-theory/260af430-b4ea-0134-106e-25324e2a541d/whats-happening-in-ai-right-now-is-going-to-change-the-global-economy-far-more-than-people-realize-the-tom-bilyeu-show-live/cf8c466a-7814-4fe4-b9b2-61614a5f4401"
 feed_guid: null
-feed_url: "https://rss.pdrl.fm/02d1c6/rss.art19.com/tom-bilyeus-impact-theory"
+feed_url: null
 published_at: null
 published_local_date: null
 played_date: 2026-12-02
@@ -14,8 +14,8 @@ played_at: "2026-12-02T12:00:00Z"
 play_count: 1
 duration_seconds: 7200
 source: pocketcasts-history-browser
-played_label: Yesterday
-history_order: 16
+played_label: December 2
+history_order: 17
 played_at_precision: date-from-history-label
 progress_percent: null
 listened_seconds: null
