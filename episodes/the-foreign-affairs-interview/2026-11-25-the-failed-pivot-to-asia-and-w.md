@@ -1,7 +1,7 @@
 ---
 record_id: "podcast:cacc9acf-ba97-4943-9a6f-0ea21d79b65c"
 episode_id: cacc9acf-ba97-4943-9a6f-0ea21d79b65c
-title: "The Failed Pivot to Asia—and What Comes Next: A Conversation with Mira Rapp-Hooper and Zack Cooper"
+title: "The Failed Pivot to Asia—and What Comes Next: A Conversation With Mira Rapp-Hooper and Zack Cooper"
 podcast_title: The Foreign Affairs Interview
 url: "https://pocketcasts.com/podcast/the-foreign-affairs-interview/e2f31bf0-b915-013a-d903-0acc26574db2/the-failed-pivot-to-asiaand-what-comes-next-a-conversation-with-mira-rapp-hooper-and-zack-cooper/cacc9acf-ba97-4943-9a6f-0ea21d79b65c"
 audio_url: "https://pocketcasts.com/podcast/the-foreign-affairs-interview/e2f31bf0-b915-013a-d903-0acc26574db2/the-failed-pivot-to-asiaand-what-comes-next-a-conversation-with-mira-rapp-hooper-and-zack-cooper/cacc9acf-ba97-4943-9a6f-0ea21d79b65c"

@@ -6,12 +6,12 @@ Total episodes: 396.
 
 | Played | Podcast | Title | Tags | Status |
 |---|---|---|---|---|
-| 2026-12-04 | November 11 | [#502 - The Rebuke](episodes/november-11/2026-12-04-502-the-rebuke.md) |  | new |
-| 2026-12-04 | November 20 | [How Do You Investigate a President This Corrupt?](episodes/november-20/2026-12-04-how-do-you-investigate-a-presi.md) |  | new |
-| 2026-12-04 | November 4 | [The End of Trumpism](episodes/november-4/2026-12-04-the-end-of-trumpism.md) | us-decline, marker:apob | new |
-| 2026-12-04 | October 16 | [Is There an A.I. Bubble? A Debate.](episodes/october-16/2026-12-04-is-there-an-a-i-bubble-a-debat.md) |  | new |
-| 2026-12-04 | October 27 | [Nate Silver Predicts a ‘Momentous’ Midterm](episodes/october-27/2026-12-04-nate-silver-predicts-a-momento.md) | .research.json, research/*.md | new |
-| 2026-12-04 | October 30 | [#500 - The Playing Animal](episodes/october-30/2026-12-04-500-the-playing-animal.md) | primary-source-video, system:cognitive, intervention:lifestyle | new |
+| 2026-12-05 | November 11 | [#502 - The Rebuke](episodes/november-11/2026-12-05-502-the-rebuke.md) |  | new |
+| 2026-12-05 | November 20 | [How Do You Investigate a President This Corrupt?](episodes/november-20/2026-12-05-how-do-you-investigate-a-presi.md) |  | new |
+| 2026-12-05 | November 4 | [The End of Trumpism](episodes/november-4/2026-12-05-the-end-of-trumpism.md) | us-decline, marker:apob | new |
+| 2026-12-05 | October 16 | [Is There an A.I. Bubble? A Debate.](episodes/october-16/2026-12-05-is-there-an-a-i-bubble-a-debat.md) |  | new |
+| 2026-12-05 | October 27 | [Nate Silver Predicts a ‘Momentous’ Midterm](episodes/october-27/2026-12-05-nate-silver-predicts-a-momento.md) | .research.json, research/*.md | new |
+| 2026-12-05 | October 30 | [#500 - The Playing Animal](episodes/october-30/2026-12-05-500-the-playing-animal.md) | primary-source-video, system:cognitive, intervention:lifestyle | new |
 | 2026-12-04 | The Dispatch Podcast | [The Nvidia Scandal Splinters the GOP](episodes/the-dispatch-podcast/2026-12-04-the-nvidia-scandal-splinters-t.md) | .research.json, research/*.md, geopolitics, us-decline | new |
 | 2026-12-02 | The Remnant with Jonah Goldberg | [The Last Man \| Interview: Francis Fukuyama](episodes/the-remnant-with-jonah-goldber/2026-12-02-the-last-man-interview-francis.md) | .research.json, research/*.md, geopolitics, primary-source-video | new |
 | 2026-12-02 | Tom Bilyeu's Impact Theory | [What’s Happening In AI Right Now Is Going To Change the Glo…](episodes/tom-bilyeu-s-impact-theory/2026-12-02-what-s-happening-in-ai-right-n.md) | primary-source-video, goal:risk-reduction | new |
