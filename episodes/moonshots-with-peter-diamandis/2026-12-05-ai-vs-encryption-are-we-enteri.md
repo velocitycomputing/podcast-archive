@@ -6,15 +6,15 @@ podcast_title: Moonshots with Peter Diamandis
 url: "https://pocketcasts.com/podcast/moonshots-with-peter-diamandis/82a3e000-26f8-013b-ef5a-0acc26574db2/ai-vs-encryption-are-we-entering-the-post-encryption-era-w-dave-friedberg-ep-319/c712ba95-9348-4deb-913e-da7522a036a2"
 audio_url: "https://pocketcasts.com/podcast/moonshots-with-peter-diamandis/82a3e000-26f8-013b-ef5a-0acc26574db2/ai-vs-encryption-are-we-entering-the-post-encryption-era-w-dave-friedberg-ep-319/c712ba95-9348-4deb-913e-da7522a036a2"
 feed_guid: null
-feed_url: "https://feeds.megaphone.fm/DVVTS2890392624"
+feed_url: null
 published_at: null
 published_local_date: null
 played_date: 2026-12-05
 played_at: "2026-12-05T12:00:00Z"
 play_count: 1
-duration_seconds: 5520
+duration_seconds: 5040
 source: pocketcasts-history-browser
-played_label: Yesterday
+played_label: December 5
 history_order: 1
 played_at_precision: date-from-history-label
 progress_percent: null
