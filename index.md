@@ -6,12 +6,12 @@ Total episodes: 397.
 
 | Played | Podcast | Title | Tags | Status |
 |---|---|---|---|---|
-| 2026-12-06 | November 11 | [#502 - The Rebuke](episodes/november-11/2026-12-06-502-the-rebuke.md) |  | new |
-| 2026-12-06 | November 20 | [How Do You Investigate a President This Corrupt?](episodes/november-20/2026-12-06-how-do-you-investigate-a-presi.md) |  | new |
-| 2026-12-06 | November 4 | [The End of Trumpism](episodes/november-4/2026-12-06-the-end-of-trumpism.md) | us-decline, marker:apob | new |
-| 2026-12-06 | October 16 | [Is There an A.I. Bubble? A Debate.](episodes/october-16/2026-12-06-is-there-an-a-i-bubble-a-debat.md) |  | new |
-| 2026-12-06 | October 27 | [Nate Silver Predicts a ‘Momentous’ Midterm](episodes/october-27/2026-12-06-nate-silver-predicts-a-momento.md) | .research.json, research/*.md | new |
-| 2026-12-06 | October 30 | [#500 - The Playing Animal](episodes/october-30/2026-12-06-500-the-playing-animal.md) | primary-source-video, system:cognitive, intervention:lifestyle | new |
+| 2026-12-07 | November 11 | [#502 - The Rebuke](episodes/november-11/2026-12-07-502-the-rebuke.md) |  | new |
+| 2026-12-07 | November 20 | [How Do You Investigate a President This Corrupt?](episodes/november-20/2026-12-07-how-do-you-investigate-a-presi.md) |  | new |
+| 2026-12-07 | November 4 | [The End of Trumpism](episodes/november-4/2026-12-07-the-end-of-trumpism.md) | us-decline, marker:apob | new |
+| 2026-12-07 | October 16 | [Is There an A.I. Bubble? A Debate.](episodes/october-16/2026-12-07-is-there-an-a-i-bubble-a-debat.md) |  | new |
+| 2026-12-07 | October 27 | [Nate Silver Predicts a ‘Momentous’ Midterm](episodes/october-27/2026-12-07-nate-silver-predicts-a-momento.md) | .research.json, research/*.md | new |
+| 2026-12-07 | October 30 | [#500 - The Playing Animal](episodes/october-30/2026-12-07-500-the-playing-animal.md) | primary-source-video, system:cognitive, intervention:lifestyle | new |
 | 2026-12-05 | Moonshots with Peter Diamandis | [AI vs. Encryption: Are We Entering the Post-Encryption Era?…](episodes/moonshots-with-peter-diamandis/2026-12-05-ai-vs-encryption-are-we-enteri.md) | .research.json, research/*.md, geopolitics, goal:risk-reduction | new |
 | 2026-12-04 | The Dispatch Podcast | [The Nvidia Scandal Splinters the GOP](episodes/the-dispatch-podcast/2026-12-04-the-nvidia-scandal-splinters-t.md) | .research.json, research/*.md, geopolitics, us-decline | new |
 | 2026-12-02 | The Remnant with Jonah Goldberg | [The Last Man \| Interview: Francis Fukuyama](episodes/the-remnant-with-jonah-goldber/2026-12-02-the-last-man-interview-francis.md) | .research.json, research/*.md, geopolitics, primary-source-video | new |
@@ -62,7 +62,7 @@ Total episodes: 397.
 | 2026-11-06 | The AI Daily Brief: Artificial Intelligence News and Analysis | [Companies Are Spending 5x More on AI Now](episodes/the-ai-daily-brief-artificial/2026-11-06-companies-are-spending-5x-more.md) |  | new |
 | 2026-11-06 | The David Pakman Show | [The Trump era winds down as accountability returns](episodes/the-david-pakman-show/2026-11-06-the-trump-era-winds-down-as-ac.md) | geopolitics, us-decline | new |
 | 2026-11-06 | TRIGGERnometry | [The Midterms Breakdown + Russell Brand Found Guilty - Off t…](episodes/triggernometry/2026-11-06-the-midterms-breakdown-russell.md) | us-decline, geopolitics, primary-source-video | new |
-| 2026-11-05 | The AI Daily Brief: Artificial Intelligence News and Analysis | [Why a Data Center Slowdown Benefits Big Tech](episodes/the-ai-daily-brief-artificial/2026-11-05-why-a-data-center-slowdown-ben.md) |  | new |
+| 2026-11-05 | The AI Daily Brief: Artificial Intelligence News and Analysis | [Why a Data Center Slowdown Benefits Big Tech](episodes/the-ai-daily-brief-artificial/2026-11-05-why-a-data-center-slowdown-ben.md) | tags:, primary-source-video, system:cognitive | new |
 | 2026-11-05 | The David Pakman Show | [The election disaster is getting much worse for them](episodes/the-david-pakman-show/2026-11-05-the-election-disaster-is-getti.md) | .research.json, research/*.md, geopolitics, us-decline | new |
 | 2026-11-05 | The Foreign Affairs Interview | [The Coming Battles Over American Foreign Policy: A Conversa…](episodes/the-foreign-affairs-interview/2026-11-05-the-coming-battles-over-americ.md) | .research.json, research/*.md, geopolitics, us-decline | new |
 | 2026-11-03 | The AI Daily Brief: Artificial Intelligence News and Analysis | [AI Lurches Toward Recursive Self-Improvement](episodes/the-ai-daily-brief-artificial/2026-11-03-ai-lurches-toward-recursive-se.md) |  | new |
