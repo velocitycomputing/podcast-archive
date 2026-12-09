@@ -6,7 +6,7 @@ podcast_title: The Remnant with Jonah Goldberg
 url: "https://pocketcasts.com/podcast/the-remnant-with-jonah-goldberg/b40d5450-89f2-0135-9037-63f4b61a9224/epistemology-and-foreign-affairs-interview-david-bahnsen/2a1dcfe3-1f12-43d0-a312-3facbe34aa73"
 audio_url: "https://pocketcasts.com/podcast/the-remnant-with-jonah-goldberg/b40d5450-89f2-0135-9037-63f4b61a9224/epistemology-and-foreign-affairs-interview-david-bahnsen/2a1dcfe3-1f12-43d0-a312-3facbe34aa73"
 feed_guid: null
-feed_url: "https://feeds.megaphone.fm/DISPME4897766830"
+feed_url: null
 published_at: null
 published_local_date: null
 played_date: 2026-12-07
@@ -14,8 +14,8 @@ played_at: "2026-12-07T12:00:00Z"
 play_count: 1
 duration_seconds: 3960
 source: pocketcasts-history-browser
-played_label: Yesterday
-history_order: 4
+played_label: December 7
+history_order: 7
 played_at_precision: date-from-history-label
 progress_percent: null
 listened_seconds: null

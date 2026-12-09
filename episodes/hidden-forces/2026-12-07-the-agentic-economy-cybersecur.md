@@ -6,15 +6,15 @@ podcast_title: Hidden Forces
 url: "https://pocketcasts.com/podcast/hidden-forces/a53d8b10-d5ba-0134-ebdd-4114446340cb/the-agentic-economy-cybersecurity-and-the-ai-risk-trade-adam-butler/ff59edeb-de4b-4ad8-82d4-610f7b5f7471"
 audio_url: "https://pocketcasts.com/podcast/hidden-forces/a53d8b10-d5ba-0134-ebdd-4114446340cb/the-agentic-economy-cybersecurity-and-the-ai-risk-trade-adam-butler/ff59edeb-de4b-4ad8-82d4-610f7b5f7471"
 feed_guid: null
-feed_url: "https://rss.libsyn.com/shows/91567/destinations/457899.xml"
+feed_url: null
 published_at: null
 published_local_date: null
 played_date: 2026-12-07
 played_at: "2026-12-07T12:00:00Z"
 play_count: 1
-duration_seconds: 1020
+duration_seconds: 900
 source: pocketcasts-history-browser
-played_label: Yesterday
+played_label: December 7
 history_order: 1
 played_at_precision: date-from-history-label
 progress_percent: null
