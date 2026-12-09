@@ -6,7 +6,7 @@ podcast_title: The a16z Show
 url: "https://pocketcasts.com/podcast/the-a16z-show/20a7ca40-9128-0131-8b7f-723c91aeae46/sam-altman-were-on-the-eve-of-the-singularity/17cf567c-b1ef-4bed-8b90-c63c22670a95"
 audio_url: "https://pocketcasts.com/podcast/the-a16z-show/20a7ca40-9128-0131-8b7f-723c91aeae46/sam-altman-were-on-the-eve-of-the-singularity/17cf567c-b1ef-4bed-8b90-c63c22670a95"
 feed_guid: null
-feed_url: "https://feeds.simplecast.com/JGE3yC0V"
+feed_url: null
 published_at: null
 published_local_date: null
 played_date: 2026-12-06
@@ -15,7 +15,7 @@ play_count: 1
 duration_seconds: 2760
 source: pocketcasts-history-browser
 played_label: December 6
-history_order: 5
+history_order: 8
 played_at_precision: date-from-history-label
 progress_percent: null
 listened_seconds: null

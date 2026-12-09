@@ -6,7 +6,7 @@ podcast_title: Radio Atlantic
 url: "https://pocketcasts.com/podcast/radio-atlantic/19b72840-49e3-0135-902b-63f4b61a9224/trump-is-losing-his-grip-on-maga-republicans/208f95f5-abdf-4d15-9999-be5ac67e576d"
 audio_url: "https://pocketcasts.com/podcast/radio-atlantic/19b72840-49e3-0135-902b-63f4b61a9224/trump-is-losing-his-grip-on-maga-republicans/208f95f5-abdf-4d15-9999-be5ac67e576d"
 feed_guid: null
-feed_url: "https://feeds.megaphone.fm/radioatlantic"
+feed_url: null
 published_at: null
 published_local_date: null
 played_date: 2026-12-07
@@ -14,8 +14,8 @@ played_at: "2026-12-07T12:00:00Z"
 play_count: 1
 duration_seconds: 1980
 source: pocketcasts-history-browser
-played_label: Yesterday
-history_order: 2
+played_label: December 7
+history_order: 5
 played_at_precision: date-from-history-label
 progress_percent: null
 listened_seconds: null
