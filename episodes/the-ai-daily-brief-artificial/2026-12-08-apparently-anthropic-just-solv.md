@@ -6,7 +6,7 @@ podcast_title: "The AI Daily Brief: Artificial Intelligence News and Analysis"
 url: "https://pocketcasts.com/podcast/the-ai-daily-brief-artificial-intelligence-news-and-analysis/d41026a0-bb2a-013b-f3ee-0acc26574db2/apparently-anthropic-just-solved-math/4f144de8-29ce-423d-b847-586f22e597f7"
 audio_url: "https://pocketcasts.com/podcast/the-ai-daily-brief-artificial-intelligence-news-and-analysis/d41026a0-bb2a-013b-f3ee-0acc26574db2/apparently-anthropic-just-solved-math/4f144de8-29ce-423d-b847-586f22e597f7"
 feed_guid: null
-feed_url: "https://anchor.fm/s/f7cac464/podcast/rss"
+feed_url: null
 published_at: null
 published_local_date: null
 played_date: 2026-12-08
@@ -14,8 +14,8 @@ played_at: "2026-12-08T12:00:00Z"
 play_count: 1
 duration_seconds: 1560
 source: pocketcasts-history-browser
-played_label: Yesterday
-history_order: 3
+played_label: December 8
+history_order: 4
 played_at_precision: date-from-history-label
 progress_percent: null
 listened_seconds: null

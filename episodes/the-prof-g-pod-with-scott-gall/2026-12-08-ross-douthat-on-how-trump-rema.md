@@ -6,7 +6,7 @@ podcast_title: The Prof G Pod with Scott Galloway
 url: "https://pocketcasts.com/podcast/the-prof-g-pod-with-scott-galloway/7cee4630-3297-0138-96f4-0acc26574db2/ross-douthat-on-how-trump-remade-the-american-right/23f5e18d-7169-46cd-9bf0-916ec9bc0fea"
 audio_url: "https://pocketcasts.com/podcast/the-prof-g-pod-with-scott-galloway/7cee4630-3297-0138-96f4-0acc26574db2/ross-douthat-on-how-trump-remade-the-american-right/23f5e18d-7169-46cd-9bf0-916ec9bc0fea"
 feed_guid: null
-feed_url: "https://feeds.megaphone.fm/WWO6655869236"
+feed_url: null
 published_at: null
 published_local_date: null
 played_date: 2026-12-08
@@ -14,8 +14,8 @@ played_at: "2026-12-08T12:00:00Z"
 play_count: 1
 duration_seconds: 3840
 source: pocketcasts-history-browser
-played_label: Yesterday
-history_order: 4
+played_label: December 8
+history_order: 5
 played_at_precision: date-from-history-label
 progress_percent: null
 listened_seconds: null
