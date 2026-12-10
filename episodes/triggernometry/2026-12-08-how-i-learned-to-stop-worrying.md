@@ -6,7 +6,7 @@ podcast_title: TRIGGERnometry
 url: "https://pocketcasts.com/podcast/triggernometry/f2902cd0-2c84-0136-c266-7d73a919276a/how-i-learned-to-stop-worrying-and-love-ai-konstantin-kisin/43cbd58d-d190-4b52-b6b8-a48a3fcf6dda"
 audio_url: "https://pocketcasts.com/podcast/triggernometry/f2902cd0-2c84-0136-c266-7d73a919276a/how-i-learned-to-stop-worrying-and-love-ai-konstantin-kisin/43cbd58d-d190-4b52-b6b8-a48a3fcf6dda"
 feed_guid: null
-feed_url: "https://feeds.megaphone.fm/AALT9618167458"
+feed_url: null
 published_at: null
 published_local_date: null
 played_date: 2026-12-08
@@ -14,8 +14,8 @@ played_at: "2026-12-08T12:00:00Z"
 play_count: 1
 duration_seconds: 660
 source: pocketcasts-history-browser
-played_label: Yesterday
-history_order: 2
+played_label: December 8
+history_order: 3
 played_at_precision: date-from-history-label
 progress_percent: null
 listened_seconds: null
