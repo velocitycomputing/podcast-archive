@@ -6,7 +6,7 @@ podcast_title: Moonshots with Peter Diamandis
 url: "https://pocketcasts.com/podcast/moonshots-with-peter-diamandis/82a3e000-26f8-013b-ef5a-0acc26574db2/why-elon-musks-teslaspacex-merger-collapsed-and-when-it-comes-back-ep320/bb953964-3856-4397-b796-96880db32a0e"
 audio_url: "https://pocketcasts.com/podcast/moonshots-with-peter-diamandis/82a3e000-26f8-013b-ef5a-0acc26574db2/why-elon-musks-teslaspacex-merger-collapsed-and-when-it-comes-back-ep320/bb953964-3856-4397-b796-96880db32a0e"
 feed_guid: null
-feed_url: "https://feeds.megaphone.fm/DVVTS2890392624"
+feed_url: null
 published_at: null
 published_local_date: null
 played_date: 2026-12-09
@@ -14,7 +14,7 @@ played_at: "2026-12-09T12:00:00Z"
 play_count: 1
 duration_seconds: 3060
 source: pocketcasts-history-browser
-played_label: Yesterday
+played_label: December 9
 history_order: 1
 played_at_precision: date-from-history-label
 progress_percent: null
