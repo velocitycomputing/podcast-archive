@@ -6,10 +6,10 @@ Total episodes: 406.
 
 | Played | Podcast | Title | Tags | Status |
 |---|---|---|---|---|
-| 2026-12-10 | November 4 | [The End of Trumpism](episodes/november-4/2026-12-10-the-end-of-trumpism.md) | us-decline, marker:apob | new |
-| 2026-12-10 | November 7 | [How the Democrats Did It](episodes/november-7/2026-12-10-how-the-democrats-did-it.md) |  | new |
-| 2026-12-10 | October 27 | [Nate Silver Predicts a ‘Momentous’ Midterm](episodes/october-27/2026-12-10-nate-silver-predicts-a-momento.md) | .research.json, research/*.md | new |
-| 2026-12-10 | October 30 | [#500 - The Playing Animal](episodes/october-30/2026-12-10-500-the-playing-animal.md) | primary-source-video, system:cognitive, intervention:lifestyle | new |
+| 2026-12-11 | November 4 | [The End of Trumpism](episodes/november-4/2026-12-11-the-end-of-trumpism.md) | us-decline, marker:apob | new |
+| 2026-12-11 | November 7 | [How the Democrats Did It](episodes/november-7/2026-12-11-how-the-democrats-did-it.md) |  | new |
+| 2026-12-11 | October 27 | [Nate Silver Predicts a ‘Momentous’ Midterm](episodes/october-27/2026-12-11-nate-silver-predicts-a-momento.md) | .research.json, research/*.md | new |
+| 2026-12-11 | October 30 | [#500 - The Playing Animal](episodes/october-30/2026-12-11-500-the-playing-animal.md) | primary-source-video, system:cognitive, intervention:lifestyle | new |
 | 2026-12-09 | Moonshots with Peter Diamandis | [Why Elon Musk's Tesla–SpaceX Merger Collapsed (and When It …](episodes/moonshots-with-peter-diamandis/2026-12-09-why-elon-musk-s-tesla-spacex-m.md) | .research.json, tags:, research/*.md, system:<area> | new |
 | 2026-12-09 | November 20 | [How Do You Investigate a President This Corrupt?](episodes/november-20/2026-12-09-how-do-you-investigate-a-presi.md) |  | new |
 | 2026-12-08 | November 11 | [#502 - The Rebuke](episodes/november-11/2026-12-08-502-the-rebuke.md) |  | new |
