@@ -6,7 +6,7 @@ podcast_title: "Tom Bilyeu's Impact Theory"
 url: "https://pocketcasts.com/podcast/tom-bilyeus-impact-theory/260af430-b4ea-0134-106e-25324e2a541d/the-markets-are-getting-hammered-as-an-avalanche-of-ai-warning-signs-are-flashing-red-the-tom-bilyeu-show/a0e523b4-715e-4b62-b8b2-4b0342e2e434"
 audio_url: "https://pocketcasts.com/podcast/tom-bilyeus-impact-theory/260af430-b4ea-0134-106e-25324e2a541d/the-markets-are-getting-hammered-as-an-avalanche-of-ai-warning-signs-are-flashing-red-the-tom-bilyeu-show/a0e523b4-715e-4b62-b8b2-4b0342e2e434"
 feed_guid: null
-feed_url: "https://rss.pdrl.fm/02d1c6/rss.art19.com/tom-bilyeus-impact-theory"
+feed_url: null
 published_at: null
 published_local_date: null
 played_date: 2026-12-11
@@ -14,8 +14,8 @@ played_at: "2026-12-11T12:00:00Z"
 play_count: 1
 duration_seconds: 5
 source: pocketcasts-history-browser
-played_label: Yesterday
-history_order: 1
+played_label: December 11
+history_order: 7
 played_at_precision: date-from-history-label
 progress_percent: null
 listened_seconds: null
