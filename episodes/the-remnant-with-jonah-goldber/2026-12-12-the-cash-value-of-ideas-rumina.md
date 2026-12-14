@@ -6,7 +6,7 @@ podcast_title: The Remnant with Jonah Goldberg
 url: "https://pocketcasts.com/podcast/the-remnant-with-jonah-goldberg/b40d5450-89f2-0135-9037-63f4b61a9224/the-cash-value-of-ideas-ruminant/b05fd783-5c6d-4b80-82e2-1f5a7c0124a6"
 audio_url: "https://pocketcasts.com/podcast/the-remnant-with-jonah-goldberg/b40d5450-89f2-0135-9037-63f4b61a9224/the-cash-value-of-ideas-ruminant/b05fd783-5c6d-4b80-82e2-1f5a7c0124a6"
 feed_guid: null
-feed_url: "https://feeds.megaphone.fm/DISPME4897766830"
+feed_url: null
 published_at: null
 published_local_date: null
 played_date: 2026-12-12
@@ -14,8 +14,8 @@ played_at: "2026-12-12T12:00:00Z"
 play_count: 1
 duration_seconds: 1500
 source: pocketcasts-history-browser
-played_label: Yesterday
-history_order: 2
+played_label: December 12
+history_order: 4
 played_at_precision: date-from-history-label
 progress_percent: null
 listened_seconds: null

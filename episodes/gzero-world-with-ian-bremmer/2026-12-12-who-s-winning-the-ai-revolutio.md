@@ -6,7 +6,7 @@ podcast_title: GZERO World with Ian Bremmer
 url: "https://pocketcasts.com/podcast/gzero-world-with-ian-bremmer/7fc5a370-8ff6-0135-9ced-5bb073f92b78/whos-winning-the-ai-revolution/be240e37-6f4b-4760-9ca3-932f236a9ce4"
 audio_url: "https://pocketcasts.com/podcast/gzero-world-with-ian-bremmer/7fc5a370-8ff6-0135-9ced-5bb073f92b78/whos-winning-the-ai-revolution/be240e37-6f4b-4760-9ca3-932f236a9ce4"
 feed_guid: null
-feed_url: "https://feeds.simplecast.com/ibBxsiVV"
+feed_url: null
 published_at: null
 published_local_date: null
 played_date: 2026-12-12
@@ -14,8 +14,8 @@ played_at: "2026-12-12T12:00:00Z"
 play_count: 1
 duration_seconds: 1320
 source: pocketcasts-history-browser
-played_label: Yesterday
-history_order: 5
+played_label: December 12
+history_order: 7
 played_at_precision: date-from-history-label
 progress_percent: null
 listened_seconds: null

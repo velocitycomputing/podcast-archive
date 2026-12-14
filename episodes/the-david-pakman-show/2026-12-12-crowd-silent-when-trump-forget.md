@@ -6,7 +6,7 @@ podcast_title: The David Pakman Show
 url: "https://pocketcasts.com/podcast/the-david-pakman-show/9943a3c0-3e6b-012e-14bc-00163e1b201c/crowd-silent-when-trump-forgets-when-and-where-he-is/2c6449a4-99b2-4d8f-8bb0-f6026d3110a9"
 audio_url: "https://pocketcasts.com/podcast/the-david-pakman-show/9943a3c0-3e6b-012e-14bc-00163e1b201c/crowd-silent-when-trump-forgets-when-and-where-he-is/2c6449a4-99b2-4d8f-8bb0-f6026d3110a9"
 feed_guid: null
-feed_url: "https://feeds.megaphone.fm/SHHWD4599743349"
+feed_url: null
 published_at: null
 published_local_date: null
 played_date: 2026-12-12
@@ -14,8 +14,8 @@ played_at: "2026-12-12T12:00:00Z"
 play_count: 1
 duration_seconds: 1380
 source: pocketcasts-history-browser
-played_label: Yesterday
-history_order: 3
+played_label: December 12
+history_order: 5
 played_at_precision: date-from-history-label
 progress_percent: null
 listened_seconds: null
