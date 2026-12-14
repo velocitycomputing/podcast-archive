@@ -6,7 +6,7 @@ podcast_title: TRIGGERnometry
 url: "https://pocketcasts.com/podcast/triggernometry/f2902cd0-2c84-0136-c266-7d73a919276a/social-media-executives-belong-in-hell-jonathan-haidt/7b3582bb-8f1b-4fbe-823f-e8bc45ace85f"
 audio_url: "https://pocketcasts.com/podcast/triggernometry/f2902cd0-2c84-0136-c266-7d73a919276a/social-media-executives-belong-in-hell-jonathan-haidt/7b3582bb-8f1b-4fbe-823f-e8bc45ace85f"
 feed_guid: null
-feed_url: "https://feeds.megaphone.fm/AALT9618167458"
+feed_url: null
 published_at: null
 published_local_date: null
 played_date: 2026-12-12
@@ -14,8 +14,8 @@ played_at: "2026-12-12T12:00:00Z"
 play_count: 1
 duration_seconds: 3660
 source: pocketcasts-history-browser
-played_label: Yesterday
-history_order: 4
+played_label: December 12
+history_order: 6
 played_at_precision: date-from-history-label
 progress_percent: null
 listened_seconds: null

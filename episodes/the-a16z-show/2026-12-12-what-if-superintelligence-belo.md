@@ -6,7 +6,7 @@ podcast_title: The a16z Show
 url: "https://pocketcasts.com/podcast/the-a16z-show/20a7ca40-9128-0131-8b7f-723c91aeae46/what-if-superintelligence-belonged-to-everyone-prime-intellect/fbb9fe75-8514-4392-845d-14ffc8dab48e"
 audio_url: "https://pocketcasts.com/podcast/the-a16z-show/20a7ca40-9128-0131-8b7f-723c91aeae46/what-if-superintelligence-belonged-to-everyone-prime-intellect/fbb9fe75-8514-4392-845d-14ffc8dab48e"
 feed_guid: null
-feed_url: "https://feeds.simplecast.com/JGE3yC0V"
+feed_url: null
 published_at: null
 published_local_date: null
 played_date: 2026-12-12
@@ -14,8 +14,8 @@ played_at: "2026-12-12T12:00:00Z"
 play_count: 1
 duration_seconds: 60
 source: pocketcasts-history-browser
-played_label: Yesterday
-history_order: 6
+played_label: December 12
+history_order: 8
 played_at_precision: date-from-history-label
 progress_percent: null
 listened_seconds: null
