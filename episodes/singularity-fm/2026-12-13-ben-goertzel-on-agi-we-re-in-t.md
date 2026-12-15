@@ -6,7 +6,7 @@ podcast_title: Singularity.FM
 url: "https://pocketcasts.com/podcast/singularityfm/220196b0-5d6e-012e-2467-00163e1b201c/ben-goertzel-on-agi-were-in-the-late-pre-singularity/aaec626d-440f-42d6-8460-0b3c1bc61cb4"
 audio_url: "https://pocketcasts.com/podcast/singularityfm/220196b0-5d6e-012e-2467-00163e1b201c/ben-goertzel-on-agi-were-in-the-late-pre-singularity/aaec626d-440f-42d6-8460-0b3c1bc61cb4"
 feed_guid: null
-feed_url: "https://feeds.feedburner.com/SingularityWeblogPodcasts"
+feed_url: null
 published_at: null
 published_local_date: null
 played_date: 2026-12-13
@@ -14,8 +14,8 @@ played_at: "2026-12-13T12:00:00Z"
 play_count: 1
 duration_seconds: 5160
 source: pocketcasts-history-browser
-played_label: Yesterday
-history_order: 2
+played_label: December 13
+history_order: 4
 played_at_precision: date-from-history-label
 progress_percent: null
 listened_seconds: null
