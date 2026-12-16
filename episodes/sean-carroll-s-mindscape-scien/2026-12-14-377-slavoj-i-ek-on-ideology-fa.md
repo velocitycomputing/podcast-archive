@@ -6,7 +6,7 @@ podcast_title: "Sean Carroll's Mindscape: Science, Society, Philosophy, Culture,
 url: "https://pocketcasts.com/podcast/sean-carrolls-mindscape-science-society-philosophy-culture-arts-and-ideas/effb1f10-6067-0136-4e65-69745d675bc7/377-slavoj-%C5%BEi%C5%BEek-on-ideology-fascism-humanism-and-history/4a5a424e-6bf9-47cb-9d31-576aaa8e5103"
 audio_url: "https://pocketcasts.com/podcast/sean-carrolls-mindscape-science-society-philosophy-culture-arts-and-ideas/effb1f10-6067-0136-4e65-69745d675bc7/377-slavoj-%C5%BEi%C5%BEek-on-ideology-fascism-humanism-and-history/4a5a424e-6bf9-47cb-9d31-576aaa8e5103"
 feed_guid: null
-feed_url: "https://rss.libsyn.com/shows/604590/destinations/5264190.xml"
+feed_url: null
 published_at: null
 published_local_date: null
 played_date: 2026-12-14
@@ -14,8 +14,8 @@ played_at: "2026-12-14T12:00:00Z"
 play_count: 1
 duration_seconds: 4380
 source: pocketcasts-history-browser
-played_label: Yesterday
-history_order: 1
+played_label: December 14
+history_order: 2
 played_at_precision: date-from-history-label
 progress_percent: null
 listened_seconds: null
