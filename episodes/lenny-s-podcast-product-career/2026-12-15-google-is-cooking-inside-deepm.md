@@ -6,7 +6,7 @@ podcast_title: "Lenny's Podcast: Product | Career | Growth"
 url: "https://pocketcasts.com/podcast/lennys-podcast-product-career-growth/aff3edd0-c8a4-013a-d954-0acc26574db2/google-is-cooking-inside-deepminds-non-stop-push-to-win-the-frontier/3bf10431-6661-4ffb-b02a-3ac378ab1f6f"
 audio_url: "https://pocketcasts.com/podcast/lennys-podcast-product-career-growth/aff3edd0-c8a4-013a-d954-0acc26574db2/google-is-cooking-inside-deepminds-non-stop-push-to-win-the-frontier/3bf10431-6661-4ffb-b02a-3ac378ab1f6f"
 feed_guid: null
-feed_url: "https://api.substack.com/feed/podcast/10845.rss"
+feed_url: null
 published_at: null
 published_local_date: null
 played_date: 2026-12-15
@@ -14,8 +14,8 @@ played_at: "2026-12-15T12:00:00Z"
 play_count: 1
 duration_seconds: 1680
 source: pocketcasts-history-browser
-played_label: Yesterday
-history_order: 1
+played_label: December 15
+history_order: 5
 played_at_precision: date-from-history-label
 progress_percent: null
 listened_seconds: null
