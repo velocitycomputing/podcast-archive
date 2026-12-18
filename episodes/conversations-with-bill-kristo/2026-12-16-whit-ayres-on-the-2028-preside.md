@@ -6,7 +6,7 @@ podcast_title: Conversations with Bill Kristol
 url: "https://pocketcasts.com/podcast/conversations-with-bill-kristol/ddec0d60-3644-0132-c13a-5f4c86fd3263/whit-ayres-on-the-2028-presidential-race-a-first-look/e0855c6d-d884-477d-9416-6691491dcd87"
 audio_url: "https://pocketcasts.com/podcast/conversations-with-bill-kristol/ddec0d60-3644-0132-c13a-5f4c86fd3263/whit-ayres-on-the-2028-presidential-race-a-first-look/e0855c6d-d884-477d-9416-6691491dcd87"
 feed_guid: null
-feed_url: "https://feeds.simplecast.com/Wd9bb7wU"
+feed_url: null
 published_at: null
 published_local_date: null
 played_date: 2026-12-16
@@ -14,8 +14,8 @@ played_at: "2026-12-16T12:00:00Z"
 play_count: 1
 duration_seconds: 120
 source: pocketcasts-history-browser
-played_label: Yesterday
-history_order: 1
+played_label: December 16
+history_order: 3
 played_at_precision: date-from-history-label
 progress_percent: null
 listened_seconds: null

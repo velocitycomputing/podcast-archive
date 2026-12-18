@@ -6,7 +6,7 @@ podcast_title: Moonshots with Peter Diamandis
 url: "https://pocketcasts.com/podcast/moonshots-with-peter-diamandis/82a3e000-26f8-013b-ef5a-0acc26574db2/openais-gpt-63-astra-the-model-that-works-for-a-full-day-at-110th-the-cost-ep-322/3b53c3d7-bd41-4c23-91fc-e2bfbb7d2cb1"
 audio_url: "https://pocketcasts.com/podcast/moonshots-with-peter-diamandis/82a3e000-26f8-013b-ef5a-0acc26574db2/openais-gpt-63-astra-the-model-that-works-for-a-full-day-at-110th-the-cost-ep-322/3b53c3d7-bd41-4c23-91fc-e2bfbb7d2cb1"
 feed_guid: null
-feed_url: "https://feeds.megaphone.fm/DVVTS2890392624"
+feed_url: null
 published_at: null
 published_local_date: null
 played_date: 2026-12-15
@@ -15,7 +15,7 @@ play_count: 1
 duration_seconds: 4380
 source: pocketcasts-history-browser
 played_label: December 15
-history_order: 2
+history_order: 4
 played_at_precision: date-from-history-label
 progress_percent: null
 listened_seconds: null
