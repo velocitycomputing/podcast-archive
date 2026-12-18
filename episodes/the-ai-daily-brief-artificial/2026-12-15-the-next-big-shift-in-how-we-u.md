@@ -6,7 +6,7 @@ podcast_title: "The AI Daily Brief: Artificial Intelligence News and Analysis"
 url: "https://pocketcasts.com/podcast/the-ai-daily-brief-artificial-intelligence-news-and-analysis/d41026a0-bb2a-013b-f3ee-0acc26574db2/the-next-big-shift-in-how-we-use-ai/fff9edad-1ec2-42f5-8ef6-7528ab152760"
 audio_url: "https://pocketcasts.com/podcast/the-ai-daily-brief-artificial-intelligence-news-and-analysis/d41026a0-bb2a-013b-f3ee-0acc26574db2/the-next-big-shift-in-how-we-use-ai/fff9edad-1ec2-42f5-8ef6-7528ab152760"
 feed_guid: null
-feed_url: "https://anchor.fm/s/f7cac464/podcast/rss"
+feed_url: null
 published_at: null
 published_local_date: null
 played_date: 2026-12-15
@@ -15,7 +15,7 @@ play_count: 1
 duration_seconds: 240
 source: pocketcasts-history-browser
 played_label: December 15
-history_order: 4
+history_order: 6
 played_at_precision: date-from-history-label
 progress_percent: null
 listened_seconds: null

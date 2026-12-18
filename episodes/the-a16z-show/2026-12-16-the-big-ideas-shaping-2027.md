@@ -6,7 +6,7 @@ podcast_title: The a16z Show
 url: "https://pocketcasts.com/podcast/the-a16z-show/20a7ca40-9128-0131-8b7f-723c91aeae46/the-big-ideas-shaping-2027/0686138b-3955-44ac-a3c8-b158a31acc4b"
 audio_url: "https://pocketcasts.com/podcast/the-a16z-show/20a7ca40-9128-0131-8b7f-723c91aeae46/the-big-ideas-shaping-2027/0686138b-3955-44ac-a3c8-b158a31acc4b"
 feed_guid: null
-feed_url: "https://feeds.simplecast.com/JGE3yC0V"
+feed_url: null
 published_at: null
 published_local_date: null
 played_date: 2026-12-16
@@ -14,8 +14,8 @@ played_at: "2026-12-16T12:00:00Z"
 play_count: 1
 duration_seconds: 1440
 source: pocketcasts-history-browser
-played_label: Yesterday
-history_order: 3
+played_label: December 16
+history_order: 5
 played_at_precision: date-from-history-label
 progress_percent: null
 listened_seconds: null
