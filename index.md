@@ -6,11 +6,11 @@ Total episodes: 425.
 
 | Played | Podcast | Title | Tags | Status |
 |---|---|---|---|---|
-| 2026-12-18 | November 11 | [#502 - The Rebuke](episodes/november-11/2026-12-18-502-the-rebuke.md) |  | new |
-| 2026-12-18 | November 20 | [How Do You Investigate a President This Corrupt?](episodes/november-20/2026-12-18-how-do-you-investigate-a-presi.md) |  | new |
-| 2026-12-18 | November 4 | [The End of Trumpism](episodes/november-4/2026-12-18-the-end-of-trumpism.md) | us-decline, marker:apob | new |
-| 2026-12-18 | November 7 | [How the Democrats Did It](episodes/november-7/2026-12-18-how-the-democrats-did-it.md) |  | new |
-| 2026-12-18 | October 30 | [#500 - The Playing Animal](episodes/october-30/2026-12-18-500-the-playing-animal.md) | primary-source-video, system:cognitive, intervention:lifestyle | new |
+| 2026-12-19 | November 11 | [#502 - The Rebuke](episodes/november-11/2026-12-19-502-the-rebuke.md) |  | new |
+| 2026-12-19 | November 20 | [How Do You Investigate a President This Corrupt?](episodes/november-20/2026-12-19-how-do-you-investigate-a-presi.md) |  | new |
+| 2026-12-19 | November 4 | [The End of Trumpism](episodes/november-4/2026-12-19-the-end-of-trumpism.md) | us-decline, marker:apob | new |
+| 2026-12-19 | November 7 | [How the Democrats Did It](episodes/november-7/2026-12-19-how-the-democrats-did-it.md) |  | new |
+| 2026-12-19 | October 30 | [#500 - The Playing Animal](episodes/october-30/2026-12-19-500-the-playing-animal.md) | primary-source-video, system:cognitive, intervention:lifestyle | new |
 | 2026-12-17 | ChinaPower | [U.S.-China Relations After the Midterms: A Conversation wit…](episodes/chinapower/2026-12-17-u-s-china-relations-after-the.md) | .research.json, geopolitics, primary-source-video, system:<area> | new |
 | 2026-12-17 | The Tim Ferriss Show | [#894: The Brain Health Episode — Dr. Rhonda Patrick and Tim…](episodes/the-tim-ferriss-show/2026-12-17-894-the-brain-health-episode.md) | .research.json, research/*.md, primary-source-video, system:<area> | new |
 | 2026-12-16 | Conversations with Bill Kristol | [Whit Ayres on the 2028 Presidential Race: A First Look](episodes/conversations-with-bill-kristo/2026-12-16-whit-ayres-on-the-2028-preside.md) | primary-source-video, marker:hscrp | new |

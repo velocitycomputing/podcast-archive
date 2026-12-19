@@ -6,7 +6,7 @@ podcast_title: ChinaPower
 url: "https://pocketcasts.com/podcast/chinapower/abc207e0-468d-0134-eba6-0d50f522381b/us-china-relations-after-the-midterms-a-conversation-with-mira-rapp-hooper-and-xin-qiang/7dd7e21c-2994-424a-82e5-9b918a0e1deb"
 audio_url: "https://pocketcasts.com/podcast/chinapower/abc207e0-468d-0134-eba6-0d50f522381b/us-china-relations-after-the-midterms-a-conversation-with-mira-rapp-hooper-and-xin-qiang/7dd7e21c-2994-424a-82e5-9b918a0e1deb"
 feed_guid: null
-feed_url: "https://feeds.megaphone.fm/CSIS6301448962"
+feed_url: null
 published_at: null
 published_local_date: null
 played_date: 2026-12-17
@@ -14,7 +14,7 @@ played_at: "2026-12-17T12:00:00Z"
 play_count: 1
 duration_seconds: 3180
 source: pocketcasts-history-browser
-played_label: Yesterday
+played_label: December 17
 history_order: 2
 played_at_precision: date-from-history-label
 progress_percent: null
