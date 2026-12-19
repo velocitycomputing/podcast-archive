@@ -6,7 +6,7 @@ podcast_title: The Tim Ferriss Show
 url: "https://pocketcasts.com/podcast/the-tim-ferriss-show/046f9e00-a81a-0131-c656-723c91aeae46/894-the-brain-health-episode-dr-rhonda-patrick-and-tim-compare-notes-on-trying-to-lower-alzheimers-and-parkinsons-risk-with-food-supplements-fasting-exercise-and-sleep/df35b9e8-6dc2-48fb-a255-b99832958c92"
 audio_url: "https://pocketcasts.com/podcast/the-tim-ferriss-show/046f9e00-a81a-0131-c656-723c91aeae46/894-the-brain-health-episode-dr-rhonda-patrick-and-tim-compare-notes-on-trying-to-lower-alzheimers-and-parkinsons-risk-with-food-supplements-fasting-exercise-and-sleep/df35b9e8-6dc2-48fb-a255-b99832958c92"
 feed_guid: null
-feed_url: "https://rss.art19.com/tim-ferriss-show"
+feed_url: null
 published_at: null
 published_local_date: null
 played_date: 2026-12-17
@@ -14,7 +14,7 @@ played_at: "2026-12-17T12:00:00Z"
 play_count: 1
 duration_seconds: 3720
 source: pocketcasts-history-browser
-played_label: Yesterday
+played_label: December 17
 history_order: 1
 played_at_precision: date-from-history-label
 progress_percent: null
