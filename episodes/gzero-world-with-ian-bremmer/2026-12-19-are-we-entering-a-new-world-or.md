@@ -6,7 +6,7 @@ podcast_title: GZERO World with Ian Bremmer
 url: "https://pocketcasts.com/podcast/gzero-world-with-ian-bremmer/7fc5a370-8ff6-0135-9ced-5bb073f92b78/are-we-entering-a-new-world-order-with-francis-fukuyama/4c1c6767-9e7c-4c8c-9bdd-cef9ed6e3435"
 audio_url: "https://pocketcasts.com/podcast/gzero-world-with-ian-bremmer/7fc5a370-8ff6-0135-9ced-5bb073f92b78/are-we-entering-a-new-world-order-with-francis-fukuyama/4c1c6767-9e7c-4c8c-9bdd-cef9ed6e3435"
 feed_guid: null
-feed_url: "https://feeds.simplecast.com/ibBxsiVV"
+feed_url: null
 published_at: null
 published_local_date: null
 played_date: 2026-12-19
@@ -14,8 +14,8 @@ played_at: "2026-12-19T12:00:00Z"
 play_count: 1
 duration_seconds: 1140
 source: pocketcasts-history-browser
-played_label: Yesterday
-history_order: 1
+played_label: December 19
+history_order: 2
 played_at_precision: date-from-history-label
 progress_percent: null
 listened_seconds: null
