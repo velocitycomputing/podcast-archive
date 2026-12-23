@@ -6,7 +6,7 @@ podcast_title: The Foreign Affairs Interview
 url: "https://pocketcasts.com/podcast/the-foreign-affairs-interview/e2f31bf0-b915-013a-d903-0acc26574db2/the-world-xi-wants-a-conversation-with-kevin-rudd/4c49d163-6cd6-47df-a1e7-06bb054b1a65"
 audio_url: "https://pocketcasts.com/podcast/the-foreign-affairs-interview/e2f31bf0-b915-013a-d903-0acc26574db2/the-world-xi-wants-a-conversation-with-kevin-rudd/4c49d163-6cd6-47df-a1e7-06bb054b1a65"
 feed_guid: null
-feed_url: "https://feed.podbean.com/foreignaffairsmagazine/feed.xml"
+feed_url: null
 published_at: null
 published_local_date: null
 played_date: 2026-12-21
@@ -14,8 +14,8 @@ played_at: "2026-12-21T12:00:00Z"
 play_count: 1
 duration_seconds: 2520
 source: pocketcasts-history-browser
-played_label: Yesterday
-history_order: 2
+played_label: December 21
+history_order: 3
 played_at_precision: date-from-history-label
 progress_percent: null
 listened_seconds: null

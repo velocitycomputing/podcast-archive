@@ -6,15 +6,15 @@ podcast_title: "The AI Daily Brief: Artificial Intelligence News and Analysis"
 url: "https://pocketcasts.com/podcast/the-ai-daily-brief-artificial-intelligence-news-and-analysis/d41026a0-bb2a-013b-f3ee-0acc26574db2/why-anthropic-wont-let-you-use-its-most-powerful-claude/aff1c502-4c8c-4467-b94e-d52b6257847c"
 audio_url: "https://pocketcasts.com/podcast/the-ai-daily-brief-artificial-intelligence-news-and-analysis/d41026a0-bb2a-013b-f3ee-0acc26574db2/why-anthropic-wont-let-you-use-its-most-powerful-claude/aff1c502-4c8c-4467-b94e-d52b6257847c"
 feed_guid: null
-feed_url: "https://anchor.fm/s/f7cac464/podcast/rss"
+feed_url: null
 published_at: null
 published_local_date: null
 played_date: 2026-12-21
 played_at: "2026-12-21T12:00:00Z"
 play_count: 1
-duration_seconds: 1800
+duration_seconds: 22
 source: pocketcasts-history-browser
-played_label: Yesterday
+played_label: December 21
 history_order: 1
 played_at_precision: date-from-history-label
 progress_percent: null
