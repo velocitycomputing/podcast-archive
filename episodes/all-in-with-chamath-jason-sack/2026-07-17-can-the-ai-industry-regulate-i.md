@@ -3,14 +3,14 @@ episode_id: 64421921-ebab-444e-b9a9-a047638c4501
 title: Can the AI Industry Regulate Itself? Stripe Wants PayPal, China Catches Up, NY Bans Datacenters
 podcast_title: All-In with Chamath, Jason, Sacks & Friedberg
 url: "https://pocketcasts.com/podcast/all-in-with-chamath-jason-sacks-friedberg/299aad50-48a3-0138-976e-0acc26574db2/can-the-ai-industry-regulate-itself-stripe-wants-paypal-china-catches-up-ny-bans-datacenters/64421921-ebab-444e-b9a9-a047638c4501"
-played_date: 2026-07-17
-played_at: "2026-07-17T12:00:00Z"
+played_date: 2026-07-23
+played_at: "2026-07-23T15:20:30Z"
 play_count: 1
 duration_seconds: 5340
 source: pocketcasts-history-browser
 played_label: July 17
 history_order: 17
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: [research, primary-source-video]
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-07-17
 ---
 
 ## Summary

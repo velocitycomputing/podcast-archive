@@ -3,14 +3,14 @@ episode_id: 19c3f703-05f9-4ef0-88a5-21c46f2cd050
 title: "The Uses of Marxism | Interview: Tyler Austin Harper"
 podcast_title: The Remnant with Jonah Goldberg
 url: "https://pocketcasts.com/podcast/the-remnant-with-jonah-goldberg/b40d5450-89f2-0135-9037-63f4b61a9224/the-uses-of-marxism-interview-tyler-austin-harper/19c3f703-05f9-4ef0-88a5-21c46f2cd050"
-played_date: 2026-04-29
-played_at: "2026-04-29T12:00:00Z"
+played_date: 2026-06-10
+played_at: "2026-06-10T15:01:18Z"
 play_count: 1
 duration_seconds: 4620
 source: pocketcasts-history-browser
 played_label: April 29
 history_order: 56
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-04-29
 ---
 
 ## Summary

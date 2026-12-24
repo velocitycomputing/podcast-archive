@@ -3,14 +3,14 @@ episode_id: 96db54c8-591e-4ad0-b543-ddbfb32586a8
 title: Is Kimi K3 Really Fable Class?
 podcast_title: "The AI Daily Brief: Artificial Intelligence News and Analysis"
 url: "https://pocketcasts.com/podcast/the-ai-daily-brief-artificial-intelligence-news-and-analysis/d41026a0-bb2a-013b-f3ee-0acc26574db2/is-kimi-k3-really-fable-class/96db54c8-591e-4ad0-b543-ddbfb32586a8"
-played_date: 2026-07-17
-played_at: "2026-07-17T12:00:00Z"
+played_date: 2026-07-23
+played_at: "2026-07-23T15:20:30Z"
 play_count: 1
 duration_seconds: 1680
 source: pocketcasts-history-browser
 played_label: July 17
 history_order: 17
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-07-17
 ---
 
 ## Summary

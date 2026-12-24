@@ -3,14 +3,14 @@ episode_id: cd0c035e-c888-4d28-8875-d1cfa709d69e
 title: "Thomas Laffont: The $4T AI IPO Wave, 2026's Unicorn Economy, and the 10X Paradox"
 podcast_title: All-In with Chamath, Jason, Sacks & Friedberg
 url: "https://pocketcasts.com/podcast/all-in-with-chamath-jason-sacks-friedberg/299aad50-48a3-0138-976e-0acc26574db2/thomas-laffont-the-4t-ai-ipo-wave-2026s-unicorn-economy-and-the-10x-paradox/cd0c035e-c888-4d28-8875-d1cfa709d69e"
-played_date: 2026-06-04
-played_at: "2026-06-04T12:00:00Z"
+played_date: 2026-06-26
+played_at: "2026-06-26T15:01:17Z"
 play_count: 1
 duration_seconds: 1920
 source: pocketcasts-history-browser
 played_label: June 4
 history_order: 53
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-06-04
 ---
 
 ## Summary

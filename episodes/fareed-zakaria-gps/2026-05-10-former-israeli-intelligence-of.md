@@ -3,14 +3,14 @@ episode_id: e19337be-90f4-45b0-83ed-5f6df091b4d6
 title: Former Israeli Intelligence Officer On the Prospects for Peace in Iran
 podcast_title: Fareed Zakaria GPS
 url: "https://pocketcasts.com/podcast/fareed-zakaria-gps/85f383f0-1e6a-012e-0210-00163e1b201c/former-israeli-intelligence-officer-on-the-prospects-for-peace-in-iran/e19337be-90f4-45b0-83ed-5f6df091b4d6"
-played_date: 2026-05-10
-played_at: "2026-05-10T12:00:00Z"
+played_date: 2026-06-14
+played_at: "2026-06-14T15:01:36Z"
 play_count: 1
 duration_seconds: 2400
 source: pocketcasts-history-browser
 played_label: May 10
 history_order: 79
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: [geopolitics, primary-source-video]
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-05-10
 ---
 
 ## Summary

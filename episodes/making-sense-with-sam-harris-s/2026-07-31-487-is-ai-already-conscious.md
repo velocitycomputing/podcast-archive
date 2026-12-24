@@ -3,14 +3,14 @@ episode_id: 1e4dde3a-677d-41f7-907a-39ecd7cac028
 title: "#487 - Is AI Already Conscious?"
 podcast_title: Making Sense with Sam Harris - Subscriber Content
 url: "https://pocketcasts.com/podcast/making-sense-with-sam-harris-subscriber-content/1d724220-02ca-0139-4187-0acc26574db2/487-is-ai-already-conscious/1e4dde3a-677d-41f7-907a-39ecd7cac028"
-played_date: 2026-07-31
-played_at: "2026-07-31T12:00:00Z"
+played_date: 2026-08-06
+played_at: "2026-08-06T15:10:52Z"
 play_count: 1
 duration_seconds: 5100
 source: pocketcasts-history-browser
 played_label: July 31
 history_order: 8
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-07-31
 ---
 
 ## Summary

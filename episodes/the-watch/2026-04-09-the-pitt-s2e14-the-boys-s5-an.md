@@ -3,14 +3,14 @@ episode_id: 4f1a7537-b8ae-4dbf-ba06-63972cdd2f41
 title: "‘The Pitt’ S2E14, ‘The Boys’ S5, and ‘Your Friends and Neighbors’ S2. Plus, ‘The Punisher: One Last Kill’ Trailer and ‘Top Chef’ S23E5."
 podcast_title: The Watch
 url: "https://pocketcasts.com/podcast/the-watch/792fcb40-f630-0133-9c6b-59d98c6b72b8/the-pitt-s2e14-the-boys-s5-and-your-friends-and-neighbors-s2-plus-the-punisher-one-last-kill-trailer-and-top-chef-s23e5/4f1a7537-b8ae-4dbf-ba06-63972cdd2f41"
-played_date: 2026-04-09
-played_at: "2026-04-09T12:00:00Z"
+played_date: 2026-05-27
+played_at: "2026-05-27T15:00:45Z"
 play_count: 1
 duration_seconds: 1320
 source: pocketcasts-history-browser
 played_label: April 9
 history_order: 22
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-04-09
 ---
 
 ## Summary

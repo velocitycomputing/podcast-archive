@@ -3,14 +3,14 @@ episode_id: af0a10ab-e266-4bfc-826f-1c87ca419cbc
 title: "The New Way Of The Superior Man - David Deida (1st interview in a decade) - #1101"
 podcast_title: Modern Wisdom
 url: "https://pocketcasts.com/podcast/modern-wisdom/98d691a0-f31c-0135-c25e-7d73a919276a/the-new-way-of-the-superior-man-david-deida-1st-interview-in-a-decade-1101/af0a10ab-e266-4bfc-826f-1c87ca419cbc"
-played_date: 2026-05-22
-played_at: "2026-05-22T12:00:00Z"
+played_date: 2026-06-20
+played_at: "2026-06-20T15:03:05Z"
 play_count: 1
 duration_seconds: 5100
 source: pocketcasts-history-browser
 played_label: May 22
 history_order: 71
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-05-22
 ---
 
 ## Summary

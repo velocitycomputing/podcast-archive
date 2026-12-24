@@ -3,14 +3,14 @@ episode_id: 82979b5c-a9ae-43d7-ad59-3421887b44d5
 title: "The AI Token Shortage Begins [AI Monthly Recap]"
 podcast_title: "The AI Daily Brief: Artificial Intelligence News and Analysis"
 url: "https://pocketcasts.com/podcast/the-ai-daily-brief-artificial-intelligence-news-and-analysis/d41026a0-bb2a-013b-f3ee-0acc26574db2/the-ai-token-shortage-begins-ai-monthly-recap/82979b5c-a9ae-43d7-ad59-3421887b44d5"
-played_date: 2026-06-01
-played_at: "2026-06-01T12:00:00Z"
+played_date: 2026-06-23
+played_at: "2026-06-23T15:01:03Z"
 play_count: 1
 duration_seconds: 1680
 source: pocketcasts-history-browser
 played_label: June 1
 history_order: 62
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-06-01
 ---
 
 ## Summary

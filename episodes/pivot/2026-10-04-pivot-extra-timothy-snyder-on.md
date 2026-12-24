@@ -8,15 +8,15 @@ audio_url: "https://pocketcasts.com/podcast/pivot/6fd43fe0-9a3f-0133-2dbd-6dc413
 feed_guid: null
 feed_url: null
 published_at: null
-published_local_date: null
-played_date: 2026-10-04
-played_at: "2026-10-04T12:00:00Z"
+published_local_date: 2026-10-04
+played_date: 2026-10-09
+played_at: "2026-10-09T15:32:41Z"
 play_count: 1
 duration_seconds: 3060
 source: pocketcasts-history-browser
 played_label: October 4
 history_order: 76
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: audio-parakeet-mlx-remote

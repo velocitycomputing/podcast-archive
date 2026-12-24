@@ -8,15 +8,15 @@ audio_url: "https://pocketcasts.com/podcast/tom-bilyeus-impact-theory/260af430-b
 feed_guid: null
 feed_url: null
 published_at: null
-published_local_date: null
-played_date: 2026-12-02
-played_at: "2026-12-02T12:00:00Z"
+published_local_date: 2026-12-02
+played_date: 2026-12-03
+played_at: "2026-12-03T16:21:23Z"
 play_count: 1
 duration_seconds: 7200
 source: pocketcasts-history-browser
 played_label: December 2
 history_order: 40
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: audio-parakeet-mlx-remote

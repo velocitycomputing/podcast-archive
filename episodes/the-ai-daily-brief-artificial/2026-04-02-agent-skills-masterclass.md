@@ -3,14 +3,14 @@ episode_id: df3ca387-172b-41ef-93e4-57b04e4011f8
 title: Agent Skills Masterclass
 podcast_title: "The AI Daily Brief: Artificial Intelligence News and Analysis"
 url: "https://pocketcasts.com/podcast/the-ai-daily-brief-artificial-intelligence-news-and-analysis/d41026a0-bb2a-013b-f3ee-0acc26574db2/agent-skills-masterclass/df3ca387-172b-41ef-93e4-57b04e4011f8"
-played_date: 2026-04-02
-played_at: "2026-04-02T12:00:00Z"
+played_date: 2026-05-22
+played_at: "2026-05-23T02:33:28Z"
 play_count: 1
 duration_seconds: 1980
 source: pocketcasts-history-browser
 played_label: April 2
 history_order: 23
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-04-02
 ---
 
 ## Summary

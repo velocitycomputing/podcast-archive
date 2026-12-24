@@ -3,14 +3,14 @@ episode_id: 040cb783-a8fa-47ae-82ee-d0873401c09a
 title: "The AI Race Nobody Can Win: A Conversation With Sebastian Mallaby"
 podcast_title: The Foreign Affairs Interview
 url: "https://pocketcasts.com/podcast/the-foreign-affairs-interview/e2f31bf0-b915-013a-d903-0acc26574db2/the-ai-race-nobody-can-win-a-conversation-with-sebastian-mallaby/040cb783-a8fa-47ae-82ee-d0873401c09a"
-played_date: 2026-07-02
-played_at: "2026-07-02T12:00:00Z"
+played_date: 2026-07-23
+played_at: "2026-07-23T15:20:30Z"
 play_count: 1
 duration_seconds: 3300
 source: pocketcasts-history-browser
 played_label: July 2
 history_order: 40
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: [geopolitics, us-decline, china-decline, primary-source-video]
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-07-02
 ---
 
 ## Summary

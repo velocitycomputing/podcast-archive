@@ -3,14 +3,14 @@ episode_id: 4996f07d-3a04-42d8-af6b-13e6b278000d
 title: How Dangerous Is an Enlarged Prostate? with Dr. Geo
 podcast_title: The Dr. Geo Prostate Podcast
 url: "https://pocketcasts.com/podcast/the-dr-geo-prostate-podcast/99848060-6a8b-013a-d765-0acc26574db2/how-dangerous-is-an-enlarged-prostate-with-dr-geo/4996f07d-3a04-42d8-af6b-13e6b278000d"
-played_date: 2025-11-06
-played_at: "2025-11-06T12:00:00Z"
+played_date: 2026-05-22
+played_at: "2026-05-23T02:33:28Z"
 play_count: 1
 duration_seconds: 660
 source: pocketcasts-history-browser
 played_label: Nov 6, 2025
 history_order: 23
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: ["condition:bph", "marker:psa", "intervention:medication", "inter
 proposed_entities: [ent-procedure-pae, ent-lab-marker-psa]
 status: new
 routed_to: null
+published_local_date: 2025-11-06
 ---
 
 ## Summary

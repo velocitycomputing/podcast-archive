@@ -8,15 +8,15 @@ audio_url: "https://pocketcasts.com/podcast/slate-news/6c0d2c70-cc61-0133-2e8b-6
 feed_guid: null
 feed_url: null
 published_at: null
-published_local_date: null
-played_date: 2026-10-21
-played_at: "2026-10-21T12:00:00Z"
+published_local_date: 2026-10-21
+played_date: 2026-11-11
+played_at: "2026-11-11T22:41:57Z"
 play_count: 1
 duration_seconds: 2220
 source: pocketcasts-history-browser
 played_label: October 21
 history_order: 79
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: audio-parakeet-mlx-remote

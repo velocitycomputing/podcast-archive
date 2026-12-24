@@ -3,14 +3,14 @@ episode_id: cf142dd1-a280-40f3-b2d6-0b849b8b73d9
 title: "Why History Can't Prepare Us for What's Coming | Alap Shah"
 podcast_title: Hidden Forces
 url: "https://pocketcasts.com/podcast/hidden-forces/a53d8b10-d5ba-0134-ebdd-4114446340cb/why-history-cant-prepare-us-for-whats-coming-alap-shah/cf142dd1-a280-40f3-b2d6-0b849b8b73d9"
-played_date: 2026-06-01
-played_at: "2026-06-01T12:00:00Z"
+played_date: 2026-06-24
+played_at: "2026-06-24T15:02:12Z"
 play_count: 1
 duration_seconds: 3240
 source: pocketcasts-history-browser
 played_label: June 1
 history_order: 59
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-06-01
 ---
 
 ## Summary

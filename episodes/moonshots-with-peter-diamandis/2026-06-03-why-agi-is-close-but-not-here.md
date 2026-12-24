@@ -3,14 +3,14 @@ episode_id: 4712e190-3b11-4b90-a562-c8f7ee4c287d
 title: "Why AGI Is Close but Not Here Yet | Ray Kurzweil | EP #261"
 podcast_title: Moonshots with Peter Diamandis
 url: "https://pocketcasts.com/podcast/moonshots-with-peter-diamandis/82a3e000-26f8-013b-ef5a-0acc26574db2/why-agi-is-close-but-not-here-yet-ray-kurzweil-ep-261/4712e190-3b11-4b90-a562-c8f7ee4c287d"
-played_date: 2026-06-03
-played_at: "2026-06-03T12:00:00Z"
+played_date: 2026-06-30
+played_at: "2026-06-30T15:01:31Z"
 play_count: 1
 duration_seconds: 5580
 source: pocketcasts-history-browser
 played_label: June 3
 history_order: 79
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-06-03
 ---
 
 ## Summary

@@ -3,14 +3,14 @@ episode_id: bf028416-e793-4320-a5f2-a49db41cd69d
 title: Why Only AI Training Can Save the Economy
 podcast_title: "The AI Daily Brief: Artificial Intelligence News and Analysis"
 url: "https://pocketcasts.com/podcast/the-ai-daily-brief-artificial-intelligence-news-and-analysis/d41026a0-bb2a-013b-f3ee-0acc26574db2/why-only-ai-training-can-save-the-economy/bf028416-e793-4320-a5f2-a49db41cd69d"
-played_date: 2026-06-16
-played_at: "2026-06-16T12:00:00Z"
+played_date: 2026-06-26
+played_at: "2026-06-27T01:29:48Z"
 play_count: 1
 duration_seconds: 1320
 source: pocketcasts-history-browser
 played_label: June 16
 history_order: 64
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-06-16
 ---
 
 ## Summary

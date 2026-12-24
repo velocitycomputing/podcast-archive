@@ -3,14 +3,14 @@ episode_id: afabab42-d513-4dc2-9823-5cf5b0e0274a
 title: Harriet Clark spent 37 years visiting her mom in prison
 podcast_title: Fresh Air
 url: "https://pocketcasts.com/podcast/fresh-air/a82455d0-0cc6-012e-fb69-00163e1b201c/harriet-clark-spent-37-years-visiting-her-mom-in-prison/afabab42-d513-4dc2-9823-5cf5b0e0274a"
-played_date: 2026-07-20
-played_at: "2026-07-20T12:00:00Z"
+played_date: 2026-07-23
+played_at: "2026-07-23T15:20:30Z"
 play_count: 1
 duration_seconds: 2580
 source: pocketcasts-history-browser
 played_label: July 20
 history_order: 16
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-07-20
 ---
 
 ## Summary

@@ -3,14 +3,14 @@ episode_id: 731c20a2-2b26-41a9-92e8-c784303b8b58
 title: "The Good Fight Club: Why the Center Left Is Losing, the Squad vs. the Median Voter, and How Patriotism Wins Elections"
 podcast_title: The Good Fight
 url: "https://pocketcasts.com/podcast/the-good-fight/46d67240-c6d4-0134-10da-25324e2a541d/the-good-fight-club-why-the-center-left-is-losing-the-squad-vs-the-median-voter-and-how-patriotism-wins-elections/731c20a2-2b26-41a9-92e8-c784303b8b58"
-played_date: 2026-06-27
-played_at: "2026-06-27T12:00:00Z"
+played_date: 2026-06-29
+played_at: "2026-06-29T15:02:26Z"
 play_count: 1
 duration_seconds: 2940
 source: pocketcasts-history-browser
 played_label: June 27
 history_order: 41
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-06-27
 ---
 
 ## Summary

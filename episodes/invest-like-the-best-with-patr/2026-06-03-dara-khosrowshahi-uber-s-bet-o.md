@@ -3,14 +3,14 @@ episode_id: a50efaa6-496f-429b-b9a7-d8d3c5091083
 title: "Dara Khosrowshahi - Uber's Bet on AVs, AI, and Building a Super-App"
 podcast_title: "Invest Like the Best with Patrick O'Shaughnessy"
 url: "https://pocketcasts.com/podcast/invest-like-the-best-with-patrick-oshaughnessy/c3ce3d20-5ce1-0134-cf69-7b84bf375f4c/dara-khosrowshahi-ubers-bet-on-avs-ai-and-building-a-super-app/a50efaa6-496f-429b-b9a7-d8d3c5091083"
-played_date: 2026-06-03
-played_at: "2026-06-03T12:00:00Z"
+played_date: 2026-06-28
+played_at: "2026-06-28T15:01:45Z"
 play_count: 1
 duration_seconds: 4080
 source: pocketcasts-history-browser
 played_label: June 3
 history_order: 62
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-06-03
 ---
 
 ## Summary

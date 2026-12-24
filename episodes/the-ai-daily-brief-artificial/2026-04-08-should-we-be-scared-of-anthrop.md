@@ -3,14 +3,14 @@ episode_id: 5138d9de-521a-425b-84a9-110e87e49e03
 title: "Should We Be Scared of Anthropic's Mythos?"
 podcast_title: "The AI Daily Brief: Artificial Intelligence News and Analysis"
 url: "https://pocketcasts.com/podcast/the-ai-daily-brief-artificial-intelligence-news-and-analysis/d41026a0-bb2a-013b-f3ee-0acc26574db2/should-we-be-scared-of-anthropics-mythos/5138d9de-521a-425b-84a9-110e87e49e03"
-played_date: 2026-04-08
-played_at: "2026-04-08T12:00:00Z"
+played_date: 2026-05-25
+played_at: "2026-05-25T09:28:18Z"
 play_count: 1
 duration_seconds: 660
 source: pocketcasts-history-browser
 played_label: April 8
 history_order: 23
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-04-08
 ---
 
 ## Summary

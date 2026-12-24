@@ -3,14 +3,14 @@ episode_id: 881b6aaf-33ef-4488-b62c-2e9b3759a733
 title: "Episode 884: How Bad Is the MOU?"
 podcast_title: The Editors
 url: "https://pocketcasts.com/podcasts/9e0d74a0-5360-0134-ec2d-0d50f522381b/881b6aaf-33ef-4488-b62c-2e9b3759a733"
-played_date: 2026-08-27
-played_at: "2026-08-27T15:10:06Z"
+played_date: 2026-07-02
+played_at: "2026-07-02T15:03:19Z"
 play_count: 1
 duration_seconds: 5220
 source: pocketcasts-history-browser
 played_label: 1h 27m
 history_order: 55
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache

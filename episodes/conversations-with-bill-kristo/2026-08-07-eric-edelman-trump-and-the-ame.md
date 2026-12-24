@@ -3,14 +3,14 @@ episode_id: 099cda3a-2021-4cd2-99e3-d7460fd34b71
 title: "Eric Edelman: Trump and the American Military"
 podcast_title: Conversations with Bill Kristol
 url: "https://pocketcasts.com/podcast/conversations-with-bill-kristol/ddec0d60-3644-0132-c13a-5f4c86fd3263/eric-edelman-trump-and-the-american-military/099cda3a-2021-4cd2-99e3-d7460fd34b71"
-played_date: 2026-08-07
-played_at: "2026-08-07T12:00:00Z"
+played_date: 2026-08-10
+played_at: "2026-08-10T15:10:51Z"
 play_count: 1
 duration_seconds: 1980
 source: pocketcasts-history-browser
 played_label: August 7
 history_order: 4
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: [primary-source-video, geopolitics, us-decline]
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-08-07
 ---
 
 ## Summary

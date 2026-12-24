@@ -8,15 +8,15 @@ audio_url: "https://pocketcasts.com/podcast/core-memory/d6b20e40-b044-013d-c6e3-
 feed_guid: null
 feed_url: null
 published_at: null
-published_local_date: null
-played_date: 2025-05-29
-played_at: "2025-05-29T12:00:00Z"
+published_local_date: 2025-05-29
+played_date: 2026-10-17
+played_at: "2026-10-17T15:22:29Z"
 play_count: 1
 duration_seconds: 7380
 source: pocketcasts-history-browser
 played_label: May 29, 2025
 history_order: 78
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: audio-parakeet-mlx-remote

@@ -8,15 +8,15 @@ audio_url: "https://pocketcasts.com/podcast/the-ai-daily-brief-artificial-intell
 feed_guid: null
 feed_url: null
 published_at: null
-published_local_date: null
-played_date: 2026-12-11
-played_at: "2026-12-11T12:00:00Z"
+published_local_date: 2026-12-11
+played_date: 2026-12-12
+played_at: "2026-12-12T16:14:11Z"
 play_count: 1
 duration_seconds: 1320
 source: pocketcasts-history-browser
 played_label: December 11
 history_order: 15
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: audio-parakeet-mlx-remote

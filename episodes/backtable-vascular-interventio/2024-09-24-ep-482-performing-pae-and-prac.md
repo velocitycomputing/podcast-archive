@@ -3,14 +3,14 @@ episode_id: 47098396-7121-4786-9ee3-c507574821c8
 title: Ep. 482 Performing PAE and Practice Building in 2024 with Dr. Jason Hoffman
 podcast_title: BackTable Vascular & Interventional
 url: "https://pocketcasts.com/podcast/backtable-vascular-interventional/526e9ab0-0ab9-0137-f265-1d245fc5f9cf/ep-482-performing-pae-and-practice-building-in-2024-with-dr-jason-hoffman/47098396-7121-4786-9ee3-c507574821c8"
-played_date: 2024-09-24
-played_at: "2024-09-24T12:00:00Z"
+played_date: 2026-05-22
+played_at: "2026-05-23T02:33:28Z"
 play_count: 1
 duration_seconds: 2940
 source: pocketcasts-history-browser
 played_label: Sep 24, 2024
 history_order: 24
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: ["system:renal", "intervention:procedure", "condition:bph", prima
 proposed_entities: [ent-procedure-pae]
 status: new
 routed_to: null
+published_local_date: 2024-09-24
 ---
 
 ## Summary

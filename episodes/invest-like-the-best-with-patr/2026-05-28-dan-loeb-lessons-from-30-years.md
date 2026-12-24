@@ -3,14 +3,14 @@ episode_id: 3fc92c98-4391-4cd2-8ec2-aa3fce638991
 title: Dan Loeb - Lessons from 30 Years of Investing
 podcast_title: "Invest Like the Best with Patrick O'Shaughnessy"
 url: "https://pocketcasts.com/podcast/invest-like-the-best-with-patrick-oshaughnessy/c3ce3d20-5ce1-0134-cf69-7b84bf375f4c/dan-loeb-lessons-from-30-years-of-investing/3fc92c98-4391-4cd2-8ec2-aa3fce638991"
-played_date: 2026-05-28
-played_at: "2026-05-28T12:00:00Z"
+played_date: 2026-06-26
+played_at: "2026-06-27T01:29:48Z"
 play_count: 1
 duration_seconds: 3840
 source: pocketcasts-history-browser
 played_label: May 28
 history_order: 72
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-05-28
 ---
 
 ## Summary

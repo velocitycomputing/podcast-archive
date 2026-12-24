@@ -3,14 +3,14 @@ episode_id: 39a1a457-38ca-40c1-bfd8-baba3f42999c
 title: "Google I/O 2026, Karpathy Joins Anthropic, and Cerebras’ $95B IPO | EP #256"
 podcast_title: Moonshots with Peter Diamandis
 url: "https://pocketcasts.com/podcast/moonshots-with-peter-diamandis/82a3e000-26f8-013b-ef5a-0acc26574db2/google-io-2026-karpathy-joins-anthropic-and-cerebras-95b-ipo-ep-256/39a1a457-38ca-40c1-bfd8-baba3f42999c"
-played_date: 2026-05-21
-played_at: "2026-05-21T12:00:00Z"
+played_date: 2026-07-03
+played_at: "2026-07-03T15:00:59Z"
 play_count: 1
 duration_seconds: 8580
 source: pocketcasts-history-browser
 played_label: May 21
 history_order: 79
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: ["primary-source-video"]
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-05-21
 ---
 
 ## Summary

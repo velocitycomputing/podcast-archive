@@ -3,14 +3,14 @@ episode_id: a54285ba-0efc-4666-b7bc-69c44dde537d
 title: Do You Even Need That Trillion-Parameter Model?
 podcast_title: The Enterprise AI Show
 url: "https://pocketcasts.com/podcast/the-enterprise-ai-show/b4eb8a20-5ec6-012e-25a0-00163e1b201c/do-you-even-need-that-trillion-parameter-model/a54285ba-0efc-4666-b7bc-69c44dde537d"
-played_date: 2026-08-04
-played_at: "2026-08-04T12:00:00Z"
+played_date: 2026-08-06
+played_at: "2026-08-06T15:10:52Z"
 play_count: 1
 duration_seconds: 720
 source: pocketcasts-history-browser
 played_label: August 4
 history_order: 16
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-08-04
 ---
 
 ## Summary

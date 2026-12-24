@@ -8,15 +8,15 @@ audio_url: "https://pocketcasts.com/podcast/ralph-nader-radio-hour/2e1b9d20-b894
 feed_guid: null
 feed_url: null
 published_at: null
-published_local_date: null
-played_date: 2026-09-26
-played_at: "2026-09-26T12:00:00Z"
+published_local_date: 2026-09-26
+played_date: 2026-10-09
+played_at: "2026-10-09T15:32:41Z"
 play_count: 1
 duration_seconds: 6660
 source: pocketcasts-history-browser
 played_label: September 26
 history_order: 40
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: audio-parakeet-mlx-remote

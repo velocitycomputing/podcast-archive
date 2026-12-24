@@ -3,14 +3,14 @@ episode_id: 7a9a443f-2e14-40d7-8cba-4c0c87fee8db
 title: How Companies Are Becoming AI Token Efficient
 podcast_title: "The AI Daily Brief: Artificial Intelligence News and Analysis"
 url: "https://pocketcasts.com/podcast/the-ai-daily-brief-artificial-intelligence-news-and-analysis/d41026a0-bb2a-013b-f3ee-0acc26574db2/how-companies-are-becoming-ai-token-efficient/7a9a443f-2e14-40d7-8cba-4c0c87fee8db"
-played_date: 2026-06-04
-played_at: "2026-06-04T12:00:00Z"
+played_date: 2026-06-24
+played_at: "2026-06-24T15:02:12Z"
 play_count: 1
 duration_seconds: 1500
 source: pocketcasts-history-browser
 played_label: June 4
 history_order: 57
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-06-04
 ---
 
 ## Summary

@@ -3,14 +3,14 @@ episode_id: 456a8725-96c9-4b16-8260-4a230cb31b01
 title: Will Trump Interfere with the 2026 Midterms?
 podcast_title: The Dispatch Podcast
 url: "https://pocketcasts.com/podcast/the-dispatch-podcast/c2e9d640-154d-0138-9f97-0acc26574db2/will-trump-interfere-with-the-2026-midterms/456a8725-96c9-4b16-8260-4a230cb31b01"
-played_date: 2026-06-23
-played_at: "2026-06-23T12:00:00Z"
+played_date: 2026-06-26
+played_at: "2026-06-27T01:29:48Z"
 play_count: 1
 duration_seconds: 3840
 source: pocketcasts-history-browser
 played_label: June 23
 history_order: 47
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: [geopolitics, primary-source-video]
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-06-23
 ---
 
 ## Summary

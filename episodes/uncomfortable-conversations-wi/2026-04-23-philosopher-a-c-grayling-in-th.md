@@ -3,14 +3,14 @@ episode_id: 461e8a1b-8fd1-4dfb-a49f-f49610ff501f
 title: Philosopher A.C. Grayling in the Most Mind-Expanding Episode of the Year
 podcast_title: Uncomfortable Conversations with Josh Szeps
 url: "https://pocketcasts.com/podcast/uncomfortable-conversations-with-josh-szeps/32923e10-fac6-0132-17f2-059c869cc4eb/philosopher-ac-grayling-in-the-most-mind-expanding-episode-of-the-year/461e8a1b-8fd1-4dfb-a49f-f49610ff501f"
-played_date: 2026-04-23
-played_at: "2026-04-23T12:00:00Z"
+played_date: 2026-06-18
+played_at: "2026-06-18T15:00:44Z"
 play_count: 1
 duration_seconds: 3180
 source: pocketcasts-history-browser
 played_label: April 23
 history_order: 75
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-04-23
 ---
 
 ## Summary

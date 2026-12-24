@@ -3,14 +3,14 @@ episode_id: ec1360d2-0818-452c-b0d6-af4edc09dc35
 title: The New Jobs AI Will Create
 podcast_title: "The AI Daily Brief: Artificial Intelligence News and Analysis"
 url: "https://pocketcasts.com/podcast/the-ai-daily-brief-artificial-intelligence-news-and-analysis/d41026a0-bb2a-013b-f3ee-0acc26574db2/the-new-jobs-ai-will-create/ec1360d2-0818-452c-b0d6-af4edc09dc35"
-played_date: 2026-05-10
-played_at: "2026-05-10T12:00:00Z"
+played_date: 2026-06-15
+played_at: "2026-06-15T15:01:47Z"
 play_count: 1
 duration_seconds: 1800
 source: pocketcasts-history-browser
 played_label: May 10
 history_order: 77
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: [primary-source-video]
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-05-10
 ---
 
 ## Summary

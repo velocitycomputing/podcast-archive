@@ -3,14 +3,14 @@ episode_id: 23bf462d-eed6-4ad9-a802-9d4847077dda
 title: "Josh Shapiro on Trump, Iran War Chaos, Israel's Failure, the Economy, and 2028 Race"
 podcast_title: All-In with Chamath, Jason, Sacks & Friedberg
 url: "https://pocketcasts.com/podcast/all-in-with-chamath-jason-sacks-friedberg/299aad50-48a3-0138-976e-0acc26574db2/josh-shapiro-on-trump-iran-war-chaos-israels-failure-the-economy-and-2028-race/23bf462d-eed6-4ad9-a802-9d4847077dda"
-played_date: 2026-04-08
-played_at: "2026-04-08T12:00:00Z"
+played_date: 2026-05-26
+played_at: "2026-05-26T15:00:50Z"
 play_count: 1
 duration_seconds: 2040
 source: pocketcasts-history-browser
 played_label: April 8
 history_order: 24
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-04-08
 ---
 
 ## Summary

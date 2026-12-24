@@ -3,14 +3,14 @@ episode_id: 088ade0e-7cc9-4148-9f02-f6ad19b7c502
 title: The Biological Reason Socialism Always Fails — Nicholas Wade
 podcast_title: TRIGGERnometry
 url: "https://pocketcasts.com/podcast/triggernometry/f2902cd0-2c84-0136-c266-7d73a919276a/the-biological-reason-socialism-always-fails-nicholas-wade/088ade0e-7cc9-4148-9f02-f6ad19b7c502"
-played_date: 2026-05-06
-played_at: "2026-05-06T12:00:00Z"
+played_date: 2026-06-14
+played_at: "2026-06-14T15:01:36Z"
 play_count: 1
 duration_seconds: 4380
 source: pocketcasts-history-browser
 played_label: May 6
 history_order: 78
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-05-06
 ---
 
 ## Summary

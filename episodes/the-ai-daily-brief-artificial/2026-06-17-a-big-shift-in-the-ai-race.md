@@ -3,14 +3,14 @@ episode_id: 5addc7de-71df-45d7-ac8a-554503afe888
 title: A Big Shift in the AI Race
 podcast_title: "The AI Daily Brief: Artificial Intelligence News and Analysis"
 url: "https://pocketcasts.com/podcast/the-ai-daily-brief-artificial-intelligence-news-and-analysis/d41026a0-bb2a-013b-f3ee-0acc26574db2/a-big-shift-in-the-ai-race/5addc7de-71df-45d7-ac8a-554503afe888"
-played_date: 2026-06-17
-played_at: "2026-06-17T12:00:00Z"
+played_date: 2026-06-26
+played_at: "2026-06-27T01:29:48Z"
 play_count: 1
 duration_seconds: 1560
 source: pocketcasts-history-browser
 played_label: June 17
 history_order: 66
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-06-17
 ---
 
 ## Summary

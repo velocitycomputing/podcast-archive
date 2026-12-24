@@ -3,14 +3,14 @@ episode_id: 6c30a6a2-73fc-47ee-be2f-5a77fcb56ede
 title: Fable 5 Raises the Bar for AI Ambition
 podcast_title: "The AI Daily Brief: Artificial Intelligence News and Analysis"
 url: "https://pocketcasts.com/podcast/the-ai-daily-brief-artificial-intelligence-news-and-analysis/d41026a0-bb2a-013b-f3ee-0acc26574db2/fable-5-raises-the-bar-for-ai-ambition/6c30a6a2-73fc-47ee-be2f-5a77fcb56ede"
-played_date: 2026-06-10
-played_at: "2026-06-10T12:00:00Z"
+played_date: 2026-06-26
+played_at: "2026-06-27T01:29:48Z"
 play_count: 1
 duration_seconds: 2340
 source: pocketcasts-history-browser
 played_label: June 10
 history_order: 79
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-06-10
 ---
 
 ## Summary

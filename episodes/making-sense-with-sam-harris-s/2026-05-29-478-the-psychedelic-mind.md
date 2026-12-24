@@ -3,14 +3,14 @@ episode_id: 7be24c5e-868e-4d98-94aa-67356b7d4f50
 title: "#478 - The Psychedelic Mind"
 podcast_title: Making Sense with Sam Harris - Subscriber Content
 url: "https://pocketcasts.com/podcast/making-sense-with-sam-harris-subscriber-content/1d724220-02ca-0139-4187-0acc26574db2/478-the-psychedelic-mind/7be24c5e-868e-4d98-94aa-67356b7d4f50"
-played_date: 2026-05-29
-played_at: "2026-05-29T12:00:00Z"
+played_date: 2026-07-02
+played_at: "2026-07-02T15:03:19Z"
 play_count: 1
 duration_seconds: 5340
 source: pocketcasts-history-browser
 played_label: May 29
 history_order: 78
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: [primary-source-video, "system:cognitive"]
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-05-29
 ---
 
 ## Summary

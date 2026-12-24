@@ -3,14 +3,14 @@ episode_id: 57ec55cf-6afa-4451-bf39-c195a12479e9
 title: "KunstlerCast 445 — Susan Kokinda of Promethean Action on Bringing Back \"The American System,\" and other Matters"
 podcast_title: "KunstlerCast - Conversations: Converging Catastrophes of the 21st Century"
 url: "https://pocketcasts.com/podcast/kunstlercast-conversations-converging-catastrophes-of-the-21st-century/2187ab20-2db1-012e-0a6e-00163e1b201c/kunstlercast-445-susan-kokinda-of-promethean-action-on-bringing-back-the-american-system-and-other-matters/57ec55cf-6afa-4451-bf39-c195a12479e9"
-played_date: 2026-06-22
-played_at: "2026-06-22T12:00:00Z"
+played_date: 2026-06-26
+played_at: "2026-06-27T01:29:48Z"
 play_count: 1
 duration_seconds: 3660
 source: pocketcasts-history-browser
 played_label: June 22
 history_order: 41
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-06-22
 ---
 
 ## Summary

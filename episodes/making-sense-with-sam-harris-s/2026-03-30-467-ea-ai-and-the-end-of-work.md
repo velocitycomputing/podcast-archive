@@ -3,14 +3,14 @@ episode_id: b873d2c2-cb46-4068-96d0-167821688aee
 title: "#467 - EA, AI, and the End of Work"
 podcast_title: Making Sense with Sam Harris - Subscriber Content
 url: "https://pocketcasts.com/podcast/making-sense-with-sam-harris-subscriber-content/1d724220-02ca-0139-4187-0acc26574db2/467-ea-ai-and-the-end-of-work/b873d2c2-cb46-4068-96d0-167821688aee"
-played_date: 2026-03-30
-played_at: "2026-03-30T12:00:00Z"
+played_date: 2026-05-22
+played_at: "2026-05-23T02:33:28Z"
 play_count: 1
 duration_seconds: 5940
 source: pocketcasts-history-browser
 played_label: March 30
 history_order: 22
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-03-30
 ---
 
 ## Summary

@@ -3,14 +3,14 @@ episode_id: 07c0ad5f-74b4-456f-9f2a-a7fdec84084e
 title: Straight dating isn’t broken
 podcast_title: The Gray Area with Sean Illing
 url: "https://pocketcasts.com/podcast/the-gray-area-with-sean-illing/1d3ce9a0-ae3d-0133-2e33-6dc413d6d41d/straight-dating-isnt-broken/07c0ad5f-74b4-456f-9f2a-a7fdec84084e"
-played_date: 2026-08-28
-played_at: "2026-08-28T12:00:00Z"
+played_date: 2026-08-29
+played_at: "2026-08-29T17:52:39Z"
 play_count: 1
 duration_seconds: 2220
 source: pocketcasts-history-browser
 played_label: Yesterday
 history_order: 2
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-08-28
 ---
 
 ## Summary

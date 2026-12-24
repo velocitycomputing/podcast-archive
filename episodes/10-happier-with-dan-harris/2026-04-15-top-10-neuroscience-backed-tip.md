@@ -3,14 +3,14 @@ episode_id: 871dbdc4-b77a-49a4-b43b-81d09c7e2a11
 title: "Top 10 Neuroscience-Backed Tips for a Stronger Brain | Wendy Suzuki and Amishi Jha"
 podcast_title: 10% Happier with Dan Harris
 url: "https://pocketcasts.com/podcast/10-happier-with-dan-harris/480335b0-bdb2-0133-2e7c-6dc413d6d41d/top-10-neuroscience-backed-tips-for-a-stronger-brain-wendy-suzuki-and-amishi-jha/871dbdc4-b77a-49a4-b43b-81d09c7e2a11"
-played_date: 2026-04-15
-played_at: "2026-04-15T12:00:00Z"
+played_date: 2026-06-02
+played_at: "2026-06-02T15:01:59Z"
 play_count: 1
 duration_seconds: 3060
 source: pocketcasts-history-browser
 played_label: April 15
 history_order: 21
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: ["system:cognitive", "intervention:lifestyle", primary-source-vid
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-04-15
 ---
 
 ## Summary

@@ -3,14 +3,14 @@ episode_id: becda5e1-b37c-4011-9c0a-473737fb4e14
 title: Trump vs. the Bond Market
 podcast_title: The Ezra Klein Show
 url: "https://pocketcasts.com/podcast/the-ezra-klein-show/8535a4e0-3c50-0139-3339-0acc26574db2/trump-vs-the-bond-market/becda5e1-b37c-4011-9c0a-473737fb4e14"
-played_date: 2026-08-28
-played_at: "2026-08-28T12:00:00Z"
+played_date: 2026-08-29
+played_at: "2026-08-29T17:52:39Z"
 play_count: 1
 duration_seconds: 3780
 source: pocketcasts-history-browser
 played_label: Yesterday
 history_order: 3
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-08-28
 ---
 
 ## Summary

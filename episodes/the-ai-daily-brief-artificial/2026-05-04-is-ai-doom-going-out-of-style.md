@@ -3,14 +3,14 @@ episode_id: 8f343604-a057-412a-a83b-eac9295b9a30
 title: Is AI Doom Going Out of Style?
 podcast_title: "The AI Daily Brief: Artificial Intelligence News and Analysis"
 url: "https://pocketcasts.com/podcast/the-ai-daily-brief-artificial-intelligence-news-and-analysis/d41026a0-bb2a-013b-f3ee-0acc26574db2/is-ai-doom-going-out-of-style/8f343604-a057-412a-a83b-eac9295b9a30"
-played_date: 2026-05-04
-played_at: "2026-05-04T12:00:00Z"
+played_date: 2026-06-13
+played_at: "2026-06-13T15:00:45Z"
 play_count: 1
 duration_seconds: 1560
 source: pocketcasts-history-browser
 played_label: May 4
 history_order: 79
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-05-04
 ---
 
 ## Summary

@@ -3,14 +3,14 @@ episode_id: afe72941-6d3a-48b4-a8eb-106d2496f233
 title: "Brian Armstrong on Bitcoin, Anthropic Drops Fable 5 & Mythos 5, NewLimit's $435M Age-Reversal | EP #264"
 podcast_title: Moonshots with Peter Diamandis
 url: "https://pocketcasts.com/podcast/moonshots-with-peter-diamandis/82a3e000-26f8-013b-ef5a-0acc26574db2/brian-armstrong-on-bitcoin-anthropic-drops-fable-5-mythos-5-newlimits-435m-age-reversal-ep-264/afe72941-6d3a-48b4-a8eb-106d2496f233"
-played_date: 2026-06-11
-played_at: "2026-06-11T12:00:00Z"
+played_date: 2026-06-26
+played_at: "2026-06-27T01:29:48Z"
 play_count: 1
 duration_seconds: 7020
 source: pocketcasts-history-browser
 played_label: June 11
 history_order: 73
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: [primary-source-video, "goal:longevity"]
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-06-11
 ---
 
 ## Summary

@@ -3,14 +3,14 @@ episode_id: 84e16dc4-fb3d-468d-9198-1c8bc847d2c2
 title: Mark Leonard on Whether Europe is Doomed
 podcast_title: The Good Fight
 url: "https://pocketcasts.com/podcast/the-good-fight/46d67240-c6d4-0134-10da-25324e2a541d/mark-leonard-on-whether-europe-is-doomed/84e16dc4-fb3d-468d-9198-1c8bc847d2c2"
-played_date: 2026-06-24
-played_at: "2026-06-24T12:00:00Z"
+played_date: 2026-06-26
+played_at: "2026-06-27T01:29:48Z"
 play_count: 1
 duration_seconds: 2520
 source: pocketcasts-history-browser
 played_label: June 24
 history_order: 49
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: [geopolitics, primary-source-video, us-decline]
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-06-24
 ---
 
 ## Summary

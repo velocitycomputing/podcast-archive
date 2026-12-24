@@ -3,14 +3,14 @@ episode_id: 1e496110-c602-4227-89c7-aef58fb7c6ab
 title: "Female Psychopath Explains How She Manipulates Men - Kanika Batra - #1142"
 podcast_title: Modern Wisdom
 url: "https://pocketcasts.com/podcast/modern-wisdom/98d691a0-f31c-0135-c25e-7d73a919276a/female-psychopath-explains-how-she-manipulates-men-kanika-batra-1142/1e496110-c602-4227-89c7-aef58fb7c6ab"
-played_date: 2026-08-26
-played_at: "2026-08-26T12:00:00Z"
+played_date: 2026-08-29
+played_at: "2026-08-29T17:52:39Z"
 play_count: 1
 duration_seconds: 6780
 source: pocketcasts-history-browser
 played_label: August 26
 history_order: 6
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-08-26
 ---
 
 ## Summary

@@ -3,14 +3,14 @@ episode_id: 5c687b69-7e2e-4ba8-b191-4b7ae47b9672
 title: "Who Wins and Who Loses in the AI Economy | John Burn-Murdoch"
 podcast_title: Hidden Forces
 url: "https://pocketcasts.com/podcast/hidden-forces/a53d8b10-d5ba-0134-ebdd-4114446340cb/who-wins-and-who-loses-in-the-ai-economy-john-burn-murdoch/5c687b69-7e2e-4ba8-b191-4b7ae47b9672"
-played_date: 2026-04-13
-played_at: "2026-04-13T12:00:00Z"
+played_date: 2026-06-02
+played_at: "2026-06-02T15:01:59Z"
 play_count: 1
 duration_seconds: 1680
 source: pocketcasts-history-browser
 played_label: April 13
 history_order: 23
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-04-13
 ---
 
 ## Summary

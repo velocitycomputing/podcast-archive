@@ -3,14 +3,14 @@ episode_id: 2a1cf36c-1b56-46a3-b389-698d8b8b6c20
 title: "Viktor Orbán's last stand, and the future of Europe's far right with Ivan Krastev"
 podcast_title: GZERO World with Ian Bremmer
 url: "https://pocketcasts.com/podcast/gzero-world-with-ian-bremmer/7fc5a370-8ff6-0135-9ced-5bb073f92b78/viktor-orb%C3%A1ns-last-stand-and-the-future-of-europes-far-right-with-ivan-krastev/2a1cf36c-1b56-46a3-b389-698d8b8b6c20"
-played_date: 2026-04-04
-played_at: "2026-04-04T12:00:00Z"
+played_date: 2026-05-22
+played_at: "2026-05-23T02:33:28Z"
 play_count: 1
 duration_seconds: 1320
 source: pocketcasts-history-browser
 played_label: April 4
 history_order: 24
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: [primary-source-video, geopolitics, us-decline]
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-04-04
 ---
 
 ## Summary

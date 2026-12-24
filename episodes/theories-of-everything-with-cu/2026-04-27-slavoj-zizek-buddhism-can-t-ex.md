@@ -3,14 +3,14 @@ episode_id: e5a0a23a-c8f9-4b5c-b659-6ef0fd807327
 title: "Slavoj Zizek: “Buddhism Can’t Explain This”"
 podcast_title: Theories of Everything with Curt Jaimungal
 url: "https://pocketcasts.com/podcast/theories-of-everything-with-curt-jaimungal/4ccbd7f0-a6af-0138-e682-0acc26574db2/slavoj-zizek-buddhism-cant-explain-this/e5a0a23a-c8f9-4b5c-b659-6ef0fd807327"
-played_date: 2026-04-27
-played_at: "2026-04-27T12:00:00Z"
+played_date: 2026-06-07
+played_at: "2026-06-07T15:01:02Z"
 play_count: 1
 duration_seconds: 5520
 source: pocketcasts-history-browser
 played_label: April 27
 history_order: 20
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-04-27
 ---
 
 ## Summary

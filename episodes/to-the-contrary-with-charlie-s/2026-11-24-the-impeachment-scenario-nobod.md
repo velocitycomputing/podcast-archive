@@ -8,15 +8,15 @@ audio_url: "https://pocketcasts.com/podcast/to-the-contrary-with-charlie-sykes/e
 feed_guid: null
 feed_url: null
 published_at: null
-published_local_date: null
-played_date: 2026-11-24
-played_at: "2026-11-24T12:00:00Z"
+published_local_date: 2026-11-24
+played_date: 2026-11-25
+played_at: "2026-11-25T16:28:43Z"
 play_count: 1
 duration_seconds: 3120
 source: pocketcasts-history-browser
 played_label: November 24
 history_order: 32
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: youtube-captions

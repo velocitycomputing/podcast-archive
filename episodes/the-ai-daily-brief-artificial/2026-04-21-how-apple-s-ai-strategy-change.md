@@ -3,14 +3,14 @@ episode_id: 9613902d-2580-471c-b735-12a0705420f9
 title: "How Apple's AI Strategy Changes with a New CEO"
 podcast_title: "The AI Daily Brief: Artificial Intelligence News and Analysis"
 url: "https://pocketcasts.com/podcast/the-ai-daily-brief-artificial-intelligence-news-and-analysis/d41026a0-bb2a-013b-f3ee-0acc26574db2/how-apples-ai-strategy-changes-with-a-new-ceo/9613902d-2580-471c-b735-12a0705420f9"
-played_date: 2026-04-21
-played_at: "2026-04-21T12:00:00Z"
+played_date: 2026-06-04
+played_at: "2026-06-04T15:01:24Z"
 play_count: 1
 duration_seconds: 1380
 source: pocketcasts-history-browser
 played_label: April 21
 history_order: 22
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-04-21
 ---
 
 ## Summary

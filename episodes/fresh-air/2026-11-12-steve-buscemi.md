@@ -8,15 +8,15 @@ audio_url: "https://pocketcasts.com/podcast/fresh-air/a82455d0-0cc6-012e-fb69-00
 feed_guid: null
 feed_url: null
 published_at: null
-published_local_date: null
-played_date: 2026-11-12
-played_at: "2026-11-12T12:00:00Z"
+published_local_date: 2026-11-12
+played_date: 2026-11-13
+played_at: "2026-11-13T16:39:30Z"
 play_count: 1
 duration_seconds: 540
 source: pocketcasts-history-browser
 played_label: November 12
 history_order: 54
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: audio-parakeet-mlx-remote

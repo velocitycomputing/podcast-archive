@@ -3,14 +3,14 @@ episode_id: 4ca88f5d-8034-4fd5-ae98-18a67dea636b
 title: Trump’s True Deal-Making Abilities, Revealed
 podcast_title: The Opinions
 url: "https://pocketcasts.com/podcast/the-opinions/d92ff860-3e2c-013d-e863-02cacb2c6223/trumps-true-deal-making-abilities-revealed/4ca88f5d-8034-4fd5-ae98-18a67dea636b"
-played_date: 2026-04-25
-played_at: "2026-04-25T12:00:00Z"
+played_date: 2026-06-06
+played_at: "2026-06-06T15:00:33Z"
 play_count: 1
 duration_seconds: 2040
 source: pocketcasts-history-browser
 played_label: April 25
 history_order: 18
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-04-25
 ---
 
 ## Summary

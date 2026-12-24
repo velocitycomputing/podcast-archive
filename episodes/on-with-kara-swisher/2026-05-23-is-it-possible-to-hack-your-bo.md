@@ -3,14 +3,14 @@ episode_id: 78174ba0-f021-4cc4-8457-2b8ea8b55b37
 title: Is It Possible to Hack Your Body for a Longer Life?
 podcast_title: On with Kara Swisher
 url: "https://pocketcasts.com/podcast/on-with-kara-swisher/bdef6f20-0ef2-013b-057e-0acc26574db2/is-it-possible-to-hack-your-body-for-a-longer-life/78174ba0-f021-4cc4-8457-2b8ea8b55b37"
-played_date: 2026-05-23
-played_at: "2026-05-23T12:00:00Z"
+played_date: 2026-06-20
+played_at: "2026-06-20T15:03:05Z"
 play_count: 1
 duration_seconds: 3900
 source: pocketcasts-history-browser
 played_label: May 23
 history_order: 72
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: [primary-source-video, "goal:longevity", "goal:risk-reduction", "
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-05-23
 ---
 
 ## Summary

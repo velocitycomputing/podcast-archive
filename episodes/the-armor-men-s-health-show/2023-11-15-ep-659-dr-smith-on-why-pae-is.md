@@ -3,14 +3,14 @@ episode_id: 94411111-8592-4d6d-a3ff-131b097b0d82
 title: "EP 659: Dr. Smith on Why PAE is the BEST KEPT SECRET in Urology"
 podcast_title: "The Armor Men's Health Show"
 url: "https://pocketcasts.com/podcast/the-armor-mens-health-show/86bf7d50-dd6a-0137-b6bd-0acc26574db2/ep-659-dr-smith-on-why-pae-is-the-best-kept-secret-in-urology/94411111-8592-4d6d-a3ff-131b097b0d82"
-played_date: 2023-11-15
-played_at: "2023-11-15T12:00:00Z"
+played_date: 2026-05-22
+played_at: "2026-05-23T02:33:28Z"
 play_count: 1
 duration_seconds: 1080
 source: pocketcasts-history-browser
 played_label: Nov 15, 2023
 history_order: 23
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: ["intervention:procedure", "condition:bph", "goal:symptom-relief"
 proposed_entities: [ent-procedure-pae]
 status: new
 routed_to: null
+published_local_date: 2023-11-15
 ---
 
 ## Summary

@@ -3,14 +3,14 @@ episode_id: 4bc04e7f-7cc6-4f17-aea3-ae4c46ec6a06
 title: A Surprising Theory About the Future of War
 podcast_title: Plain English with Derek Thompson
 url: "https://pocketcasts.com/podcast/plain-english-with-derek-thompson/63198760-253f-013a-d5fa-0acc26574db2/a-surprising-theory-about-the-future-of-war/4bc04e7f-7cc6-4f17-aea3-ae4c46ec6a06"
-played_date: 2026-06-30
-played_at: "2026-06-30T12:00:00Z"
+played_date: 2026-07-02
+played_at: "2026-07-02T15:03:19Z"
 play_count: 1
 duration_seconds: 3180
 source: pocketcasts-history-browser
 played_label: June 30
 history_order: 38
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: [geopolitics]
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-06-30
 ---
 
 ## Summary

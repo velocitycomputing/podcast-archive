@@ -3,14 +3,14 @@ episode_id: 55b26f1a-9a1f-4e56-aa9f-3ee72fcd438e
 title: "The Collapse of American Politics - Ezra Klein - #1114"
 podcast_title: Modern Wisdom
 url: "https://pocketcasts.com/podcast/modern-wisdom/98d691a0-f31c-0135-c25e-7d73a919276a/the-collapse-of-american-politics-ezra-klein-1114/55b26f1a-9a1f-4e56-aa9f-3ee72fcd438e"
-played_date: 2026-06-21
-played_at: "2026-06-21T12:00:00Z"
+played_date: 2026-06-26
+played_at: "2026-06-27T01:29:48Z"
 play_count: 1
 duration_seconds: 7740
 source: pocketcasts-history-browser
 played_label: June 21
 history_order: 39
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: [primary-source-video]
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-06-21
 ---
 
 ## Summary

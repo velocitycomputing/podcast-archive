@@ -3,14 +3,14 @@ episode_id: 8f9c0ad2-36ef-465d-923d-52aac9061ec6
 title: Will the Cease-Fire With Iran Hold?
 podcast_title: The Foreign Affairs Interview
 url: "https://pocketcasts.com/podcast/the-foreign-affairs-interview/e2f31bf0-b915-013a-d903-0acc26574db2/will-the-cease-fire-with-iran-hold/8f9c0ad2-36ef-465d-923d-52aac9061ec6"
-played_date: 2026-04-08
-played_at: "2026-04-08T12:00:00Z"
+played_date: 2026-05-25
+played_at: "2026-05-25T09:28:18Z"
 play_count: 1
 duration_seconds: 840
 source: pocketcasts-history-browser
 played_label: April 8
 history_order: 24
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-04-08
 ---
 
 ## Summary

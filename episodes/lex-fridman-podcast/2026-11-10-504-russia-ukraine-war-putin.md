@@ -8,15 +8,15 @@ audio_url: "https://pocketcasts.com/podcast/lex-fridman-podcast/78c58610-9061-01
 feed_guid: null
 feed_url: null
 published_at: null
-published_local_date: null
-played_date: 2026-11-10
-played_at: "2026-11-10T12:00:00Z"
+published_local_date: 2026-11-10
+played_date: 2026-11-12
+played_at: "2026-11-12T16:21:35Z"
 play_count: 1
 duration_seconds: 9420
 source: pocketcasts-history-browser
 played_label: November 10
 history_order: 62
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: youtube-captions

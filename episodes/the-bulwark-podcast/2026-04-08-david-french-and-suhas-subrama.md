@@ -3,14 +3,14 @@ episode_id: 2e98e498-3724-4d7f-9f53-753869d8e60e
 title: "David French and Suhas Subramanyam: The Superpower Folded in Front of the Whole World"
 podcast_title: The Bulwark Podcast
 url: "https://pocketcasts.com/podcast/the-bulwark-podcast/8d1729d0-e77e-0136-3249-08b04944ede4/david-french-and-suhas-subramanyam-the-superpower-folded-in-front-of-the-whole-world/2e98e498-3724-4d7f-9f53-753869d8e60e"
-played_date: 2026-04-08
-played_at: "2026-04-08T12:00:00Z"
+played_date: 2026-05-22
+played_at: "2026-05-23T02:33:28Z"
 play_count: 1
 duration_seconds: 4320
 source: pocketcasts-history-browser
 played_label: April 8
 history_order: 24
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-04-08
 ---
 
 ## Summary

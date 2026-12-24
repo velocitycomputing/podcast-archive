@@ -3,14 +3,14 @@ episode_id: 945230a6-6d15-4805-860c-19b5de160b95
 title: "#471 - The End of History, Revisited"
 podcast_title: Making Sense with Sam Harris - Subscriber Content
 url: "https://pocketcasts.com/podcast/making-sense-with-sam-harris-subscriber-content/1d724220-02ca-0139-4187-0acc26574db2/471-the-end-of-history-revisited/945230a6-6d15-4805-860c-19b5de160b95"
-played_date: 2026-04-16
-played_at: "2026-04-16T12:00:00Z"
+played_date: 2026-06-03
+played_at: "2026-06-03T15:01:24Z"
 play_count: 1
 duration_seconds: 3900
 source: pocketcasts-history-browser
 played_label: April 16
 history_order: 24
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: [primary-source-video, geopolitics]
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-04-16
 ---
 
 ## Summary

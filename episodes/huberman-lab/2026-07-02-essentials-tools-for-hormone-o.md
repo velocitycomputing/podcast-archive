@@ -3,14 +3,14 @@ episode_id: 92fef127-f76c-4f78-8bfb-dca5dbc8c5e3
 title: "Essentials: Tools for Hormone Optimization in Males | Dr. Kyle Gillett"
 podcast_title: Huberman Lab
 url: "https://pocketcasts.com/podcast/huberman-lab/395bad80-26fe-0139-32ce-0acc26574db2/essentials-tools-for-hormone-optimization-in-males-dr-kyle-gillett/92fef127-f76c-4f78-8bfb-dca5dbc8c5e3"
-played_date: 2026-07-02
-played_at: "2026-07-02T12:00:00Z"
+played_date: 2026-07-03
+played_at: "2026-07-03T15:00:59Z"
 play_count: 1
 duration_seconds: 2400
 source: pocketcasts-history-browser
 played_label: July 2
 history_order: 39
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: ["system:metabolic", "intervention:supplement", "intervention:med
 proposed_entities: [ent-intervention-creatine]
 status: new
 routed_to: null
+published_local_date: 2026-07-02
 ---
 
 ## Summary

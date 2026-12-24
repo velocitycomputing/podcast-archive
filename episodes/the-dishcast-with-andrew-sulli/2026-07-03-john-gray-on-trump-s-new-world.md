@@ -3,14 +3,14 @@ episode_id: afab12cc-e2f6-442b-bb97-3e3d0099a03e
 title: "John Gray On Trump's New World Disorder"
 podcast_title: The Dishcast with Andrew Sullivan (private feed for botemout@gmail.com)
 url: "https://pocketcasts.com/podcast/the-dishcast-with-andrew-sullivan-private-feed-for-botemoutgmailcom/d49f9480-e9f2-013b-f4f0-0acc26574db2/john-gray-on-trumps-new-world-disorder/afab12cc-e2f6-442b-bb97-3e3d0099a03e"
-played_date: 2026-07-03
-played_at: "2026-07-03T12:00:00Z"
+played_date: 2026-07-23
+played_at: "2026-07-23T15:20:30Z"
 play_count: 1
 duration_seconds: 3360
 source: pocketcasts-history-browser
 played_label: July 3
 history_order: 39
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-07-03
 ---
 
 ## Summary

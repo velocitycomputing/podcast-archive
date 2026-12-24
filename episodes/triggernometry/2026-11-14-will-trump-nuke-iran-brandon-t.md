@@ -8,15 +8,15 @@ audio_url: "https://pocketcasts.com/podcast/triggernometry/f2902cd0-2c84-0136-c2
 feed_guid: null
 feed_url: null
 published_at: null
-published_local_date: null
-played_date: 2026-11-14
-played_at: "2026-11-14T12:00:00Z"
+published_local_date: 2026-11-14
+played_date: 2026-11-15
+played_at: "2026-11-15T16:15:42Z"
 play_count: 1
 duration_seconds: 2640
 source: pocketcasts-history-browser
 played_label: November 14
 history_order: 50
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: youtube-captions

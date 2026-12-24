@@ -8,15 +8,15 @@ audio_url: "https://pocketcasts.com/podcast/the-remnant-with-jonah-goldberg/b40d
 feed_guid: null
 feed_url: null
 published_at: null
-published_local_date: null
+published_local_date: 2026-12-02
 played_date: 2026-12-02
-played_at: "2026-12-02T12:00:00Z"
+played_at: "2026-12-02T16:17:15Z"
 play_count: 1
 duration_seconds: 4080
 source: pocketcasts-history-browser
 played_label: December 2
 history_order: 41
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: audio-parakeet-mlx-remote

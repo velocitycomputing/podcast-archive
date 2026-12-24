@@ -3,14 +3,14 @@ episode_id: 85be90c0-abeb-4696-9e59-9beaca9e518b
 title: "Why the US Government Is Blocking Model Releases (GPT-5.6) | #267"
 podcast_title: Moonshots with Peter Diamandis
 url: "https://pocketcasts.com/podcast/moonshots-with-peter-diamandis/82a3e000-26f8-013b-ef5a-0acc26574db2/why-the-us-government-is-blocking-model-releases-gpt-56-267/85be90c0-abeb-4696-9e59-9beaca9e518b"
-played_date: 2026-06-29
-played_at: "2026-06-29T12:00:00Z"
+played_date: 2026-06-30
+played_at: "2026-06-30T15:01:31Z"
 play_count: 1
 duration_seconds: 8280
 source: pocketcasts-history-browser
 played_label: June 29
 history_order: 35
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: [primary-source-video, geopolitics]
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-06-29
 ---
 
 ## Summary

@@ -3,14 +3,14 @@ episode_id: fad34401-8855-4552-a18e-76c75b57df54
 title: This Number Is Higher Than It Was Before The 1929 Crash — We Had To React
 podcast_title: "Tom Bilyeu's Impact Theory"
 url: "https://pocketcasts.com/podcast/tom-bilyeus-impact-theory/260af430-b4ea-0134-106e-25324e2a541d/this-number-is-higher-than-it-was-before-the-1929-crash-we-had-to-react/fad34401-8855-4552-a18e-76c75b57df54"
-played_date: 2026-08-08
-played_at: "2026-08-08T12:00:00Z"
+played_date: 2026-08-10
+played_at: "2026-08-10T15:10:51Z"
 play_count: 1
 duration_seconds: 780
 source: pocketcasts-history-browser
 played_label: August 8
 history_order: 15
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-08-08
 ---
 
 ## Summary

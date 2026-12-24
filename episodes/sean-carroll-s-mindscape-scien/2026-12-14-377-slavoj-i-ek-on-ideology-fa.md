@@ -8,15 +8,15 @@ audio_url: "https://pocketcasts.com/podcast/sean-carrolls-mindscape-science-soci
 feed_guid: null
 feed_url: null
 published_at: null
-published_local_date: null
-played_date: 2026-12-14
-played_at: "2026-12-14T12:00:00Z"
+published_local_date: 2026-12-14
+played_date: 2026-12-15
+played_at: "2026-12-15T16:21:47Z"
 play_count: 1
 duration_seconds: 4380
 source: pocketcasts-history-browser
 played_label: December 14
 history_order: 13
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: audio-parakeet-mlx-remote

@@ -3,14 +3,14 @@ episode_id: f13d9ccb-dc05-47cd-84b4-700f941bd613
 title: "Dr. Debra Soh | Club Random with Bill Maher"
 podcast_title: Club Random with Bill Maher
 url: "https://pocketcasts.com/podcast/club-random-with-bill-maher/f8c53ec0-82c3-013a-d7e9-0acc26574db2/dr-debra-soh-club-random-with-bill-maher/f13d9ccb-dc05-47cd-84b4-700f941bd613"
-played_date: 2026-05-04
-played_at: "2026-05-04T12:00:00Z"
+played_date: 2026-06-19
+played_at: "2026-06-19T15:00:47Z"
 play_count: 1
 duration_seconds: 420
 source: pocketcasts-history-browser
 played_label: May 4
 history_order: 74
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-05-04
 ---
 
 ## Summary

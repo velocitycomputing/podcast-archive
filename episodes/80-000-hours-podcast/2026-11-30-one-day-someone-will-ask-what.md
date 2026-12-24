@@ -8,15 +8,15 @@ audio_url: "https://pocketcasts.com/podcast/80000-hours-podcast/99d6aaa0-2e41-01
 feed_guid: null
 feed_url: null
 published_at: null
-published_local_date: null
-played_date: 2026-11-30
-played_at: "2026-11-30T12:00:00Z"
+published_local_date: 2026-11-30
+played_date: 2026-12-01
+played_at: "2026-12-01T16:25:37Z"
 play_count: 1
 duration_seconds: 780
 source: pocketcasts-history-browser
 played_label: November 30
 history_order: 41
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: rss-podcast-transcript

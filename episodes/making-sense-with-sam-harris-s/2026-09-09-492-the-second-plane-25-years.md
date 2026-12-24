@@ -8,15 +8,15 @@ audio_url: "https://pocketcasts.com/podcast/making-sense-with-sam-harris-subscri
 feed_guid: null
 feed_url: null
 published_at: null
-published_local_date: null
-played_date: 2026-09-09
-played_at: "2026-09-09T12:00:00Z"
+published_local_date: 2026-09-09
+played_date: 2026-10-09
+played_at: "2026-10-09T11:28:00Z"
 play_count: 1
 duration_seconds: 2220
 source: pocketcasts-history-browser
 played_label: September 9
 history_order: 79
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: youtube-captions

@@ -3,14 +3,14 @@ episode_id: 410dcbf3-e6e6-4a3f-b531-484d34cb7486
 title: America in a World of Upheaval
 podcast_title: The Foreign Affairs Interview
 url: "https://pocketcasts.com/podcast/the-foreign-affairs-interview/e2f31bf0-b915-013a-d903-0acc26574db2/america-in-a-world-of-upheaval/410dcbf3-e6e6-4a3f-b531-484d34cb7486"
-played_date: 2026-04-02
-played_at: "2026-04-02T12:00:00Z"
+played_date: 2026-05-22
+played_at: "2026-05-23T02:33:28Z"
 play_count: 1
 duration_seconds: 1980
 source: pocketcasts-history-browser
 played_label: April 2
 history_order: 22
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: [geopolitics, primary-source-video]
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-04-02
 ---
 
 ## Summary

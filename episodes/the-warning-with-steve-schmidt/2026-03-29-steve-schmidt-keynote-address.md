@@ -3,14 +3,14 @@ episode_id: d768aab5-778a-4a16-8120-801a791e9b35
 title: "Steve Schmidt: Keynote Address at Santa Monica No Kings Rally"
 podcast_title: The Warning with Steve Schmidt
 url: "https://pocketcasts.com/podcast/the-warning-with-steve-schmidt/b73ad9b0-bce5-013b-f3fb-0acc26574db2/steve-schmidt-keynote-address-at-santa-monica-no-kings-rally/d768aab5-778a-4a16-8120-801a791e9b35"
-played_date: 2026-03-29
-played_at: "2026-03-29T12:00:00Z"
+played_date: 2026-05-22
+played_at: "2026-05-23T02:33:28Z"
 play_count: 1
 duration_seconds: 1800
 source: pocketcasts-history-browser
 played_label: March 29
 history_order: 24
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-03-29
 ---
 
 ## Summary

@@ -3,14 +3,14 @@ episode_id: 6aa49da2-0470-483b-9611-74842d014b8c
 title: "#483 - The Knots We Tie Ourselves Into"
 podcast_title: Making Sense with Sam Harris - Subscriber Content
 url: "https://pocketcasts.com/podcast/making-sense-with-sam-harris-subscriber-content/1d724220-02ca-0139-4187-0acc26574db2/483-the-knots-we-tie-ourselves-into/6aa49da2-0470-483b-9611-74842d014b8c"
-played_date: 2026-07-01
-played_at: "2026-07-01T12:00:00Z"
+played_date: 2026-07-02
+played_at: "2026-07-02T15:03:19Z"
 play_count: 1
 duration_seconds: 5100
 source: pocketcasts-history-browser
 played_label: July 1
 history_order: 40
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-07-01
 ---
 
 ## Summary

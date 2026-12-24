@@ -3,14 +3,14 @@ episode_id: a8c2ab86-1ed8-4470-816d-18426efd0df7
 title: "OpenAI's New Deal"
 podcast_title: "The AI Daily Brief: Artificial Intelligence News and Analysis"
 url: "https://pocketcasts.com/podcast/the-ai-daily-brief-artificial-intelligence-news-and-analysis/d41026a0-bb2a-013b-f3ee-0acc26574db2/openais-new-deal/a8c2ab86-1ed8-4470-816d-18426efd0df7"
-played_date: 2026-04-07
-played_at: "2026-04-07T12:00:00Z"
+played_date: 2026-05-25
+played_at: "2026-05-25T09:28:18Z"
 play_count: 1
 duration_seconds: 1140
 source: pocketcasts-history-browser
 played_label: April 7
 history_order: 23
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-04-07
 ---
 
 ## Summary

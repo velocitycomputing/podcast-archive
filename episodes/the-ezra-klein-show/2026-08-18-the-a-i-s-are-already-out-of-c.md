@@ -3,14 +3,14 @@ episode_id: c04a0ed5-e94c-4cb5-9341-a5c71385db92
 title: The A.I.s Are Already Out of Control
 podcast_title: The Ezra Klein Show
 url: "https://pocketcasts.com/podcast/the-ezra-klein-show/8535a4e0-3c50-0139-3339-0acc26574db2/the-ais-are-already-out-of-control/c04a0ed5-e94c-4cb5-9341-a5c71385db92"
-played_date: 2026-08-18
-played_at: "2026-08-18T12:00:00Z"
+played_date: 2026-08-29
+played_at: "2026-08-29T17:52:39Z"
 play_count: 1
 duration_seconds: 4500
 source: pocketcasts-history-browser
 played_label: August 18
 history_order: 8
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-08-18
 ---
 
 ## Summary

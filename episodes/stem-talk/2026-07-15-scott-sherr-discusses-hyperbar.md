@@ -3,14 +3,14 @@ episode_id: 5036982b-6fe7-46a8-95e9-3db4578012d7
 title: Scott Sherr discusses hyperbaric oxygen therapy, methylene blue, and more
 podcast_title: STEM-Talk
 url: "https://pocketcasts.com/podcast/stem-talk/71689990-cba3-0133-2e8b-6dc413d6d41d/scott-sherr-discusses-hyperbaric-oxygen-therapy-methylene-blue-and-more/5036982b-6fe7-46a8-95e9-3db4578012d7"
-played_date: 2026-07-15
-played_at: "2026-07-15T12:00:00Z"
+played_date: 2026-07-23
+played_at: "2026-07-23T15:20:30Z"
 play_count: 1
 duration_seconds: 5160
 source: pocketcasts-history-browser
 played_label: July 15
 history_order: 22
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: [primary-source-video, "system:cognitive", "system:immune", "syst
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-07-15
 ---
 
 ## Summary

@@ -3,14 +3,14 @@ episode_id: 67d57887-55a8-4b52-98d0-51e21ea1c60f
 title: "Ep. #728: Gov. Gavin Newsom, Gillian Tett, Bret Stephens"
 podcast_title: Real Time with Bill Maher
 url: "https://pocketcasts.com/podcast/real-time-with-bill-maher/2433b8f0-0d4c-012e-fb96-00163e1b201c/ep-728-gov-gavin-newsom-gillian-tett-bret-stephens/67d57887-55a8-4b52-98d0-51e21ea1c60f"
-played_date: 2026-05-02
-played_at: "2026-05-02T12:00:00Z"
+played_date: 2026-06-26
+played_at: "2026-06-27T01:29:48Z"
 play_count: 1
 duration_seconds: 3540
 source: pocketcasts-history-browser
 played_label: May 2
 history_order: 79
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-05-02
 ---
 
 ## Summary

@@ -3,14 +3,14 @@ episode_id: bc953664-59be-4cbf-b058-61fb9564a11b
 title: Is the Iran War Coming to an End? A Conversation With Narges Bajoghli and Vali Nasr
 podcast_title: The Foreign Affairs Interview
 url: "https://pocketcasts.com/podcast/the-foreign-affairs-interview/e2f31bf0-b915-013a-d903-0acc26574db2/is-the-iran-war-coming-to-an-end-a-conversation-with-narges-bajoghli-and-vali-nasr/bc953664-59be-4cbf-b058-61fb9564a11b"
-played_date: 2026-06-16
-played_at: "2026-06-16T12:00:00Z"
+played_date: 2026-06-26
+played_at: "2026-06-27T01:29:48Z"
 play_count: 1
 duration_seconds: 3660
 source: pocketcasts-history-browser
 played_label: June 16
 history_order: 65
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-06-16
 ---
 
 ## Summary

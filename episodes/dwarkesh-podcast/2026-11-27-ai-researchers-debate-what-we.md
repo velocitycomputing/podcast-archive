@@ -8,15 +8,15 @@ audio_url: "https://pocketcasts.com/podcast/dwarkesh-podcast/6d554750-84ac-0138-
 feed_guid: null
 feed_url: null
 published_at: null
-published_local_date: null
-played_date: 2026-11-27
-played_at: "2026-11-27T12:00:00Z"
+published_local_date: 2026-11-27
+played_date: 2026-11-28
+played_at: "2026-11-28T16:12:43Z"
 play_count: 1
 duration_seconds: 5760
 source: pocketcasts-history-browser
 played_label: November 27
 history_order: 41
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: rss-podcast-transcript

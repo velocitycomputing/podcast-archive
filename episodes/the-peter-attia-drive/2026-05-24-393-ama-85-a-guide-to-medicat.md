@@ -3,14 +3,14 @@ episode_id: 6332a974-332f-4d1d-a5e0-c86ce0db324f
 title: "#393 ‒ AMA #85: A guide to medications and supplements: determining what to take, what to skip, and how to know if they're working for you"
 podcast_title: The Peter Attia Drive
 url: "https://pocketcasts.com/podcast/the-peter-attia-drive/dc8b3d00-56bc-0136-fa7c-0fe84b59566d/393-ama-85-a-guide-to-medications-and-supplements-determining-what-to-take-what-to-skip-and-how-to-know-if-theyre-working-for-you/6332a974-332f-4d1d-a5e0-c86ce0db324f"
-played_date: 2026-05-24
-played_at: "2026-05-24T12:00:00Z"
+played_date: 2026-06-20
+played_at: "2026-06-20T15:03:05Z"
 play_count: 1
 duration_seconds: 780
 source: pocketcasts-history-browser
 played_label: May 24
 history_order: 70
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: ["intervention:supplement", "intervention:medication", "goal:risk
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-05-24
 ---
 
 ## Summary

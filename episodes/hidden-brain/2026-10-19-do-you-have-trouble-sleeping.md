@@ -8,15 +8,15 @@ audio_url: "https://pocketcasts.com/podcast/hidden-brain/7868f900-21de-0133-2464
 feed_guid: null
 feed_url: null
 published_at: null
-published_local_date: null
-played_date: 2026-10-19
-played_at: "2026-10-19T12:00:00Z"
+published_local_date: 2026-10-19
+played_date: 2026-11-09
+played_at: "2026-11-09T16:28:45Z"
 play_count: 1
 duration_seconds: 6000
 source: pocketcasts-history-browser
 played_label: October 19
 history_order: 77
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: audio-parakeet-mlx-remote

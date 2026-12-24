@@ -8,15 +8,15 @@ audio_url: "https://pocketcasts.com/podcast/gzero-world-with-ian-bremmer/7fc5a37
 feed_guid: null
 feed_url: null
 published_at: null
-published_local_date: null
-played_date: 2026-10-09
-played_at: "2026-10-09T12:00:00Z"
+published_local_date: 2026-10-09
+played_date: 2026-10-11
+played_at: "2026-10-11T15:32:07Z"
 play_count: 1
 duration_seconds: 780
 source: pocketcasts-history-browser
 played_label: October 9
 history_order: 77
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: youtube-captions

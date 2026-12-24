@@ -3,14 +3,14 @@ episode_id: ccef1326-098d-4f16-bbdf-751d73dba9ea
 title: Rebuilding The American Shipyard
 podcast_title: The a16z Show
 url: "https://pocketcasts.com/podcast/the-a16z-show/20a7ca40-9128-0131-8b7f-723c91aeae46/rebuilding-the-american-shipyard/ccef1326-098d-4f16-bbdf-751d73dba9ea"
-played_date: 2026-05-19
-played_at: "2026-05-19T12:00:00Z"
+played_date: 2026-06-26
+played_at: "2026-06-27T01:29:48Z"
 play_count: 1
 duration_seconds: 720
 source: pocketcasts-history-browser
 played_label: May 19
 history_order: 78
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-05-19
 ---
 
 ## Summary

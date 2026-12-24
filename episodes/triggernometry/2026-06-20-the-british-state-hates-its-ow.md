@@ -3,14 +3,14 @@ episode_id: 7391ff50-22fc-42c7-b86c-4f4eccc6c797
 title: The British State Hates its Own People - Dr David Starkey
 podcast_title: TRIGGERnometry
 url: "https://pocketcasts.com/podcast/triggernometry/f2902cd0-2c84-0136-c266-7d73a919276a/the-british-state-hates-its-own-people-dr-david-starkey/7391ff50-22fc-42c7-b86c-4f4eccc6c797"
-played_date: 2026-06-20
-played_at: "2026-06-20T12:00:00Z"
+played_date: 2026-06-26
+played_at: "2026-06-27T01:29:48Z"
 play_count: 1
 duration_seconds: 5700
 source: pocketcasts-history-browser
 played_label: June 20
 history_order: 45
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-06-20
 ---
 
 ## Summary

@@ -8,15 +8,15 @@ audio_url: "https://pocketcasts.com/podcast/the-dispatch-podcast/c2e9d640-154d-0
 feed_guid: null
 feed_url: null
 published_at: null
-published_local_date: null
-played_date: 2026-09-04
-played_at: "2026-09-04T12:00:00Z"
+published_local_date: 2026-09-04
+played_date: 2026-10-10
+played_at: "2026-10-10T15:57:12Z"
 play_count: 1
 duration_seconds: 4020
 source: pocketcasts-history-browser
 played_label: September 4
 history_order: 79
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: youtube-captions

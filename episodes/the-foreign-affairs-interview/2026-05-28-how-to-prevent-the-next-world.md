@@ -3,14 +3,14 @@ episode_id: 84deeb2c-2ab3-4f56-b837-2d65772f6f85
 title: "How to Prevent the Next World War: A Conversation With Thant Myint-U"
 podcast_title: The Foreign Affairs Interview
 url: "https://pocketcasts.com/podcast/the-foreign-affairs-interview/e2f31bf0-b915-013a-d903-0acc26574db2/how-to-prevent-the-next-world-war-a-conversation-with-thant-myint-u/84deeb2c-2ab3-4f56-b837-2d65772f6f85"
-played_date: 2026-05-28
-played_at: "2026-05-28T12:00:00Z"
+played_date: 2026-06-21
+played_at: "2026-06-21T15:01:39Z"
 play_count: 1
 duration_seconds: 3240
 source: pocketcasts-history-browser
 played_label: May 28
 history_order: 67
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: [geopolitics, primary-source-video]
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-05-28
 ---
 
 ## Summary

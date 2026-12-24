@@ -3,14 +3,14 @@ episode_id: c1dc63bb-b059-4a96-9862-30b538da3b85
 title: "US Grand Strategy & the Revenge of Geopolitics | Edward Luce"
 podcast_title: Hidden Forces
 url: "https://pocketcasts.com/podcast/hidden-forces/a53d8b10-d5ba-0134-ebdd-4114446340cb/us-grand-strategy-the-revenge-of-geopolitics-edward-luce/c1dc63bb-b059-4a96-9862-30b538da3b85"
-played_date: 2026-04-20
-played_at: "2026-04-20T12:00:00Z"
+played_date: 2026-06-05
+played_at: "2026-06-05T15:00:53Z"
 play_count: 1
 duration_seconds: 3420
 source: pocketcasts-history-browser
 played_label: April 20
 history_order: 15
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: [geopolitics, china-decline, us-decline, primary-source-video]
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-04-20
 ---
 
 ## Summary

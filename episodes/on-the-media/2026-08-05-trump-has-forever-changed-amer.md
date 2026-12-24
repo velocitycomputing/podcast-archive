@@ -3,14 +3,14 @@ episode_id: cecaaa13-2d5d-4d81-a395-dff0e21529a5
 title: "Trump Has Forever Changed America's Place in the World"
 podcast_title: On the Media
 url: "https://pocketcasts.com/podcast/on-the-media/34b07760-0cc4-012e-fb69-00163e1b201c/trump-has-forever-changed-americas-place-in-the-world/cecaaa13-2d5d-4d81-a395-dff0e21529a5"
-played_date: 2026-08-05
-played_at: "2026-08-05T12:00:00Z"
+played_date: 2026-08-06
+played_at: "2026-08-06T15:10:52Z"
 play_count: 1
 duration_seconds: 9
 source: pocketcasts-history-browser
 played_label: August 5
 history_order: 17
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: [geopolitics, us-decline, primary-source-video]
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-08-05
 ---
 
 ## Summary

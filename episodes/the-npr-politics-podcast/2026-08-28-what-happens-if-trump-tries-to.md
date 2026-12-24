@@ -3,14 +3,14 @@ episode_id: 69b873e8-991c-4f48-b751-1a21ca84c62e
 title: What happens if Trump tries to mess with the midterms?
 podcast_title: The NPR Politics Podcast
 url: "https://pocketcasts.com/podcast/the-npr-politics-podcast/0e5c21f0-693c-0133-2cb8-6dc413d6d41d/what-happens-if-trump-tries-to-mess-with-the-midterms/69b873e8-991c-4f48-b751-1a21ca84c62e"
-played_date: 2026-08-28
-played_at: "2026-08-28T12:00:00Z"
+played_date: 2026-08-29
+played_at: "2026-08-29T17:52:39Z"
 play_count: 1
 duration_seconds: 300
 source: pocketcasts-history-browser
 played_label: Yesterday
 history_order: 1
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-08-28
 ---
 
 ## Summary

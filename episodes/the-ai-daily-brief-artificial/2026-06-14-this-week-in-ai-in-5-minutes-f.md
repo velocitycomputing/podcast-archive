@@ -3,14 +3,14 @@ episode_id: c84a7405-1f98-4246-b508-0993f43cfea7
 title: "This Week in AI in 5 Minutes: Fable Chaos Edition"
 podcast_title: "The AI Daily Brief: Artificial Intelligence News and Analysis"
 url: "https://pocketcasts.com/podcast/the-ai-daily-brief-artificial-intelligence-news-and-analysis/d41026a0-bb2a-013b-f3ee-0acc26574db2/this-week-in-ai-in-5-minutes-fable-chaos-edition/c84a7405-1f98-4246-b508-0993f43cfea7"
-played_date: 2026-06-14
-played_at: "2026-06-14T12:00:00Z"
+played_date: 2026-06-26
+played_at: "2026-06-27T01:29:48Z"
 play_count: 1
 duration_seconds: 480
 source: pocketcasts-history-browser
 played_label: June 14
 history_order: 67
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-06-14
 ---
 
 ## Summary

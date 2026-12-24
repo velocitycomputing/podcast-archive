@@ -3,14 +3,14 @@ episode_id: 36a1853d-5ca8-4b87-9a0e-972647372b70
 title: AI Will End Humanity. No One Knows How To Stop It - Dr Roman Yampolskiy
 podcast_title: TRIGGERnometry
 url: "https://pocketcasts.com/podcast/triggernometry/f2902cd0-2c84-0136-c266-7d73a919276a/ai-will-end-humanity-no-one-knows-how-to-stop-it-dr-roman-yampolskiy/36a1853d-5ca8-4b87-9a0e-972647372b70"
-played_date: 2026-04-15
-played_at: "2026-04-15T12:00:00Z"
+played_date: 2026-06-02
+played_at: "2026-06-02T15:01:59Z"
 play_count: 1
 duration_seconds: 240
 source: pocketcasts-history-browser
 played_label: April 15
 history_order: 20
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-04-15
 ---
 
 ## Summary

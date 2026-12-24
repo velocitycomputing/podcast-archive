@@ -3,14 +3,14 @@ episode_id: dea38380-1263-4905-83ed-917e81bfde9a
 title: Trump addresses war with Iran
 podcast_title: The NPR Politics Podcast
 url: "https://pocketcasts.com/podcast/the-npr-politics-podcast/0e5c21f0-693c-0133-2cb8-6dc413d6d41d/trump-addresses-war-with-iran/dea38380-1263-4905-83ed-917e81bfde9a"
-played_date: 2026-04-01
-played_at: "2026-04-01T12:00:00Z"
+played_date: 2026-05-22
+played_at: "2026-05-23T02:33:28Z"
 play_count: 1
 duration_seconds: 660
 source: pocketcasts-history-browser
 played_label: April 1
 history_order: 23
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-04-01
 ---
 
 ## Summary

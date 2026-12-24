@@ -3,14 +3,14 @@ episode_id: 28f21676-9aa0-4c73-a420-37c74f5796fb
 title: The Iran Expert Trump Fired
 podcast_title: Foreign Policy Live
 url: "https://pocketcasts.com/podcast/foreign-policy-live/6a8781b0-300e-0133-b63d-0d11918ab357/the-iran-expert-trump-fired/28f21676-9aa0-4c73-a420-37c74f5796fb"
-played_date: 2026-07-20
-played_at: "2026-07-20T12:00:00Z"
+played_date: 2026-07-23
+played_at: "2026-07-23T15:20:30Z"
 play_count: 1
 duration_seconds: 2700
 source: pocketcasts-history-browser
 played_label: July 20
 history_order: 17
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: [geopolitics, primary-source-video]
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-07-20
 ---
 
 ## Summary

@@ -3,14 +3,14 @@ episode_id: 55033b4d-4593-4447-b70c-2d5de7610a25
 title: "Why AI Agents Can't Be Trusted Yet (And How to Fix It) | Moe Katib (One)"
 podcast_title: Village Global Podcast
 url: "https://pocketcasts.com/podcast/village-global-podcast/f02983b0-c62b-0135-9e60-5bb073f92b78/why-ai-agents-cant-be-trusted-yet-and-how-to-fix-it-moe-katib-one/55033b4d-4593-4447-b70c-2d5de7610a25"
-played_date: 2026-06-11
-played_at: "2026-06-11T12:00:00Z"
+played_date: 2026-06-26
+played_at: "2026-06-27T01:29:48Z"
 play_count: 1
 duration_seconds: 3840
 source: pocketcasts-history-browser
 played_label: June 11
 history_order: 76
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-06-11
 ---
 
 ## Summary

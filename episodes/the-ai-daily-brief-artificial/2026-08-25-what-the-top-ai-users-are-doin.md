@@ -3,14 +3,14 @@ episode_id: 2c64f1aa-3ebf-4bf1-bebf-fe516a60263e
 title: What the Top AI Users Are Doing Differently
 podcast_title: "The AI Daily Brief: Artificial Intelligence News and Analysis"
 url: "https://pocketcasts.com/podcast/the-ai-daily-brief-artificial-intelligence-news-and-analysis/d41026a0-bb2a-013b-f3ee-0acc26574db2/what-the-top-ai-users-are-doing-differently/2c64f1aa-3ebf-4bf1-bebf-fe516a60263e"
-played_date: 2026-08-25
-played_at: "2026-08-25T12:00:00Z"
+played_date: 2026-08-29
+played_at: "2026-08-29T17:52:39Z"
 play_count: 1
 duration_seconds: 1620
 source: pocketcasts-history-browser
 played_label: August 25
 history_order: 7
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-08-25
 ---
 
 ## Summary

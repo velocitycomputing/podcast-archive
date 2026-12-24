@@ -3,14 +3,14 @@ episode_id: 44d2c207-57a2-4f71-bb43-ff32284b45f8
 title: The Best Way to Talk to Your AI Agents
 podcast_title: "The AI Daily Brief: Artificial Intelligence News and Analysis"
 url: "https://pocketcasts.com/podcast/the-ai-daily-brief-artificial-intelligence-news-and-analysis/d41026a0-bb2a-013b-f3ee-0acc26574db2/the-best-way-to-talk-to-your-ai-agents/44d2c207-57a2-4f71-bb43-ff32284b45f8"
-played_date: 2026-05-11
-played_at: "2026-05-11T12:00:00Z"
+played_date: 2026-06-17
+played_at: "2026-06-17T15:01:15Z"
 play_count: 1
 duration_seconds: 1740
 source: pocketcasts-history-browser
 played_label: May 11
 history_order: 76
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-05-11
 ---
 
 ## Summary

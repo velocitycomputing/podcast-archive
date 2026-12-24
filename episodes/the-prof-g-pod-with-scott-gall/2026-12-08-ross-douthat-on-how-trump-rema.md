@@ -8,15 +8,15 @@ audio_url: "https://pocketcasts.com/podcast/the-prof-g-pod-with-scott-galloway/7
 feed_guid: null
 feed_url: null
 published_at: null
-published_local_date: null
-played_date: 2026-12-08
-played_at: "2026-12-08T12:00:00Z"
+published_local_date: 2026-12-08
+played_date: 2026-12-09
+played_at: "2026-12-09T16:14:15Z"
 play_count: 1
 duration_seconds: 3840
 source: pocketcasts-history-browser
 played_label: December 8
 history_order: 18
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: audio-parakeet-mlx-remote

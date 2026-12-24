@@ -3,14 +3,14 @@ episode_id: 8ed29c73-8927-4c42-a468-992ad41fef98
 title: How Harness-as-a-Service Will Change Agents
 podcast_title: "The AI Daily Brief: Artificial Intelligence News and Analysis"
 url: "https://pocketcasts.com/podcast/the-ai-daily-brief-artificial-intelligence-news-and-analysis/d41026a0-bb2a-013b-f3ee-0acc26574db2/how-harness-as-a-service-will-change-agents/8ed29c73-8927-4c42-a468-992ad41fef98"
-played_date: 2026-04-30
-played_at: "2026-04-30T12:00:00Z"
+played_date: 2026-06-10
+played_at: "2026-06-10T15:01:18Z"
 play_count: 1
 duration_seconds: 1680
 source: pocketcasts-history-browser
 played_label: April 30
 history_order: 22
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-04-30
 ---
 
 ## Summary

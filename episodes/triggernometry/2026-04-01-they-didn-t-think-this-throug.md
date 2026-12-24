@@ -3,14 +3,14 @@ episode_id: f7e919bf-784d-4b2a-a6ea-bb596c88308c
 title: "\"They Didn't Think This Through\" - Ex CIA Operator, Mike Baker"
 podcast_title: TRIGGERnometry
 url: "https://pocketcasts.com/podcast/triggernometry/f2902cd0-2c84-0136-c266-7d73a919276a/they-didnt-think-this-through-ex-cia-operator-mike-baker/f7e919bf-784d-4b2a-a6ea-bb596c88308c"
-played_date: 2026-04-01
-played_at: "2026-04-01T12:00:00Z"
+played_date: 2026-05-22
+played_at: "2026-05-23T02:33:28Z"
 play_count: 1
 duration_seconds: 2940
 source: pocketcasts-history-browser
 played_label: April 1
 history_order: 23
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-04-01
 ---
 
 ## Summary

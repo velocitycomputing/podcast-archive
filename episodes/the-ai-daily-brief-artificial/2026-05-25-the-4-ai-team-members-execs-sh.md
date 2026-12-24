@@ -3,14 +3,14 @@ episode_id: 54665c6a-adee-4abe-bc60-b44e5be96b7b
 title: The 4 AI Team Members Execs Should Hire Right Now
 podcast_title: "The AI Daily Brief: Artificial Intelligence News and Analysis"
 url: "https://pocketcasts.com/podcast/the-ai-daily-brief-artificial-intelligence-news-and-analysis/d41026a0-bb2a-013b-f3ee-0acc26574db2/the-4-ai-team-members-execs-should-hire-right-now/54665c6a-adee-4abe-bc60-b44e5be96b7b"
-played_date: 2026-05-25
-played_at: "2026-05-25T12:00:00Z"
+played_date: 2026-07-02
+played_at: "2026-07-02T15:03:19Z"
 play_count: 1
 duration_seconds: 1920
 source: pocketcasts-history-browser
 played_label: May 25
 history_order: 79
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-05-25
 ---
 
 ## Summary

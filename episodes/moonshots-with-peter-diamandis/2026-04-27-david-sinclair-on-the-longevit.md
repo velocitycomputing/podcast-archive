@@ -3,14 +3,14 @@ episode_id: 8a2aec6a-7388-45f1-b34f-a799211b0a4b
 title: "David Sinclair on the Longevity Pill, Age Reversal Timelines, and Updated Protocols | EP #250"
 podcast_title: Moonshots with Peter Diamandis
 url: "https://pocketcasts.com/podcast/moonshots-with-peter-diamandis/82a3e000-26f8-013b-ef5a-0acc26574db2/david-sinclair-on-the-longevity-pill-age-reversal-timelines-and-updated-protocols-ep-250/8a2aec6a-7388-45f1-b34f-a799211b0a4b"
-played_date: 2026-04-27
-played_at: "2026-04-27T12:00:00Z"
+played_date: 2026-06-06
+played_at: "2026-06-06T15:00:33Z"
 play_count: 1
 duration_seconds: 1920
 source: pocketcasts-history-browser
 played_label: April 27
 history_order: 21
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-04-27
 ---
 
 ## Summary
