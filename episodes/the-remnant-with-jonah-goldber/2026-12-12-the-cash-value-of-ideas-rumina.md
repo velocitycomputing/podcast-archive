@@ -31,7 +31,7 @@ item_status: ready
 wealth_eligible: false
 summary_model: Qwen4-35B-A3B-8bit
 tagging_model: kev-latest
-proposed_tags: [.research.json, geopolitics, primary-source-video, "marker:apob"]
+proposed_tags: ["geopolitics", "primary-source-video", "marker:apob"]
 proposed_entities: []
 status: new
 routed_to: null

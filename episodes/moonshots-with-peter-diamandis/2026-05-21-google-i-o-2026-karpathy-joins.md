@@ -16,7 +16,7 @@ listened_seconds: null
 transcript_source: cache
 summary_model: claude-haiku-4-5
 tagging_model: claude-haiku-4-5
-proposed_tags: [.research.json, primary-source-video]
+proposed_tags: ["primary-source-video"]
 proposed_entities: []
 status: new
 routed_to: null

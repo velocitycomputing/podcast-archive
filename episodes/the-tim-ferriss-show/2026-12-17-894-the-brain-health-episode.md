@@ -31,7 +31,7 @@ item_status: ready
 wealth_eligible: false
 summary_model: Qwen4-35B-A3B-8bit
 tagging_model: kev-latest
-proposed_tags: [.research.json, research/*.md, primary-source-video, "system:<area>", "system:cognitive", "system:gi", "system:immune", "system:metabolic", "marker:<lab>", "marker:psa"]
+proposed_tags: ["primary-source-video", "system:cognitive", "system:gi", "system:immune", "system:metabolic", "marker:psa"]
 proposed_entities: []
 status: new
 routed_to: null

@@ -31,7 +31,7 @@ item_status: ready
 wealth_eligible: false
 summary_model: Qwen3.8-Flash-Next-UD-Q4_K_XL
 tagging_model: kev-latest
-proposed_tags: [.research.json, "system:cognitive", "goal:risk-reduction"]
+proposed_tags: ["system:cognitive", "goal:risk-reduction"]
 proposed_entities: []
 status: new
 routed_to: null
