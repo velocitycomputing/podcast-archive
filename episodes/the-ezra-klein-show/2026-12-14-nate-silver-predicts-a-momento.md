@@ -2,13 +2,13 @@
 record_id: "podcast:4facba0d-2849-4835-9573-d2ce00e2e07d"
 episode_id: 4facba0d-2849-4835-9573-d2ce00e2e07d
 title: Nate Silver Predicts a ‘Momentous’ Midterm
-podcast_title: October 27
+podcast_title: The Ezra Klein Show
 url: "https://pocketcasts.com/podcasts/8535a4e0-3c50-0139-3339-0acc26574db2/4facba0d-2849-4835-9573-d2ce00e2e07d"
 audio_url: "https://pocketcasts.com/podcasts/8535a4e0-3c50-0139-3339-0acc26574db2/4facba0d-2849-4835-9573-d2ce00e2e07d"
 feed_guid: null
 feed_url: null
 published_at: null
-published_local_date: null
+published_local_date: 2026-10-27
 played_date: 2026-12-14
 played_at: "2026-12-14T16:10:10Z"
 play_count: 1

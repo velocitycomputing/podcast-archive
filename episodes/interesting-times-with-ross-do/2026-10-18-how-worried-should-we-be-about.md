@@ -2,17 +2,17 @@
 record_id: "podcast:03c978ea-22d7-42bd-b138-27bce5edc7c3"
 episode_id: 03c978ea-22d7-42bd-b138-27bce5edc7c3
 title: How Worried Should We Be About the Midterm Elections?
-podcast_title: September 24
+podcast_title: Interesting Times with Ross Douthat
 url: "https://pocketcasts.com/podcasts/045f3aa0-aa6a-0136-7b93-27f978dac4db/03c978ea-22d7-42bd-b138-27bce5edc7c3"
 audio_url: "https://pocketcasts.com/podcasts/045f3aa0-aa6a-0136-7b93-27f978dac4db/03c978ea-22d7-42bd-b138-27bce5edc7c3"
 feed_guid: null
 feed_url: null
 published_at: null
-published_local_date: null
+published_local_date: 2026-09-24
 played_date: 2026-10-18
 played_at: "2026-10-18T15:13:22Z"
 play_count: 1
-duration_seconds: null
+duration_seconds: 2880
 source: pocketcasts-history-browser
 played_label: 48 mins
 history_order: 51

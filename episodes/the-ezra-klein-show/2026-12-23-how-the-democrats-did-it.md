@@ -2,13 +2,13 @@
 record_id: "podcast:9e25c41a-f6fb-4777-af67-59ce92049a68"
 episode_id: 9e25c41a-f6fb-4777-af67-59ce92049a68
 title: How the Democrats Did It
-podcast_title: November 7
+podcast_title: The Ezra Klein Show
 url: "https://pocketcasts.com/podcasts/8535a4e0-3c50-0139-3339-0acc26574db2/9e25c41a-f6fb-4777-af67-59ce92049a68"
 audio_url: "https://pocketcasts.com/podcasts/8535a4e0-3c50-0139-3339-0acc26574db2/9e25c41a-f6fb-4777-af67-59ce92049a68"
 feed_guid: null
 feed_url: null
 published_at: null
-published_local_date: null
+published_local_date: 2026-11-07
 played_date: 2026-12-23
 played_at: "2026-12-23T16:10:54Z"
 play_count: 1

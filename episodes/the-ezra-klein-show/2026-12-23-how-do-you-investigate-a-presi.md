@@ -2,17 +2,17 @@
 record_id: "podcast:6ad3fe90-316e-4a19-99da-887979291c1b"
 episode_id: 6ad3fe90-316e-4a19-99da-887979291c1b
 title: How Do You Investigate a President This Corrupt?
-podcast_title: November 20
+podcast_title: The Ezra Klein Show
 url: "https://pocketcasts.com/podcasts/8535a4e0-3c50-0139-3339-0acc26574db2/6ad3fe90-316e-4a19-99da-887979291c1b"
 audio_url: "https://pocketcasts.com/podcasts/8535a4e0-3c50-0139-3339-0acc26574db2/6ad3fe90-316e-4a19-99da-887979291c1b"
 feed_guid: null
 feed_url: null
 published_at: null
-published_local_date: null
+published_local_date: 2026-11-20
 played_date: 2026-12-23
 played_at: "2026-12-23T16:10:54Z"
 play_count: 1
-duration_seconds: null
+duration_seconds: 3480
 source: pocketcasts-history-browser
 played_label: 58 mins
 history_order: 31
