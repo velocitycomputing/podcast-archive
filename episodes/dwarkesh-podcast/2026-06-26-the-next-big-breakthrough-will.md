@@ -4,13 +4,13 @@ title: The next big breakthrough will be AIs learning on the job
 podcast_title: Dwarkesh Podcast
 url: "https://pocketcasts.com/podcast/dwarkesh-podcast/6d554750-84ac-0138-ee2b-0acc26574db2/the-next-big-breakthrough-will-be-ais-learning-on-the-job/30972fa4-2326-4e0a-b2ad-801bac7b4035"
 played_date: 2026-06-26
-played_at: "2026-06-26T12:00:00Z"
+played_at: "2026-06-27T01:29:48Z"
 play_count: 1
 duration_seconds: 1140
 source: pocketcasts-history-browser
 played_label: June 26
 history_order: 41
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-06-26
 ---
 
 ## Summary

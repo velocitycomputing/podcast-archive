@@ -3,14 +3,14 @@ episode_id: 89aac1fb-2e61-4afe-b4ce-7388328ba5d6
 title: Prostate Artery Embolization (PAE) for an Enlarged Prostate (BPH) with Dr. Vikram Rajpurohit
 podcast_title: The Dr. Geo Prostate Podcast
 url: "https://pocketcasts.com/podcast/the-dr-geo-prostate-podcast/99848060-6a8b-013a-d765-0acc26574db2/prostate-artery-embolization-pae-for-an-enlarged-prostate-bph-with-dr-vikram-rajpurohit/89aac1fb-2e61-4afe-b4ce-7388328ba5d6"
-played_date: 2024-11-08
-played_at: "2024-11-08T12:00:00Z"
+played_date: 2026-05-22
+played_at: "2026-05-23T02:33:28Z"
 play_count: 1
 duration_seconds: 2820
 source: pocketcasts-history-browser
 played_label: Nov 8, 2024
 history_order: 24
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: ["system:renal", "condition:bph", "intervention:procedure", "inte
 proposed_entities: [ent-procedure-pae, ent-initiative-post-pae-recovery]
 status: new
 routed_to: null
+published_local_date: 2024-11-08
 ---
 
 ## Summary

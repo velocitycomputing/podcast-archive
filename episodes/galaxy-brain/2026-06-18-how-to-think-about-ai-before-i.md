@@ -3,14 +3,14 @@ episode_id: 890e324c-9203-44a2-8e82-69214c566fed
 title: How to Think About AI Before It’s Too Late
 podcast_title: Galaxy Brain
 url: "https://pocketcasts.com/podcast/galaxy-brain/3d9e7890-311b-0136-fa7a-0fe84b59566d/how-to-think-about-ai-before-its-too-late/890e324c-9203-44a2-8e82-69214c566fed"
-played_date: 2026-06-18
-played_at: "2026-06-18T12:00:00Z"
+played_date: 2026-08-15
+played_at: "2026-08-15T15:10:56Z"
 play_count: 1
 duration_seconds: 2880
 source: pocketcasts-history-browser
 played_label: June 18
 history_order: 52
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-06-18
 ---
 
 ## Summary

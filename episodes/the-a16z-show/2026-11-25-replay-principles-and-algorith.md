@@ -8,15 +8,15 @@ audio_url: "https://pocketcasts.com/podcast/the-a16z-show/20a7ca40-9128-0131-8b7
 feed_guid: null
 feed_url: null
 published_at: null
-published_local_date: null
-played_date: 2026-11-25
-played_at: "2026-11-25T12:00:00Z"
+published_local_date: 2026-11-25
+played_date: 2026-11-26
+played_at: "2026-11-26T16:20:30Z"
 play_count: 1
 duration_seconds: 3000
 source: pocketcasts-history-browser
 played_label: November 25
 history_order: 36
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: audio-parakeet-mlx-remote

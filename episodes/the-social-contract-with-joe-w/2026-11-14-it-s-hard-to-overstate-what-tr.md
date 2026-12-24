@@ -8,15 +8,15 @@ audio_url: "https://pocketcasts.com/podcast/the-social-contract-with-joe-walsh/5
 feed_guid: null
 feed_url: null
 published_at: null
-published_local_date: null
-played_date: 2026-11-14
-played_at: "2026-11-14T12:00:00Z"
+published_local_date: 2026-11-14
+played_date: 2026-11-16
+played_at: "2026-11-16T16:17:19Z"
 play_count: 1
 duration_seconds: 1620
 source: pocketcasts-history-browser
 played_label: November 14
 history_order: 48
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: audio-parakeet-mlx-remote

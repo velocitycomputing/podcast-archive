@@ -8,15 +8,15 @@ audio_url: "https://pocketcasts.com/podcast/conversations-with-bill-kristol/ddec
 feed_guid: null
 feed_url: null
 published_at: null
-published_local_date: null
-played_date: 2026-12-16
-played_at: "2026-12-16T12:00:00Z"
+published_local_date: 2026-12-16
+played_date: 2026-12-17
+played_at: "2026-12-17T16:30:58Z"
 play_count: 1
 duration_seconds: 120
 source: pocketcasts-history-browser
 played_label: December 16
 history_order: 8
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: youtube-captions

@@ -3,14 +3,14 @@ episode_id: 1fe5f5fb-a7ac-4168-82ff-18e8cad56539
 title: Louis Theroux Goes Inside the Manosphere. It’s Worse Than You Think.
 podcast_title: On with Kara Swisher
 url: "https://pocketcasts.com/podcast/on-with-kara-swisher/bdef6f20-0ef2-013b-057e-0acc26574db2/louis-theroux-goes-inside-the-manosphere-its-worse-than-you-think/1fe5f5fb-a7ac-4168-82ff-18e8cad56539"
-played_date: 2026-04-02
-played_at: "2026-04-02T12:00:00Z"
+played_date: 2026-05-22
+played_at: "2026-05-23T02:33:28Z"
 play_count: 1
 duration_seconds: 3960
 source: pocketcasts-history-browser
 played_label: April 2
 history_order: 23
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-04-02
 ---
 
 ## Summary

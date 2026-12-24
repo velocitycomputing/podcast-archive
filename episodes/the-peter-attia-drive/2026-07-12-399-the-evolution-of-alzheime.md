@@ -3,14 +3,14 @@ episode_id: 3d1b2694-a97f-4b88-acab-1dd2b0ef86e7
 title: "#399 ‒ The evolution of Alzheimer's disease and dementia care: how early detection, personalized treatment, new therapies, and a multimodal approach are changing the landscape | Gayatri Devi, M.D."
 podcast_title: The Peter Attia Drive
 url: "https://pocketcasts.com/podcast/the-peter-attia-drive/dc8b3d00-56bc-0136-fa7c-0fe84b59566d/399-the-evolution-of-alzheimers-disease-and-dementia-care-how-early-detection-personalized-treatment-new-therapies-and-a-multimodal-approach-are-changing-the-landscape-gayatri-devi-md/3d1b2694-a97f-4b88-acab-1dd2b0ef86e7"
-played_date: 2026-07-12
-played_at: "2026-07-12T12:00:00Z"
+played_date: 2026-08-29
+played_at: "2026-08-29T17:52:39Z"
 play_count: 1
 duration_seconds: 6960
 source: pocketcasts-history-browser
 played_label: July 12
 history_order: 26
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: ["system:cognitive", "goal:risk-reduction", "goal:longevity", "in
 proposed_entities: [ent-initiative-cognitive-workup]
 status: new
 routed_to: null
+published_local_date: 2026-07-12
 ---
 
 ## Summary

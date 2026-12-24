@@ -3,14 +3,14 @@ episode_id: b4e62730-97b9-47a7-86a8-435d992765c6
 title: "Ron Brownstein: What’s Going To Happen in 2026?"
 podcast_title: Conversations with Bill Kristol
 url: "https://pocketcasts.com/podcast/conversations-with-bill-kristol/ddec0d60-3644-0132-c13a-5f4c86fd3263/ron-brownstein-whats-going-to-happen-in-2026/b4e62730-97b9-47a7-86a8-435d992765c6"
-played_date: 2026-06-11
-played_at: "2026-06-11T12:00:00Z"
+played_date: 2026-06-26
+played_at: "2026-06-27T01:29:48Z"
 play_count: 1
 duration_seconds: 3900
 source: pocketcasts-history-browser
 played_label: June 11
 history_order: 77
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-06-11
 ---
 
 ## Summary

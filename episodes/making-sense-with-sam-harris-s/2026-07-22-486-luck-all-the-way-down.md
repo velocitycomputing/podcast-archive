@@ -3,14 +3,14 @@ episode_id: e5d8fe9c-22ea-4a5c-bb52-4c01b960607b
 title: "#486 - Luck All the Way Down"
 podcast_title: Making Sense with Sam Harris - Subscriber Content
 url: "https://pocketcasts.com/podcast/making-sense-with-sam-harris-subscriber-content/1d724220-02ca-0139-4187-0acc26574db2/486-luck-all-the-way-down/e5d8fe9c-22ea-4a5c-bb52-4c01b960607b"
-played_date: 2026-07-22
-played_at: "2026-07-22T12:00:00Z"
+played_date: 2026-07-23
+played_at: "2026-07-23T15:20:30Z"
 play_count: 1
 duration_seconds: 4920
 source: pocketcasts-history-browser
 played_label: July 22
 history_order: 15
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: [primary-source-video, "system:cognitive"]
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-07-22
 ---
 
 ## Summary

@@ -3,14 +3,14 @@ episode_id: 08e78893-e0c0-43f9-b1d5-f7f7dde5496c
 title: "Why The AI Doomers Might Be Right - Robert Wright - #1122"
 podcast_title: Modern Wisdom
 url: "https://pocketcasts.com/podcast/modern-wisdom/98d691a0-f31c-0135-c25e-7d73a919276a/why-the-ai-doomers-might-be-right-robert-wright-1122/08e78893-e0c0-43f9-b1d5-f7f7dde5496c"
-played_date: 2026-07-10
-played_at: "2026-07-10T12:00:00Z"
+played_date: 2026-08-10
+played_at: "2026-08-10T15:10:51Z"
 play_count: 1
 duration_seconds: 4860
 source: pocketcasts-history-browser
 played_label: July 10
 history_order: 31
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-07-10
 ---
 
 ## Summary

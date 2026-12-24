@@ -3,14 +3,14 @@ episode_id: d1229598-14d9-446f-a70b-dac7731ad6d5
 title: Alex Sacerdote - How to Invest Through Technology Cycles
 podcast_title: "Invest Like the Best with Patrick O'Shaughnessy"
 url: "https://pocketcasts.com/podcast/invest-like-the-best-with-patrick-oshaughnessy/c3ce3d20-5ce1-0134-cf69-7b84bf375f4c/alex-sacerdote-how-to-invest-through-technology-cycles/d1229598-14d9-446f-a70b-dac7731ad6d5"
-played_date: 2026-06-09
-played_at: "2026-06-09T12:00:00Z"
+played_date: 2026-06-26
+played_at: "2026-06-27T01:29:48Z"
 play_count: 1
 duration_seconds: 4320
 source: pocketcasts-history-browser
 played_label: June 9
 history_order: 71
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-06-09
 ---
 
 ## Summary

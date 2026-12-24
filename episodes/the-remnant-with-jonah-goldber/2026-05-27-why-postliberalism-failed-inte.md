@@ -3,14 +3,14 @@ episode_id: 4f7c9f9d-b293-491e-9339-7cc1cc52c5ed
 title: "Why Postliberalism Failed | Interview: James M. Patterson and Thomas D. Howes"
 podcast_title: The Remnant with Jonah Goldberg
 url: "https://pocketcasts.com/podcast/the-remnant-with-jonah-goldberg/b40d5450-89f2-0135-9037-63f4b61a9224/why-postliberalism-failed-interview-james-m-patterson-and-thomas-d-howes/4f7c9f9d-b293-491e-9339-7cc1cc52c5ed"
-played_date: 2026-05-27
-played_at: "2026-05-27T12:00:00Z"
+played_date: 2026-06-26
+played_at: "2026-06-26T15:01:17Z"
 play_count: 1
 duration_seconds: 4260
 source: pocketcasts-history-browser
 played_label: May 27
 history_order: 52
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-05-27
 ---
 
 ## Summary

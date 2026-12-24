@@ -8,15 +8,15 @@ audio_url: "https://pocketcasts.com/podcast/the-bulwark-daily/8d1729d0-e77e-0136
 feed_guid: null
 feed_url: null
 published_at: null
-published_local_date: null
-played_date: 2026-09-18
-played_at: "2026-09-18T12:00:00Z"
+published_local_date: 2026-09-18
+played_date: 2026-10-10
+played_at: "2026-10-10T15:57:12Z"
 play_count: 1
 duration_seconds: 3420
 source: pocketcasts-history-browser
 played_label: September 18
 history_order: 39
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: audio-parakeet-mlx-remote

@@ -3,14 +3,14 @@ episode_id: 88620f9c-22aa-4888-8e9d-f4c4636bb9d0
 title: The Self-Driving Company
 podcast_title: "The AI Daily Brief: Artificial Intelligence News and Analysis"
 url: "https://pocketcasts.com/podcast/the-ai-daily-brief-artificial-intelligence-news-and-analysis/d41026a0-bb2a-013b-f3ee-0acc26574db2/the-self-driving-company/88620f9c-22aa-4888-8e9d-f4c4636bb9d0"
-played_date: 2026-07-19
-played_at: "2026-07-19T12:00:00Z"
+played_date: 2026-07-23
+played_at: "2026-07-23T15:20:30Z"
 play_count: 1
 duration_seconds: 1500
 source: pocketcasts-history-browser
 played_label: July 19
 history_order: 17
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-07-19
 ---
 
 ## Summary

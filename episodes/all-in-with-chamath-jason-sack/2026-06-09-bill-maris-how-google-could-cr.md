@@ -3,14 +3,14 @@ episode_id: a8688d70-62a4-491a-a582-c0faa8d4efe7
 title: "Bill Maris: How Google Could Crush AI Competitors, Why Small Funds Win, and AI's Atari Stage"
 podcast_title: All-In with Chamath, Jason, Sacks & Friedberg
 url: "https://pocketcasts.com/podcast/all-in-with-chamath-jason-sacks-friedberg/299aad50-48a3-0138-976e-0acc26574db2/bill-maris-how-google-could-crush-ai-competitors-why-small-funds-win-and-ais-atari-stage/a8688d70-62a4-491a-a582-c0faa8d4efe7"
-played_date: 2026-06-09
-played_at: "2026-06-09T12:00:00Z"
+played_date: 2026-06-26
+played_at: "2026-06-27T01:29:48Z"
 play_count: 1
 duration_seconds: 1680
 source: pocketcasts-history-browser
 played_label: June 9
 history_order: 77
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-06-09
 ---
 
 ## Summary

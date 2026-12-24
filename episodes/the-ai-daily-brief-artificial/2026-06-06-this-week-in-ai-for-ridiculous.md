@@ -3,14 +3,14 @@ episode_id: 57130103-b6e4-462e-8ee8-814fd398d8a8
 title: This Week in AI for Ridiculously Busy People
 podcast_title: "The AI Daily Brief: Artificial Intelligence News and Analysis"
 url: "https://pocketcasts.com/podcast/the-ai-daily-brief-artificial-intelligence-news-and-analysis/d41026a0-bb2a-013b-f3ee-0acc26574db2/this-week-in-ai-for-ridiculously-busy-people/57130103-b6e4-462e-8ee8-814fd398d8a8"
-played_date: 2026-06-06
-played_at: "2026-06-06T12:00:00Z"
+played_date: 2026-06-26
+played_at: "2026-06-26T23:59:50Z"
 play_count: 1
 duration_seconds: 300
 source: pocketcasts-history-browser
 played_label: June 6
 history_order: 50
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-06-06
 ---
 
 ## Summary

@@ -3,14 +3,14 @@ episode_id: 0218b634-9945-45b8-b13c-6c04c7e9abce
 title: The AI Model Tier List
 podcast_title: "The AI Daily Brief: Artificial Intelligence News and Analysis"
 url: "https://pocketcasts.com/podcast/the-ai-daily-brief-artificial-intelligence-news-and-analysis/d41026a0-bb2a-013b-f3ee-0acc26574db2/the-ai-model-tier-list/0218b634-9945-45b8-b13c-6c04c7e9abce"
-played_date: 2026-08-24
-played_at: "2026-08-24T12:00:00Z"
+played_date: 2026-08-29
+played_at: "2026-08-29T17:52:39Z"
 play_count: 1
 duration_seconds: 1740
 source: pocketcasts-history-browser
 played_label: August 24
 history_order: 12
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-08-24
 ---
 
 ## Summary

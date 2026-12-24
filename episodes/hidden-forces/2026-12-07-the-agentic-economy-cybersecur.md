@@ -8,15 +8,15 @@ audio_url: "https://pocketcasts.com/podcast/hidden-forces/a53d8b10-d5ba-0134-ebd
 feed_guid: null
 feed_url: null
 published_at: null
-published_local_date: null
-played_date: 2026-12-07
-played_at: "2026-12-07T12:00:00Z"
+published_local_date: 2026-12-07
+played_date: 2026-12-08
+played_at: "2026-12-08T16:16:03Z"
 play_count: 1
 duration_seconds: 900
 source: pocketcasts-history-browser
 played_label: December 7
 history_order: 17
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: youtube-captions

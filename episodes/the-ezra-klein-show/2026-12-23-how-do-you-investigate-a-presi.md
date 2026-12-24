@@ -9,14 +9,14 @@ feed_guid: null
 feed_url: null
 published_at: null
 published_local_date: 2026-11-20
-played_date: 2026-12-23
-played_at: "2026-12-23T16:10:54Z"
+played_date: 2026-11-25
+played_at: "2026-11-25T16:28:43Z"
 play_count: 1
 duration_seconds: 3480
 source: pocketcasts-history-browser
 played_label: 58 mins
 history_order: 31
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: youtube-captions

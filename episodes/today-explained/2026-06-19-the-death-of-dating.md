@@ -3,14 +3,14 @@ episode_id: f3164038-acd9-4e3f-babf-f4692e942593
 title: The death of dating
 podcast_title: Today, Explained
 url: "https://pocketcasts.com/podcast/today-explained/52375d40-eec9-0135-c25e-7d73a919276a/the-death-of-dating/f3164038-acd9-4e3f-babf-f4692e942593"
-played_date: 2026-06-19
-played_at: "2026-06-19T12:00:00Z"
+played_date: 2026-06-26
+played_at: "2026-06-27T01:29:48Z"
 play_count: 1
 duration_seconds: 1620
 source: pocketcasts-history-browser
 played_label: June 19
 history_order: 51
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-06-19
 ---
 
 ## Summary

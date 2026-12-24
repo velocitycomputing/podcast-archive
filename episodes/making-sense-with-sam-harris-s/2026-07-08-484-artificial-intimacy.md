@@ -3,14 +3,14 @@ episode_id: ee11abd3-58fd-4fae-a0cf-c4157e87a6af
 title: "#484 - Artificial Intimacy"
 podcast_title: Making Sense with Sam Harris - Subscriber Content
 url: "https://pocketcasts.com/podcast/making-sense-with-sam-harris-subscriber-content/1d724220-02ca-0139-4187-0acc26574db2/484-artificial-intimacy/ee11abd3-58fd-4fae-a0cf-c4157e87a6af"
-played_date: 2026-07-08
-played_at: "2026-07-08T12:00:00Z"
+played_date: 2026-08-06
+played_at: "2026-08-06T15:10:52Z"
 play_count: 1
 duration_seconds: 5820
 source: pocketcasts-history-browser
 played_label: July 8
 history_order: 33
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: [primary-source-video]
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-07-08
 ---
 
 ## Summary

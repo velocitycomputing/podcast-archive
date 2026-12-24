@@ -3,14 +3,14 @@ episode_id: 100efdd9-e6fe-4c71-b0e7-98b35d683c0e
 title: I Keep Telling People We’re Living in This Dystopian Novel
 podcast_title: The Ezra Klein Show
 url: "https://pocketcasts.com/podcasts/8535a4e0-3c50-0139-3339-0acc26574db2/100efdd9-e6fe-4c71-b0e7-98b35d683c0e"
-played_date: 2026-08-27
-played_at: "2026-08-27T15:10:06Z"
+played_date: 2026-06-26
+played_at: "2026-06-27T01:29:48Z"
 play_count: 1
 duration_seconds: 4860
 source: pocketcasts-history-browser
 played_label: 1h 21m
 history_order: 60
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache

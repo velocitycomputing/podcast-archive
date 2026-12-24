@@ -3,14 +3,14 @@ episode_id: 299ae5af-14e6-47e1-854f-572d82404c1c
 title: Ep. 22 Collaborative Approach to Prostate Artery Embolization (PAE) for BPH with Dr. Claus Roehrborn and Dr. Sandeep Bagla
 podcast_title: BackTable Urology
 url: "https://pocketcasts.com/podcast/backtable-urology/930fe7d0-8adc-0139-34ea-0acc26574db2/ep-22-collaborative-approach-to-prostate-artery-embolization-pae-for-bph-with-dr-claus-roehrborn-and-dr-sandeep-bagla/299ae5af-14e6-47e1-854f-572d82404c1c"
-played_date: 2021-11-07
-played_at: "2021-11-07T12:00:00Z"
+played_date: 2026-05-22
+played_at: "2026-05-23T02:33:28Z"
 play_count: 1
 duration_seconds: 3480
 source: pocketcasts-history-browser
 played_label: Nov 7, 2021
 history_order: 24
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: ["condition:bph", "intervention:procedure", "goal:symptom-relief"
 proposed_entities: [ent-procedure-pae, ent-initiative-post-pae-recovery]
 status: new
 routed_to: null
+published_local_date: 2021-11-07
 ---
 
 ## Summary

@@ -3,14 +3,14 @@ episode_id: 0c801c86-540a-4397-98eb-abe37eb21da6
 title: "America’s New Power Order: Kara in Conversation with Walter Isaacson"
 podcast_title: On with Kara Swisher
 url: "https://pocketcasts.com/podcast/on-with-kara-swisher/bdef6f20-0ef2-013b-057e-0acc26574db2/americas-new-power-order-kara-in-conversation-with-walter-isaacson/0c801c86-540a-4397-98eb-abe37eb21da6"
-played_date: 2026-04-06
-played_at: "2026-04-06T12:00:00Z"
+played_date: 2026-05-22
+played_at: "2026-05-23T02:33:28Z"
 play_count: 1
 duration_seconds: 720
 source: pocketcasts-history-browser
 played_label: April 6
 history_order: 23
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: [primary-source-video]
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-04-06
 ---
 
 ## Summary

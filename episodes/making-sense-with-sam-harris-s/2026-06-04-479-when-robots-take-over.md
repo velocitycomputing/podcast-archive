@@ -3,14 +3,14 @@ episode_id: 48f1d0b3-45a6-4c7f-a43c-cb6f33d91400
 title: "#479 - When Robots Take Over"
 podcast_title: Making Sense with Sam Harris - Subscriber Content
 url: "https://pocketcasts.com/podcast/making-sense-with-sam-harris-subscriber-content/1d724220-02ca-0139-4187-0acc26574db2/479-when-robots-take-over/48f1d0b3-45a6-4c7f-a43c-cb6f33d91400"
-played_date: 2026-06-04
-played_at: "2026-06-04T12:00:00Z"
+played_date: 2026-06-25
+played_at: "2026-06-25T15:01:30Z"
 play_count: 1
 duration_seconds: 2520
 source: pocketcasts-history-browser
 played_label: June 4
 history_order: 54
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: [geopolitics, primary-source-video]
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-06-04
 ---
 
 ## Summary

@@ -3,14 +3,14 @@ episode_id: 174b20ad-9602-42dc-be33-a7dedd2b930c
 title: How to surf turbulent markets
 podcast_title: Unhedged
 url: "https://pocketcasts.com/podcast/unhedged/cde2d820-e6a3-013b-f4e1-0acc26574db2/how-to-surf-turbulent-markets/174b20ad-9602-42dc-be33-a7dedd2b930c"
-played_date: 2026-06-23
-played_at: "2026-06-23T12:00:00Z"
+played_date: 2026-06-26
+played_at: "2026-06-27T01:29:48Z"
 play_count: 1
 duration_seconds: 1740
 source: pocketcasts-history-browser
 played_label: June 23
 history_order: 41
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-06-23
 ---
 
 ## Summary

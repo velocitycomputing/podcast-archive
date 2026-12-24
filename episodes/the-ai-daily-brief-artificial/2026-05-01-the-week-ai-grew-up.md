@@ -3,14 +3,14 @@ episode_id: c1ecfd1e-8c02-47a3-9d1b-f4324ef59f3f
 title: The Week AI Grew Up
 podcast_title: "The AI Daily Brief: Artificial Intelligence News and Analysis"
 url: "https://pocketcasts.com/podcast/the-ai-daily-brief-artificial-intelligence-news-and-analysis/d41026a0-bb2a-013b-f3ee-0acc26574db2/the-week-ai-grew-up/c1ecfd1e-8c02-47a3-9d1b-f4324ef59f3f"
-played_date: 2026-05-01
-played_at: "2026-05-01T12:00:00Z"
+played_date: 2026-06-11
+played_at: "2026-06-11T15:00:50Z"
 play_count: 1
 duration_seconds: 1500
 source: pocketcasts-history-browser
 played_label: May 1
 history_order: 24
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-05-01
 ---
 
 ## Summary

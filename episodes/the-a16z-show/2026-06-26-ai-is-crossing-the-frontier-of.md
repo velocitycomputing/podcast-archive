@@ -4,13 +4,13 @@ title: "AI Is Crossing the Frontier of Human Knowledge | Kevin Weil"
 podcast_title: The a16z Show
 url: "https://pocketcasts.com/podcast/the-a16z-show/20a7ca40-9128-0131-8b7f-723c91aeae46/ai-is-crossing-the-frontier-of-human-knowledge-kevin-weil/09a2d7b5-7646-451d-84f0-52b066550b9b"
 played_date: 2026-06-26
-played_at: "2026-06-26T12:00:00Z"
+played_at: "2026-06-27T01:29:48Z"
 play_count: 1
 duration_seconds: 2040
 source: pocketcasts-history-browser
 played_label: June 26
 history_order: 43
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-06-26
 ---
 
 ## Summary

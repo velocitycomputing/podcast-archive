@@ -3,14 +3,14 @@ episode_id: 75477c1c-7388-46b4-b66a-e240be34dfa6
 title: "#490 - Lies, Bulls**t, and the Rule of Law"
 podcast_title: Making Sense with Sam Harris - Subscriber Content
 url: "https://pocketcasts.com/podcast/making-sense-with-sam-harris-subscriber-content/1d724220-02ca-0139-4187-0acc26574db2/490-lies-bullst-and-the-rule-of-law/75477c1c-7388-46b4-b66a-e240be34dfa6"
-played_date: 2026-08-25
-played_at: "2026-08-25T12:00:00Z"
+played_date: 2026-08-29
+played_at: "2026-08-29T17:52:39Z"
 play_count: 1
 duration_seconds: 4620
 source: pocketcasts-history-browser
 played_label: August 25
 history_order: 9
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-08-25
 ---
 
 ## Summary

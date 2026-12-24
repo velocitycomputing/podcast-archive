@@ -3,14 +3,14 @@ episode_id: 1dc34d8e-be40-4a3b-bd43-5b50dff866bb
 title: "Steve Schmidt: MAGA Has Hit Its Iceberg"
 podcast_title: The Warning with Steve Schmidt
 url: "https://pocketcasts.com/podcast/the-warning-with-steve-schmidt/b73ad9b0-bce5-013b-f3fb-0acc26574db2/steve-schmidt-maga-has-hit-its-iceberg/1dc34d8e-be40-4a3b-bd43-5b50dff866bb"
-played_date: 2026-04-14
-played_at: "2026-04-14T12:00:00Z"
+played_date: 2026-05-30
+played_at: "2026-05-30T15:01:09Z"
 play_count: 1
 duration_seconds: 480
 source: pocketcasts-history-browser
 played_label: April 14
 history_order: 24
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: [geopolitics, us-decline, primary-source-video]
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-04-14
 ---
 
 ## Summary

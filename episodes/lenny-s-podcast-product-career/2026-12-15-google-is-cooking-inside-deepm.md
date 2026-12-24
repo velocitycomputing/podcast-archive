@@ -8,15 +8,15 @@ audio_url: "https://pocketcasts.com/podcast/lennys-podcast-product-career-growth
 feed_guid: null
 feed_url: null
 published_at: null
-published_local_date: null
-played_date: 2026-12-15
-played_at: "2026-12-15T12:00:00Z"
+published_local_date: 2026-12-15
+played_date: 2026-12-16
+played_at: "2026-12-16T16:14:27Z"
 play_count: 1
 duration_seconds: 1680
 source: pocketcasts-history-browser
 played_label: December 15
 history_order: 12
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: rss-podcast-transcript

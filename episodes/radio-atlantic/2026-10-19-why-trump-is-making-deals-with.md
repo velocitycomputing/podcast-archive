@@ -8,15 +8,15 @@ audio_url: "https://pocketcasts.com/podcast/radio-atlantic/19b72840-49e3-0135-90
 feed_guid: null
 feed_url: null
 published_at: null
-published_local_date: null
-played_date: 2026-10-19
-played_at: "2026-10-19T12:00:00Z"
+published_local_date: 2026-10-19
+played_date: 2026-11-11
+played_at: "2026-11-11T16:17:20Z"
 play_count: 1
 duration_seconds: 1500
 source: pocketcasts-history-browser
 played_label: October 19
 history_order: 77
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: youtube-captions

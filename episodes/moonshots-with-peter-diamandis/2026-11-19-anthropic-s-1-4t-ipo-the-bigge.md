@@ -8,15 +8,15 @@ audio_url: "https://pocketcasts.com/podcast/moonshots-with-peter-diamandis/82a3e
 feed_guid: null
 feed_url: null
 published_at: null
-published_local_date: null
-played_date: 2026-11-19
-played_at: "2026-11-19T12:00:00Z"
+published_local_date: 2026-11-19
+played_date: 2026-11-20
+played_at: "2026-11-20T16:15:14Z"
 play_count: 1
 duration_seconds: 7140
 source: pocketcasts-history-browser
 played_label: November 19
 history_order: 27
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: audio-parakeet-mlx-remote

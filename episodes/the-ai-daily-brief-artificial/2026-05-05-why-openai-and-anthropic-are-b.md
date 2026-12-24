@@ -3,14 +3,14 @@ episode_id: 88b17558-28ed-464e-baf4-a06e026c5ee4
 title: Why OpenAI and Anthropic Are Becoming Consultants
 podcast_title: "The AI Daily Brief: Artificial Intelligence News and Analysis"
 url: "https://pocketcasts.com/podcast/the-ai-daily-brief-artificial-intelligence-news-and-analysis/d41026a0-bb2a-013b-f3ee-0acc26574db2/why-openai-and-anthropic-are-becoming-consultants/88b17558-28ed-464e-baf4-a06e026c5ee4"
-played_date: 2026-05-05
-played_at: "2026-05-05T12:00:00Z"
+played_date: 2026-06-12
+played_at: "2026-06-12T15:01:39Z"
 play_count: 1
 duration_seconds: 1560
 source: pocketcasts-history-browser
 played_label: May 5
 history_order: 21
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-05-05
 ---
 
 ## Summary

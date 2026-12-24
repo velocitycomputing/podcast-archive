@@ -8,15 +8,15 @@ audio_url: "https://pocketcasts.com/podcast/the-cto-advisor/581a3430-2394-0133-b
 feed_guid: null
 feed_url: null
 published_at: null
-published_local_date: null
-played_date: 2026-10-01
-played_at: "2026-10-01T12:00:00Z"
+published_local_date: 2026-10-01
+played_date: 2026-10-10
+played_at: "2026-10-10T15:57:12Z"
 play_count: 1
 duration_seconds: 1080
 source: pocketcasts-history-browser
 played_label: October 1
 history_order: 39
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: audio-parakeet-mlx-remote

@@ -3,14 +3,14 @@ episode_id: 6180fa4f-d331-40df-9042-fb650b71150b
 title: Phillips O’Brien on Ukraine v. Russia and the Future of Warfare
 podcast_title: Conversations with Bill Kristol
 url: "https://pocketcasts.com/podcast/conversations-with-bill-kristol/ddec0d60-3644-0132-c13a-5f4c86fd3263/phillips-obrien-on-ukraine-v-russia-and-the-future-of-warfare/6180fa4f-d331-40df-9042-fb650b71150b"
-played_date: 2026-05-08
-played_at: "2026-05-08T12:00:00Z"
+played_date: 2026-06-14
+played_at: "2026-06-14T15:01:36Z"
 play_count: 1
 duration_seconds: 3960
 source: pocketcasts-history-browser
 played_label: May 8
 history_order: 79
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: [geopolitics, primary-source-video]
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-05-08
 ---
 
 ## Summary

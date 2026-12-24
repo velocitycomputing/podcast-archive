@@ -3,14 +3,14 @@ episode_id: c468ac6c-a1f2-4783-ab89-2d54ea6dd11b
 title: How to End the Iran War
 podcast_title: Foreign Policy Live
 url: "https://pocketcasts.com/podcast/foreign-policy-live/6a8781b0-300e-0133-b63d-0d11918ab357/how-to-end-the-iran-war/c468ac6c-a1f2-4783-ab89-2d54ea6dd11b"
-played_date: 2026-06-05
-played_at: "2026-06-05T12:00:00Z"
+played_date: 2026-06-25
+played_at: "2026-06-25T15:01:30Z"
 play_count: 1
 duration_seconds: 2580
 source: pocketcasts-history-browser
 played_label: June 5
 history_order: 56
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-06-05
 ---
 
 ## Summary

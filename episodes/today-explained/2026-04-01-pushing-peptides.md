@@ -3,14 +3,14 @@ episode_id: a3ec0996-b189-40fd-810d-1fe52117bcc4
 title: Pushing peptides
 podcast_title: Today, Explained
 url: "https://pocketcasts.com/podcast/today-explained/52375d40-eec9-0135-c25e-7d73a919276a/pushing-peptides/a3ec0996-b189-40fd-810d-1fe52117bcc4"
-played_date: 2026-04-01
-played_at: "2026-04-01T12:00:00Z"
+played_date: 2026-05-22
+played_at: "2026-05-23T02:33:28Z"
 play_count: 1
 duration_seconds: 600
 source: pocketcasts-history-browser
 played_label: April 1
 history_order: 21
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: [primary-source-video]
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-04-01
 ---
 
 ## Summary

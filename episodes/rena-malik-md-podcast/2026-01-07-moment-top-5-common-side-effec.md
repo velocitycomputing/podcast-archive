@@ -3,14 +3,14 @@ episode_id: 41b66d3d-2ebc-495a-892e-f0e282c277a5
 title: "Moment: Top 5 Common Side Effects After Prostate Artery Embolization [And How to Manage Them]"
 podcast_title: Rena Malik, MD Podcast
 url: "https://pocketcasts.com/podcast/rena-malik-md-podcast/90139c90-3fc9-013c-f6d9-0acc26574db2/moment-top-5-common-side-effects-after-prostate-artery-embolization-and-how-to-manage-them/41b66d3d-2ebc-495a-892e-f0e282c277a5"
-played_date: 2026-01-07
-played_at: "2026-01-07T12:00:00Z"
+played_date: 2026-05-22
+played_at: "2026-05-23T02:33:28Z"
 play_count: 1
 duration_seconds: 1200
 source: pocketcasts-history-browser
 played_label: January 7
 history_order: 23
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: [primary-source-video, "intervention:procedure", "condition:bph",
 proposed_entities: [ent-procedure-pae, ent-initiative-post-pae-recovery]
 status: new
 routed_to: null
+published_local_date: 2026-01-07
 ---
 
 ## Summary

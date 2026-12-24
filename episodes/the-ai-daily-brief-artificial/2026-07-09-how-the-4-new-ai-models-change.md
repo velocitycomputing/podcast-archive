@@ -3,14 +3,14 @@ episode_id: 582b1322-09f6-4a8d-914f-d10847648e2b
 title: How the 4 New AI Models Change How You Work
 podcast_title: "The AI Daily Brief: Artificial Intelligence News and Analysis"
 url: "https://pocketcasts.com/podcast/the-ai-daily-brief-artificial-intelligence-news-and-analysis/d41026a0-bb2a-013b-f3ee-0acc26574db2/how-the-4-new-ai-models-change-how-you-work/582b1322-09f6-4a8d-914f-d10847648e2b"
-played_date: 2026-07-09
-played_at: "2026-07-09T12:00:00Z"
+played_date: 2026-08-06
+played_at: "2026-08-06T15:10:52Z"
 play_count: 1
 duration_seconds: 2040
 source: pocketcasts-history-browser
 played_label: July 9
 history_order: 32
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-07-09
 ---
 
 ## Summary

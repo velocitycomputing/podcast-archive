@@ -3,14 +3,14 @@ episode_id: a212dfa7-1444-4e62-a37f-9d18821ea564
 title: "The Great Progression: Peter Leyden on AI, Trump and the Next 25 Years"
 podcast_title: Singularity.FM
 url: "https://pocketcasts.com/podcast/singularityfm/220196b0-5d6e-012e-2467-00163e1b201c/the-great-progression-peter-leyden-on-ai-trump-and-the-next-25-years/a212dfa7-1444-4e62-a37f-9d18821ea564"
-played_date: 2026-05-01
-played_at: "2026-05-01T12:00:00Z"
+played_date: 2026-06-12
+played_at: "2026-06-12T15:01:39Z"
 play_count: 1
 duration_seconds: 7200
 source: pocketcasts-history-browser
 played_label: May 1
 history_order: 57
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-05-01
 ---
 
 ## Summary

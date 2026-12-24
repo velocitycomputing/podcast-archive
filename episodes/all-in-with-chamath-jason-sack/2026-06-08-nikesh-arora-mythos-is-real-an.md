@@ -3,14 +3,14 @@ episode_id: 9aa1530d-a52b-474c-a254-5b48c3da15bd
 title: "Nikesh Arora: Mythos is Real, Analytical SaaS is Dead, and Google can be a $10T company"
 podcast_title: All-In with Chamath, Jason, Sacks & Friedberg
 url: "https://pocketcasts.com/podcast/all-in-with-chamath-jason-sacks-friedberg/299aad50-48a3-0138-976e-0acc26574db2/nikesh-arora-mythos-is-real-analytical-saas-is-dead-and-google-can-be-a-10t-company/9aa1530d-a52b-474c-a254-5b48c3da15bd"
-played_date: 2026-06-08
-played_at: "2026-06-08T12:00:00Z"
+played_date: 2026-06-26
+played_at: "2026-06-27T01:29:48Z"
 play_count: 1
 duration_seconds: 1860
 source: pocketcasts-history-browser
 played_label: June 8
 history_order: 79
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-06-08
 ---
 
 ## Summary

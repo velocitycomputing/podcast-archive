@@ -3,14 +3,14 @@ episode_id: 77c209e6-ff03-40ba-acf3-3adcb2a475a1
 title: Dylan Patel – Anthropic & OpenAI will have most of the world’s compute by 2028
 podcast_title: Dwarkesh Podcast
 url: "https://pocketcasts.com/podcast/dwarkesh-podcast/6d554750-84ac-0138-ee2b-0acc26574db2/dylan-patel-anthropic-openai-will-have-most-of-the-worlds-compute-by-2028/77c209e6-ff03-40ba-acf3-3adcb2a475a1"
-played_date: 2026-08-25
-played_at: "2026-08-25T12:00:00Z"
+played_date: 2026-08-29
+played_at: "2026-08-29T17:52:39Z"
 play_count: 1
 duration_seconds: 4560
 source: pocketcasts-history-browser
 played_label: August 25
 history_order: 5
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: [geopolitics, primary-source-video, us-decline]
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-08-25
 ---
 
 ## Summary

@@ -3,14 +3,14 @@ episode_id: ca262fbe-0307-4ef8-b7f4-12b4df4c550b
 title: The Fable 5 Crisis Continues
 podcast_title: "The AI Daily Brief: Artificial Intelligence News and Analysis"
 url: "https://pocketcasts.com/podcast/the-ai-daily-brief-artificial-intelligence-news-and-analysis/d41026a0-bb2a-013b-f3ee-0acc26574db2/the-fable-5-crisis-continues/ca262fbe-0307-4ef8-b7f4-12b4df4c550b"
-played_date: 2026-06-15
-played_at: "2026-06-15T12:00:00Z"
+played_date: 2026-06-26
+played_at: "2026-06-27T01:29:48Z"
 play_count: 1
 duration_seconds: 1560
 source: pocketcasts-history-browser
 played_label: June 15
 history_order: 69
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-06-15
 ---
 
 ## Summary

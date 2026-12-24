@@ -3,14 +3,14 @@ episode_id: 9fa0ed02-9096-4a75-8ae6-15bd4f02cdad
 title: "Donald Trump Has Corrupted America Beyond Recognition | Steve Schmidt"
 podcast_title: The Warning with Steve Schmidt
 url: "https://pocketcasts.com/podcast/the-warning-with-steve-schmidt/b73ad9b0-bce5-013b-f3fb-0acc26574db2/donald-trump-has-corrupted-america-beyond-recognition-steve-schmidt/9fa0ed02-9096-4a75-8ae6-15bd4f02cdad"
-played_date: 2026-07-16
-played_at: "2026-07-16T12:00:00Z"
+played_date: 2026-07-23
+played_at: "2026-07-23T15:20:30Z"
 play_count: 1
 duration_seconds: 720
 source: pocketcasts-history-browser
 played_label: July 16
 history_order: 19
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-07-16
 ---
 
 ## Summary

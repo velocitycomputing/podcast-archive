@@ -3,14 +3,14 @@ episode_id: 38e2ad1c-7129-4ec0-8a93-c9bbbedf8c5d
 title: Ep. 416 PAE in the OBL with Dr. Charles Nutting
 podcast_title: BackTable Vascular & Interventional
 url: "https://pocketcasts.com/podcast/backtable-vascular-interventional/526e9ab0-0ab9-0137-f265-1d245fc5f9cf/ep-416-pae-in-the-obl-with-dr-charles-nutting/38e2ad1c-7129-4ec0-8a93-c9bbbedf8c5d"
-played_date: 2024-02-13
-played_at: "2024-02-13T12:00:00Z"
+played_date: 2026-05-22
+played_at: "2026-05-23T02:33:28Z"
 play_count: 1
 duration_seconds: 2700
 source: pocketcasts-history-browser
 played_label: Feb 13, 2024
 history_order: 22
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: public-episode-show-notes
@@ -20,6 +20,7 @@ proposed_tags: [primary-source-video, "intervention:procedure", "condition:bph",
 proposed_entities: [ent-procedure-pae, ent-initiative-post-pae-recovery]
 status: new
 routed_to: null
+published_local_date: 2024-02-13
 ---
 
 ## Summary

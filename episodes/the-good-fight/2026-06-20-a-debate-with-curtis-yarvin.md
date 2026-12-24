@@ -3,14 +3,14 @@ episode_id: c8f1ed3f-8ee9-44cf-855e-2e411cf54ba9
 title: A Debate with Curtis Yarvin
 podcast_title: The Good Fight
 url: "https://pocketcasts.com/podcast/the-good-fight/46d67240-c6d4-0134-10da-25324e2a541d/a-debate-with-curtis-yarvin/c8f1ed3f-8ee9-44cf-855e-2e411cf54ba9"
-played_date: 2026-06-20
-played_at: "2026-06-20T12:00:00Z"
+played_date: 2026-08-10
+played_at: "2026-08-10T15:10:51Z"
 play_count: 1
 duration_seconds: 2700
 source: pocketcasts-history-browser
 played_label: June 20
 history_order: 54
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: [primary-source-video]
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-06-20
 ---
 
 ## Summary

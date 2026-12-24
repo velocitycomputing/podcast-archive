@@ -3,14 +3,14 @@ episode_id: e46c53e3-aaa7-430d-a1f5-4aafc5c5d972
 title: The Job Positions of the AI Future
 podcast_title: "The AI Daily Brief: Artificial Intelligence News and Analysis"
 url: "https://pocketcasts.com/podcast/the-ai-daily-brief-artificial-intelligence-news-and-analysis/d41026a0-bb2a-013b-f3ee-0acc26574db2/the-job-positions-of-the-ai-future/e46c53e3-aaa7-430d-a1f5-4aafc5c5d972"
-played_date: 2026-07-05
-played_at: "2026-07-05T12:00:00Z"
+played_date: 2026-07-23
+played_at: "2026-07-23T15:20:30Z"
 play_count: 1
 duration_seconds: 1560
 source: pocketcasts-history-browser
 played_label: July 5
 history_order: 36
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-07-05
 ---
 
 ## Summary

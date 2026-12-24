@@ -3,14 +3,14 @@ episode_id: 0f79b9dd-3edc-4402-9a83-b4a122c34bb0
 title: The Real Reason Putin Invaded Ukraine — Sir Bill Browder
 podcast_title: TRIGGERnometry
 url: "https://pocketcasts.com/podcast/triggernometry/f2902cd0-2c84-0136-c266-7d73a919276a/the-real-reason-putin-invaded-ukraine-sir-bill-browder/0f79b9dd-3edc-4402-9a83-b4a122c34bb0"
-played_date: 2026-07-04
-played_at: "2026-07-04T12:00:00Z"
+played_date: 2026-07-23
+played_at: "2026-07-23T15:20:30Z"
 play_count: 1
 duration_seconds: 4500
 source: pocketcasts-history-browser
 played_label: July 4
 history_order: 37
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-07-04
 ---
 
 ## Summary

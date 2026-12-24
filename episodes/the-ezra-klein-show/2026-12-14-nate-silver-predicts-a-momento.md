@@ -9,14 +9,14 @@ feed_guid: null
 feed_url: null
 published_at: null
 published_local_date: 2026-10-27
-played_date: 2026-12-14
-played_at: "2026-12-14T16:10:10Z"
+played_date: 2026-11-09
+played_at: "2026-11-09T16:28:45Z"
 play_count: 1
 duration_seconds: null
 source: pocketcasts-history-browser
 played_label: 23 mins
 history_order: 79
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: audio-parakeet-mlx-remote

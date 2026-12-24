@@ -8,15 +8,15 @@ audio_url: "https://pocketcasts.com/podcast/the-moynihan-report/89f504c0-ec86-01
 feed_guid: null
 feed_url: null
 published_at: null
-published_local_date: null
-played_date: 2026-11-11
-played_at: "2026-11-11T12:00:00Z"
+published_local_date: 2026-11-11
+played_date: 2026-11-12
+played_at: "2026-11-12T16:21:35Z"
 play_count: 1
 duration_seconds: 3420
 source: pocketcasts-history-browser
 played_label: November 11
 history_order: 60
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: youtube-captions

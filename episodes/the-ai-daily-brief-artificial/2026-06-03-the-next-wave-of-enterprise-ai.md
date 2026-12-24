@@ -3,14 +3,14 @@ episode_id: 9d394f3a-31dd-4ad9-9127-9f0b1b1f7c3c
 title: The Next Wave of Enterprise AI
 podcast_title: "The AI Daily Brief: Artificial Intelligence News and Analysis"
 url: "https://pocketcasts.com/podcast/the-ai-daily-brief-artificial-intelligence-news-and-analysis/d41026a0-bb2a-013b-f3ee-0acc26574db2/the-next-wave-of-enterprise-ai/9d394f3a-31dd-4ad9-9127-9f0b1b1f7c3c"
-played_date: 2026-06-03
-played_at: "2026-06-03T12:00:00Z"
+played_date: 2026-06-24
+played_at: "2026-06-24T15:02:12Z"
 play_count: 1
 duration_seconds: 1560
 source: pocketcasts-history-browser
 played_label: June 3
 history_order: 58
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-06-03
 ---
 
 ## Summary

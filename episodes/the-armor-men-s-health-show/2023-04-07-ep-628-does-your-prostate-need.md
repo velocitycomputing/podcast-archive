@@ -3,14 +3,14 @@ episode_id: d1253a1b-f8fa-45c8-9d47-3480658dab3e
 title: "EP 628: Does Your Prostate Need an Intervention? Shrink It To Size with Artery Embolization at Summit IR"
 podcast_title: "The Armor Men's Health Show"
 url: "https://pocketcasts.com/podcast/the-armor-mens-health-show/86bf7d50-dd6a-0137-b6bd-0acc26574db2/ep-628-does-your-prostate-need-an-intervention-shrink-it-to-size-with-artery-embolization-at-summit-ir/d1253a1b-f8fa-45c8-9d47-3480658dab3e"
-played_date: 2023-04-07
-played_at: "2023-04-07T12:00:00Z"
+played_date: 2026-05-22
+played_at: "2026-05-23T02:33:28Z"
 play_count: 1
 duration_seconds: 1260
 source: pocketcasts-history-browser
 played_label: Apr 7, 2023
 history_order: 24
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: [primary-source-video, "intervention:procedure", "system:renal", 
 proposed_entities: [ent-procedure-pae]
 status: new
 routed_to: null
+published_local_date: 2023-04-07
 ---
 
 ## Summary

@@ -3,14 +3,14 @@ episode_id: 0752fb06-5e9a-4571-b871-da6155e66042
 title: The Russian Mindset and Where it Comes From - Historian Sir Antony Beevor
 podcast_title: TRIGGERnometry
 url: "https://pocketcasts.com/podcast/triggernometry/f2902cd0-2c84-0136-c266-7d73a919276a/the-russian-mindset-and-where-it-comes-from-historian-sir-antony-beevor/0752fb06-5e9a-4571-b871-da6155e66042"
-played_date: 2026-06-06
-played_at: "2026-06-06T12:00:00Z"
+played_date: 2026-06-26
+played_at: "2026-06-26T15:01:17Z"
 play_count: 1
 duration_seconds: 3660
 source: pocketcasts-history-browser
 played_label: June 6
 history_order: 51
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-06-06
 ---
 
 ## Summary

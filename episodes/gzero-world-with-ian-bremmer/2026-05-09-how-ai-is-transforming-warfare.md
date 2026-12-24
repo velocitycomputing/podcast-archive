@@ -3,14 +3,14 @@ episode_id: 351ffeb2-a766-436c-b786-14a3f0e9d2ce
 title: How AI is transforming warfare and the US military with Katrina Manson
 podcast_title: GZERO World with Ian Bremmer
 url: "https://pocketcasts.com/podcast/gzero-world-with-ian-bremmer/7fc5a370-8ff6-0135-9ced-5bb073f92b78/how-ai-is-transforming-warfare-and-the-us-military-with-katrina-manson/351ffeb2-a766-436c-b786-14a3f0e9d2ce"
-played_date: 2026-05-09
-played_at: "2026-05-09T12:00:00Z"
+played_date: 2026-06-15
+played_at: "2026-06-15T15:01:47Z"
 play_count: 1
 duration_seconds: 2280
 source: pocketcasts-history-browser
 played_label: May 9
 history_order: 78
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-05-09
 ---
 
 ## Summary

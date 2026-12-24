@@ -3,14 +3,14 @@ episode_id: ed90e85e-e62a-4750-a876-64f89c74e42d
 title: "The Shooter's Manifesto Was Uncomfortably Normal"
 podcast_title: The Reason Roundtable
 url: "https://pocketcasts.com/podcast/the-reason-roundtable/08186a20-718b-0134-787d-4ffec63d9550/the-shooters-manifesto-was-uncomfortably-normal/ed90e85e-e62a-4750-a876-64f89c74e42d"
-played_date: 2026-04-27
-played_at: "2026-04-27T12:00:00Z"
+played_date: 2026-06-08
+played_at: "2026-06-08T15:00:47Z"
 play_count: 1
 duration_seconds: 3840
 source: pocketcasts-history-browser
 played_label: April 27
 history_order: 23
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-04-27
 ---
 
 ## Summary

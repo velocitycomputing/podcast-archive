@@ -3,14 +3,14 @@ episode_id: ad63ba68-f0d8-4f52-9206-001623ecd213
 title: Pressure Mounts Against the Trump Administration
 podcast_title: The Dispatch Podcast
 url: "https://pocketcasts.com/podcast/the-dispatch-podcast/c2e9d640-154d-0138-9f97-0acc26574db2/pressure-mounts-against-the-trump-administration/ad63ba68-f0d8-4f52-9206-001623ecd213"
-played_date: 2026-04-21
-played_at: "2026-04-21T12:00:00Z"
+played_date: 2026-06-04
+played_at: "2026-06-04T15:01:24Z"
 play_count: 1
 duration_seconds: 3720
 source: pocketcasts-history-browser
 played_label: April 21
 history_order: 21
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-04-21
 ---
 
 ## Summary

@@ -3,14 +3,14 @@ episode_id: f173e880-3a80-49e2-a27d-c04205763051
 title: How Much Control Do You Have Over Your Mind?
 podcast_title: The Reason Interview With Nick Gillespie
 url: "https://pocketcasts.com/podcast/the-reason-interview-with-nick-gillespie/30ab8860-dd3e-0137-b6be-0acc26574db2/how-much-control-do-you-have-over-your-mind/f173e880-3a80-49e2-a27d-c04205763051"
-played_date: 2026-07-15
-played_at: "2026-07-15T12:00:00Z"
+played_date: 2026-07-23
+played_at: "2026-07-23T15:20:30Z"
 play_count: 1
 duration_seconds: 3240
 source: pocketcasts-history-browser
 played_label: July 15
 history_order: 21
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-07-15
 ---
 
 ## Summary

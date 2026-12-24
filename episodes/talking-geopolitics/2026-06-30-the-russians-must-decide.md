@@ -3,14 +3,14 @@ episode_id: 7b3aaa06-1a9f-4197-a64d-d9a27ab170be
 title: The Russians Must Decide
 podcast_title: Talking Geopolitics
 url: "https://pocketcasts.com/podcast/talking-geopolitics/691920f0-bbc4-0134-10a8-25324e2a541d/the-russians-must-decide/7b3aaa06-1a9f-4197-a64d-d9a27ab170be"
-played_date: 2026-06-30
-played_at: "2026-06-30T12:00:00Z"
+played_date: 2026-07-02
+played_at: "2026-07-02T15:03:19Z"
 play_count: 1
 duration_seconds: 2160
 source: pocketcasts-history-browser
 played_label: June 30
 history_order: 41
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: [geopolitics]
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-06-30
 ---
 
 ## Summary

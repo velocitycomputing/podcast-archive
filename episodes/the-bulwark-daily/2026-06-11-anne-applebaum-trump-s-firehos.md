@@ -3,14 +3,14 @@ episode_id: 1e1dcb1b-7187-46f9-a3c4-e512a1de79bc
 title: "Anne Applebaum: Trump's Firehose of Lies"
 podcast_title: The Bulwark Daily
 url: "https://pocketcasts.com/podcast/the-bulwark-daily/8d1729d0-e77e-0136-3249-08b04944ede4/anne-applebaum-trumps-firehose-of-lies/1e1dcb1b-7187-46f9-a3c4-e512a1de79bc"
-played_date: 2026-06-11
-played_at: "2026-06-11T12:00:00Z"
+played_date: 2026-06-29
+played_at: "2026-06-29T15:02:26Z"
 play_count: 1
 duration_seconds: 3360
 source: pocketcasts-history-browser
 played_label: June 11
 history_order: 60
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: [geopolitics, primary-source-video, us-decline]
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-06-11
 ---
 
 ## Summary

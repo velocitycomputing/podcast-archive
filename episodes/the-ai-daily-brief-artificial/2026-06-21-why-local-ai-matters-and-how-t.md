@@ -3,14 +3,14 @@ episode_id: 30030146-0db2-4de0-b340-55ac4d499417
 title: Why Local AI Matters and How to Use It
 podcast_title: "The AI Daily Brief: Artificial Intelligence News and Analysis"
 url: "https://pocketcasts.com/podcast/the-ai-daily-brief-artificial-intelligence-news-and-analysis/d41026a0-bb2a-013b-f3ee-0acc26574db2/why-local-ai-matters-and-how-to-use-it/30030146-0db2-4de0-b340-55ac4d499417"
-played_date: 2026-06-21
-played_at: "2026-06-21T12:00:00Z"
+played_date: 2026-06-26
+played_at: "2026-06-27T01:29:48Z"
 play_count: 1
 duration_seconds: 2700
 source: pocketcasts-history-browser
 played_label: June 21
 history_order: 40
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-06-21
 ---
 
 ## Summary

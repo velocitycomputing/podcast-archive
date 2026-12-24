@@ -3,14 +3,14 @@ episode_id: 0b9fd00a-7868-4ce5-8bd4-b485e2e5ec3a
 title: Facing Death (with Sebastian Junger)
 podcast_title: EconTalk
 url: "https://pocketcasts.com/podcast/econtalk/b67a4cf0-4b30-0130-e316-723c91aeae46/facing-death-with-sebastian-junger/0b9fd00a-7868-4ce5-8bd4-b485e2e5ec3a"
-played_date: 2026-05-25
-played_at: "2026-05-25T12:00:00Z"
+played_date: 2026-07-02
+played_at: "2026-07-02T15:03:19Z"
 play_count: 1
 duration_seconds: 3960
 source: pocketcasts-history-browser
 played_label: May 25
 history_order: 77
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: [primary-source-video]
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-05-25
 ---
 
 ## Summary

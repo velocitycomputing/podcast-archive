@@ -3,14 +3,14 @@ episode_id: a0ce60d6-0888-4aee-9b9b-df955565ad90
 title: How to Get the Most Out of Fable 5 and GPT-5.6 Sol
 podcast_title: "The AI Daily Brief: Artificial Intelligence News and Analysis"
 url: "https://pocketcasts.com/podcast/the-ai-daily-brief-artificial-intelligence-news-and-analysis/d41026a0-bb2a-013b-f3ee-0acc26574db2/how-to-get-the-most-out-of-fable-5-and-gpt-56-sol/a0ce60d6-0888-4aee-9b9b-df955565ad90"
-played_date: 2026-07-20
-played_at: "2026-07-20T12:00:00Z"
+played_date: 2026-07-23
+played_at: "2026-07-23T15:20:30Z"
 play_count: 1
 duration_seconds: 1560
 source: pocketcasts-history-browser
 played_label: July 20
 history_order: 17
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-07-20
 ---
 
 ## Summary

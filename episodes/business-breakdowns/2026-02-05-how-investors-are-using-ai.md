@@ -3,14 +3,14 @@ episode_id: 3b9a4a33-bfc0-48fe-83c4-f6c55c1c3227
 title: How Investors are using AI
 podcast_title: Business Breakdowns
 url: "https://pocketcasts.com/podcast/business-breakdowns/334745e0-6b62-0139-342a-0acc26574db2/how-investors-are-using-ai/3b9a4a33-bfc0-48fe-83c4-f6c55c1c3227"
-played_date: 2026-02-05
-played_at: "2026-02-05T12:00:00Z"
+played_date: 2026-06-26
+played_at: "2026-06-27T01:29:48Z"
 play_count: 1
 duration_seconds: 3000
 source: pocketcasts-history-browser
 played_label: February 5
 history_order: 70
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-02-05
 ---
 
 ## Summary

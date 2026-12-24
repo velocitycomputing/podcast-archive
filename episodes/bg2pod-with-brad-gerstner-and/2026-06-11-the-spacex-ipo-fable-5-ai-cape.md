@@ -3,14 +3,14 @@ episode_id: d66917bd-89a1-4e9a-96c5-e690b1a2541f
 title: "The SpaceX IPO, Fable 5, AI Capex Update & Market Check w/ Gavin Baker, Andrew Fox & Clark Tang | BG2"
 podcast_title: BG2Pod with Brad Gerstner and Bill Gurley
 url: "https://pocketcasts.com/podcast/bg2pod-with-brad-gerstner-and-bill-gurley/3a3ff9d0-9dd2-013c-74fe-027201e7e97f/the-spacex-ipo-fable-5-ai-capex-update-market-check-w-gavin-baker-andrew-fox-clark-tang-bg2/d66917bd-89a1-4e9a-96c5-e690b1a2541f"
-played_date: 2026-06-11
-played_at: "2026-06-11T12:00:00Z"
+played_date: 2026-06-26
+played_at: "2026-06-27T01:29:48Z"
 play_count: 1
 duration_seconds: 4800
 source: pocketcasts-history-browser
 played_label: June 11
 history_order: 41
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-06-11
 ---
 
 ## Summary

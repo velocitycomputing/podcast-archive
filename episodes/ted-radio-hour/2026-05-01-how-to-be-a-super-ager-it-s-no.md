@@ -3,14 +3,14 @@ episode_id: e21df1b8-513d-4b02-9791-9ccf19204503
 title: "How to be a \"Super Ager\" (it's not your genes)"
 podcast_title: TED Radio Hour
 url: "https://pocketcasts.com/podcast/ted-radio-hour/052df5e0-72b8-012f-1d57-525400c11844/how-to-be-a-super-ager-its-not-your-genes/e21df1b8-513d-4b02-9791-9ccf19204503"
-played_date: 2026-05-01
-played_at: "2026-05-01T12:00:00Z"
+played_date: 2026-06-12
+played_at: "2026-06-12T15:01:39Z"
 play_count: 1
 duration_seconds: 3180
 source: pocketcasts-history-browser
 played_label: May 1
 history_order: 23
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: ["goal:longevity", "intervention:lifestyle", "intervention:supple
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-05-01
 ---
 
 ## Summary

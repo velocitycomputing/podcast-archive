@@ -3,14 +3,14 @@ episode_id: 22960356-13d4-48fc-9006-f3a006c8e172
 title: "Luke Russert and Josh Turek: There Is a Vast Rightwing Conspiracy"
 podcast_title: The Bulwark Podcast
 url: "https://pocketcasts.com/podcast/the-bulwark-podcast/8d1729d0-e77e-0136-3249-08b04944ede4/luke-russert-and-josh-turek-there-is-a-vast-rightwing-conspiracy/22960356-13d4-48fc-9006-f3a006c8e172"
-played_date: 2026-06-03
-played_at: "2026-06-03T12:00:00Z"
+played_date: 2026-06-28
+played_at: "2026-06-28T15:01:45Z"
 play_count: 1
 duration_seconds: 4500
 source: pocketcasts-history-browser
 played_label: June 3
 history_order: 79
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: [ent-initiative-cancer-screening]
 status: new
 routed_to: null
+published_local_date: 2026-06-03
 ---
 
 ## Summary

@@ -3,14 +3,14 @@ episode_id: c2f4f243-e076-4ccf-a3f3-3f16bb85f33b
 title: "DEBATE: Has Trump Surrendered To Iran? - Melanie Phillips"
 podcast_title: TRIGGERnometry
 url: "https://pocketcasts.com/podcast/triggernometry/f2902cd0-2c84-0136-c266-7d73a919276a/debate-has-trump-surrendered-to-iran-melanie-phillips/c2f4f243-e076-4ccf-a3f3-3f16bb85f33b"
-played_date: 2026-06-27
-played_at: "2026-06-27T12:00:00Z"
+played_date: 2026-06-28
+played_at: "2026-06-28T15:01:45Z"
 play_count: 1
 duration_seconds: 5880
 source: pocketcasts-history-browser
 played_label: June 27
 history_order: 28
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-06-27
 ---
 
 ## Summary

@@ -8,15 +8,15 @@ audio_url: "https://pocketcasts.com/podcast/the-ai-daily-brief-artificial-intell
 feed_guid: null
 feed_url: "https://anchor.fm/s/f7cac464/podcast/rss"
 published_at: null
-published_local_date: null
-played_date: 2026-08-31
-played_at: "2026-08-31T12:00:00Z"
+published_local_date: 2026-08-31
+played_date: 2026-10-10
+played_at: "2026-10-10T15:57:12Z"
 play_count: 1
 duration_seconds: 1680
 source: pocketcasts-history-browser
 played_label: August 31
 history_order: 77
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: youtube-captions

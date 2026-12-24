@@ -3,14 +3,14 @@ episode_id: aaeb961c-3c62-4da9-aa7b-f24aee56a675
 title: "#477 - More From Sam: Iran's Unraveling, The Gaza Information War, AI-Generated Music, and More"
 podcast_title: Making Sense with Sam Harris - Subscriber Content
 url: "https://pocketcasts.com/podcast/making-sense-with-sam-harris-subscriber-content/1d724220-02ca-0139-4187-0acc26574db2/477-more-from-sam-irans-unraveling-the-gaza-information-war-ai-generated-music-and-more/aaeb961c-3c62-4da9-aa7b-f24aee56a675"
-played_date: 2026-05-26
-played_at: "2026-05-26T12:00:00Z"
+played_date: 2026-06-21
+played_at: "2026-06-21T15:01:39Z"
 play_count: 1
 duration_seconds: 4080
 source: pocketcasts-history-browser
 played_label: May 26
 history_order: 68
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: [geopolitics, "intervention:medication"]
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-05-26
 ---
 
 ## Summary

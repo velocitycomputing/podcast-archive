@@ -3,14 +3,14 @@ episode_id: 9713ad55-3365-4927-be86-bec4de8ed735
 title: "AI's Top Investor: \"1% Have Seen God. 99% Are Oblivious.\""
 podcast_title: The Kevin Rose Show
 url: "https://pocketcasts.com/podcast/the-kevin-rose-show/148ba950-c186-0133-2e8b-6dc413d6d41d/ais-top-investor-1-have-seen-god-99-are-oblivious/9713ad55-3365-4927-be86-bec4de8ed735"
-played_date: 2026-04-16
-played_at: "2026-04-16T12:00:00Z"
+played_date: 2026-06-03
+played_at: "2026-06-03T15:01:24Z"
 play_count: 1
 duration_seconds: 3420
 source: pocketcasts-history-browser
 played_label: April 16
 history_order: 24
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-04-16
 ---
 
 ## Summary

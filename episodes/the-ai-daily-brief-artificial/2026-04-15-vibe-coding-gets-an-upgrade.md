@@ -3,14 +3,14 @@ episode_id: f267b4d3-660c-4010-9980-bf405bf9ac09
 title: Vibe Coding Gets an Upgrade
 podcast_title: "The AI Daily Brief: Artificial Intelligence News and Analysis"
 url: "https://pocketcasts.com/podcast/the-ai-daily-brief-artificial-intelligence-news-and-analysis/d41026a0-bb2a-013b-f3ee-0acc26574db2/vibe-coding-gets-an-upgrade/f267b4d3-660c-4010-9980-bf405bf9ac09"
-played_date: 2026-04-15
-played_at: "2026-04-15T12:00:00Z"
+played_date: 2026-06-02
+played_at: "2026-06-02T15:01:59Z"
 play_count: 1
 duration_seconds: 1440
 source: pocketcasts-history-browser
 played_label: April 15
 history_order: 22
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-04-15
 ---
 
 ## Summary

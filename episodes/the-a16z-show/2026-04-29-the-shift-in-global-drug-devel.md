@@ -3,14 +3,14 @@ episode_id: c9ec867b-314c-4d0d-b5b4-5e974c2d0a21
 title: The Shift in Global Drug Development
 podcast_title: The a16z Show
 url: "https://pocketcasts.com/podcast/the-a16z-show/20a7ca40-9128-0131-8b7f-723c91aeae46/the-shift-in-global-drug-development/c9ec867b-314c-4d0d-b5b4-5e974c2d0a21"
-played_date: 2026-04-29
-played_at: "2026-04-29T12:00:00Z"
+played_date: 2026-06-09
+played_at: "2026-06-09T15:01:23Z"
 play_count: 1
 duration_seconds: 3420
 source: pocketcasts-history-browser
 played_label: April 29
 history_order: 55
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-04-29
 ---
 
 ## Summary

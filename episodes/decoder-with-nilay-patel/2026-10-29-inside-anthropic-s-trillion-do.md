@@ -8,15 +8,15 @@ audio_url: "https://pocketcasts.com/podcast/decoder-with-nilay-patel/01a33f10-fc
 feed_guid: null
 feed_url: null
 published_at: null
-published_local_date: null
-played_date: 2026-10-29
-played_at: "2026-10-29T12:00:00Z"
+published_local_date: 2026-10-29
+played_date: 2026-11-11
+played_at: "2026-11-11T16:17:20Z"
 play_count: 1
 duration_seconds: 2940
 source: pocketcasts-history-browser
 played_label: October 29
 history_order: 79
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: audio-parakeet-mlx-remote

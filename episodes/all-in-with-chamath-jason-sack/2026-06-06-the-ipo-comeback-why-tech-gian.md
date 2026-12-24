@@ -3,14 +3,14 @@ episode_id: 53810947-cfc8-466b-9f32-030e38f992d0
 title: "The IPO Comeback: Why Tech Giants Are Finally Going Public | All-In Liquidity IPO Panel"
 podcast_title: All-In with Chamath, Jason, Sacks & Friedberg
 url: "https://pocketcasts.com/podcast/all-in-with-chamath-jason-sacks-friedberg/299aad50-48a3-0138-976e-0acc26574db2/the-ipo-comeback-why-tech-giants-are-finally-going-public-all-in-liquidity-ipo-panel/53810947-cfc8-466b-9f32-030e38f992d0"
-played_date: 2026-06-06
-played_at: "2026-06-06T12:00:00Z"
+played_date: 2026-06-29
+played_at: "2026-06-29T15:02:26Z"
 play_count: 1
 duration_seconds: 1920
 source: pocketcasts-history-browser
 played_label: June 6
 history_order: 77
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-06-06
 ---
 
 ## Summary

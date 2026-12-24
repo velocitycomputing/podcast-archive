@@ -3,14 +3,14 @@ episode_id: bf317107-27a9-426d-b2eb-1091021b1a34
 title: Why Critical Thinking Is Dead - Warren Smith
 podcast_title: TRIGGERnometry
 url: "https://pocketcasts.com/podcast/triggernometry/f2902cd0-2c84-0136-c266-7d73a919276a/why-critical-thinking-is-dead-warren-smith/bf317107-27a9-426d-b2eb-1091021b1a34"
-played_date: 2026-05-02
-played_at: "2026-05-02T12:00:00Z"
+played_date: 2026-06-26
+played_at: "2026-06-27T01:29:48Z"
 play_count: 1
 duration_seconds: 3840
 source: pocketcasts-history-browser
 played_label: May 2
 history_order: 79
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-05-02
 ---
 
 ## Summary

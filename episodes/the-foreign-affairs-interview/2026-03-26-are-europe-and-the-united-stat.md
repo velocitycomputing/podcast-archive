@@ -3,14 +3,14 @@ episode_id: cd7edeef-a2a8-428f-9a77-4ce7a92a5968
 title: Are Europe and the United States Finally Heading For Divorce?
 podcast_title: The Foreign Affairs Interview
 url: "https://pocketcasts.com/podcast/the-foreign-affairs-interview/e2f31bf0-b915-013a-d903-0acc26574db2/are-europe-and-the-united-states-finally-heading-for-divorce/cd7edeef-a2a8-428f-9a77-4ce7a92a5968"
-played_date: 2026-03-26
-played_at: "2026-03-26T12:00:00Z"
+played_date: 2026-05-22
+played_at: "2026-05-23T02:33:28Z"
 play_count: 1
 duration_seconds: 2460
 source: pocketcasts-history-browser
 played_label: March 26
 history_order: 24
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: public-episode-show-notes
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-03-26
 ---
 
 ## Summary

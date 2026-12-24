@@ -3,14 +3,14 @@ episode_id: e1a0242e-b500-4f09-8807-cfe4ea4b3ebc
 title: Belfast Riots & Migrant Stabbing Live Reaction with Peter Bleksley and Patrick Christys
 podcast_title: TRIGGERnometry
 url: "https://pocketcasts.com/podcast/triggernometry/f2902cd0-2c84-0136-c266-7d73a919276a/belfast-riots-migrant-stabbing-live-reaction-with-peter-bleksley-and-patrick-christys/e1a0242e-b500-4f09-8807-cfe4ea4b3ebc"
-played_date: 2026-06-12
-played_at: "2026-06-12T12:00:00Z"
+played_date: 2026-06-26
+played_at: "2026-06-27T01:29:48Z"
 play_count: 1
 duration_seconds: 3720
 source: pocketcasts-history-browser
 played_label: June 12
 history_order: 68
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: [primary-source-video, geopolitics]
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-06-12
 ---
 
 ## Summary

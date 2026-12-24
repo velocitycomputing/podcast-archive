@@ -3,14 +3,14 @@ episode_id: 5519ea5c-75ed-42e2-a16c-1f518d42276a
 title: "Bill Kristol: Trump Is All-In on Authoritarianism"
 podcast_title: The Bulwark Podcast
 url: "https://pocketcasts.com/podcast/the-bulwark-podcast/8d1729d0-e77e-0136-3249-08b04944ede4/bill-kristol-trump-is-all-in-on-authoritarianism/5519ea5c-75ed-42e2-a16c-1f518d42276a"
-played_date: 2026-06-01
-played_at: "2026-06-01T12:00:00Z"
+played_date: 2026-06-22
+played_at: "2026-06-22T15:01:03Z"
 play_count: 1
 duration_seconds: 3480
 source: pocketcasts-history-browser
 played_label: June 1
 history_order: 63
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-06-01
 ---
 
 ## Summary

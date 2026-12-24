@@ -3,14 +3,14 @@ episode_id: 866e32d7-4300-475a-a86f-dec55a531dec
 title: Fable 5 Shut Down by US Government
 podcast_title: "The AI Daily Brief: Artificial Intelligence News and Analysis"
 url: "https://pocketcasts.com/podcast/the-ai-daily-brief-artificial-intelligence-news-and-analysis/d41026a0-bb2a-013b-f3ee-0acc26574db2/fable-5-shut-down-by-us-government/866e32d7-4300-475a-a86f-dec55a531dec"
-played_date: 2026-06-13
-played_at: "2026-06-13T12:00:00Z"
+played_date: 2026-06-26
+played_at: "2026-06-27T01:29:48Z"
 play_count: 1
 duration_seconds: 1620
 source: pocketcasts-history-browser
 played_label: June 13
 history_order: 75
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-06-13
 ---
 
 ## Summary

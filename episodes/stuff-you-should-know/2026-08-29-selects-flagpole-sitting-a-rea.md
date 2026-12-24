@@ -8,15 +8,15 @@ audio_url: "https://pocketcasts.com/podcast/stuff-you-should-know/12012c20-0423-
 feed_guid: null
 feed_url: null
 published_at: null
-published_local_date: null
-played_date: 2026-08-29
-played_at: "2026-08-29T12:00:00Z"
+published_local_date: 2026-08-29
+played_date: 2026-10-10
+played_at: "2026-10-10T15:57:12Z"
 play_count: 1
 duration_seconds: 1860
 source: pocketcasts-history-browser
 played_label: August 29
 history_order: 79
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: youtube-captions

@@ -3,14 +3,14 @@ episode_id: d52f968c-914d-4770-8a63-10955afa863c
 title: How Trump is undermining the fight against public corruption
 podcast_title: The NPR Politics Podcast
 url: "https://pocketcasts.com/podcast/the-npr-politics-podcast/0e5c21f0-693c-0133-2cb8-6dc413d6d41d/how-trump-is-undermining-the-fight-against-public-corruption/d52f968c-914d-4770-8a63-10955afa863c"
-played_date: 2026-05-07
-played_at: "2026-05-07T12:00:00Z"
+played_date: 2026-06-17
+played_at: "2026-06-17T15:01:15Z"
 play_count: 1
 duration_seconds: 1140
 source: pocketcasts-history-browser
 played_label: May 7
 history_order: 77
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-05-07
 ---
 
 ## Summary

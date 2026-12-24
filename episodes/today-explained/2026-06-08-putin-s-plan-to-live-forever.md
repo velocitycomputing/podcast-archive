@@ -3,14 +3,14 @@ episode_id: 5e68469c-0cad-4b36-9874-2187e5ee2a5e
 title: "Putin's plan to live forever"
 podcast_title: Today, Explained
 url: "https://pocketcasts.com/podcast/today-explained/52375d40-eec9-0135-c25e-7d73a919276a/putins-plan-to-live-forever/5e68469c-0cad-4b36-9874-2187e5ee2a5e"
-played_date: 2026-06-08
-played_at: "2026-06-08T12:00:00Z"
+played_date: 2026-07-23
+played_at: "2026-07-23T15:20:30Z"
 play_count: 1
 duration_seconds: 1800
 source: pocketcasts-history-browser
 played_label: June 8
 history_order: 79
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-06-08
 ---
 
 ## Summary

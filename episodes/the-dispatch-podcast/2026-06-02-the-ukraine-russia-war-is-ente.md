@@ -3,14 +3,14 @@ episode_id: b639e4b9-bcb4-4f48-9f94-3cbc05a52659
 title: The Ukraine-Russia War Is Entering a New Phase
 podcast_title: The Dispatch Podcast
 url: "https://pocketcasts.com/podcast/the-dispatch-podcast/c2e9d640-154d-0138-9f97-0acc26574db2/the-ukraine-russia-war-is-entering-a-new-phase/b639e4b9-bcb4-4f48-9f94-3cbc05a52659"
-played_date: 2026-06-02
-played_at: "2026-06-02T12:00:00Z"
+played_date: 2026-06-24
+played_at: "2026-06-24T15:02:12Z"
 play_count: 1
 duration_seconds: 4380
 source: pocketcasts-history-browser
 played_label: June 2
 history_order: 60
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: [primary-source-video, geopolitics]
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-06-02
 ---
 
 ## Summary

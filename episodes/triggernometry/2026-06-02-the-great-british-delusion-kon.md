@@ -3,14 +3,14 @@ episode_id: 08374d52-1bd9-46cb-87f2-35669f302211
 title: The Great British Delusion - Konstantin Kisin
 podcast_title: TRIGGERnometry
 url: "https://pocketcasts.com/podcast/triggernometry/f2902cd0-2c84-0136-c266-7d73a919276a/the-great-british-delusion-konstantin-kisin/08374d52-1bd9-46cb-87f2-35669f302211"
-played_date: 2026-06-02
-played_at: "2026-06-02T12:00:00Z"
+played_date: 2026-06-23
+played_at: "2026-06-23T15:01:03Z"
 play_count: 1
 duration_seconds: 480
 source: pocketcasts-history-browser
 played_label: June 2
 history_order: 61
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-06-02
 ---
 
 ## Summary

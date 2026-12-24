@@ -3,14 +3,14 @@ episode_id: 8ec924a1-30ee-43f9-a1d1-f99c9e9a272d
 title: "Portal VC Founder: How To Invest In A Post-AI World (Huge Changes)"
 podcast_title: The Rollup
 url: "https://pocketcasts.com/podcast/the-rollup/05005d00-b2d5-0138-e6bf-0acc26574db2/portal-vc-founder-how-to-invest-in-a-post-ai-world-huge-changes/8ec924a1-30ee-43f9-a1d1-f99c9e9a272d"
-played_date: 2026-06-28
-played_at: "2026-06-28T12:00:00Z"
+played_date: 2026-06-29
+played_at: "2026-06-29T15:02:26Z"
 play_count: 1
 duration_seconds: 2160
 source: pocketcasts-history-browser
 played_label: June 28
 history_order: 29
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-06-28
 ---
 
 ## Summary

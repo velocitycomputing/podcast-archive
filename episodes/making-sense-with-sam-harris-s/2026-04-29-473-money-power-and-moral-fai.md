@@ -3,14 +3,14 @@ episode_id: ba0d919a-12ec-4e1a-9ff2-cccd23ed297a
 title: "#473 - Money, Power, and Moral Failure"
 podcast_title: Making Sense with Sam Harris - Subscriber Content
 url: "https://pocketcasts.com/podcast/making-sense-with-sam-harris-subscriber-content/1d724220-02ca-0139-4187-0acc26574db2/473-money-power-and-moral-failure/ba0d919a-12ec-4e1a-9ff2-cccd23ed297a"
-played_date: 2026-04-29
-played_at: "2026-04-29T12:00:00Z"
+played_date: 2026-06-09
+played_at: "2026-06-09T15:01:23Z"
 play_count: 1
 duration_seconds: 4500
 source: pocketcasts-history-browser
 played_label: April 29
 history_order: 50
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-04-29
 ---
 
 ## Summary

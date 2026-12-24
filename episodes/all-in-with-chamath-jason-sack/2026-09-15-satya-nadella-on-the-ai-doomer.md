@@ -8,15 +8,15 @@ audio_url: "https://pocketcasts.com/podcast/all-in-with-chamath-jason-sacks-frie
 feed_guid: null
 feed_url: null
 published_at: null
-published_local_date: null
-played_date: 2026-09-15
-played_at: "2026-09-15T12:00:00Z"
+published_local_date: 2026-09-15
+played_date: 2026-10-09
+played_at: "2026-10-09T11:28:00Z"
 play_count: 1
 duration_seconds: 2160
 source: pocketcasts-history-browser
 played_label: September 15
 history_order: 69
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: youtube-captions

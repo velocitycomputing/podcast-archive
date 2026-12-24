@@ -3,14 +3,14 @@ episode_id: 64a3b04b-7c97-4fa2-b97b-3fe357cc1190
 title: "Gettin’ Wonky on the Unitary Executive | Interview: Charlie Cooke"
 podcast_title: The Remnant with Jonah Goldberg
 url: "https://pocketcasts.com/podcast/the-remnant-with-jonah-goldberg/b40d5450-89f2-0135-9037-63f4b61a9224/gettin-wonky-on-the-unitary-executive-interview-charlie-cooke/64a3b04b-7c97-4fa2-b97b-3fe357cc1190"
-played_date: 2026-05-04
-played_at: "2026-05-04T12:00:00Z"
+played_date: 2026-06-12
+played_at: "2026-06-12T15:01:39Z"
 play_count: 1
 duration_seconds: 4620
 source: pocketcasts-history-browser
 played_label: May 4
 history_order: 22
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-05-04
 ---
 
 ## Summary

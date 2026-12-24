@@ -3,14 +3,14 @@ episode_id: 8d096a4c-3dd5-4dc3-a872-2b8010e4d84d
 title: "Jake Brukhman: Why Decentralized AI Is Set To Explode (What's Changed)"
 podcast_title: The Rollup
 url: "https://pocketcasts.com/podcast/the-rollup/05005d00-b2d5-0138-e6bf-0acc26574db2/jake-brukhman-why-decentralized-ai-is-set-to-explode-whats-changed/8d096a4c-3dd5-4dc3-a872-2b8010e4d84d"
-played_date: 2026-06-10
-played_at: "2026-06-10T12:00:00Z"
+played_date: 2026-06-29
+played_at: "2026-06-29T15:02:26Z"
 play_count: 1
 duration_seconds: 2460
 source: pocketcasts-history-browser
 played_label: June 10
 history_order: 61
-played_at_precision: date-from-history-label
+played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
 transcript_source: cache
@@ -20,6 +20,7 @@ proposed_tags: []
 proposed_entities: []
 status: new
 routed_to: null
+published_local_date: 2026-06-10
 ---
 
 ## Summary
