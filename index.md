@@ -6,14 +6,14 @@ Total episodes: 430.
 
 | Played | Podcast | Title | Tags | Status |
 |---|---|---|---|---|
-| 2026-12-23 | November 11 | [#502 - The Rebuke](episodes/november-11/2026-12-23-502-the-rebuke.md) |  | new |
-| 2026-12-23 | November 20 | [How Do You Investigate a President This Corrupt?](episodes/november-20/2026-12-23-how-do-you-investigate-a-presi.md) |  | new |
-| 2026-12-23 | November 4 | [The End of Trumpism](episodes/november-4/2026-12-23-the-end-of-trumpism.md) | us-decline, marker:apob | new |
-| 2026-12-23 | November 7 | [How the Democrats Did It](episodes/november-7/2026-12-23-how-the-democrats-did-it.md) |  | new |
+| 2026-12-23 | Making Sense with Sam Harris - Subscriber Content | [#502 - The Rebuke](episodes/making-sense-with-sam-harris-s/2026-12-23-502-the-rebuke.md) |  | new |
+| 2026-12-23 | The Ezra Klein Show | [How Do You Investigate a President This Corrupt?](episodes/the-ezra-klein-show/2026-12-23-how-do-you-investigate-a-presi.md) |  | new |
+| 2026-12-23 | The Ezra Klein Show | [How the Democrats Did It](episodes/the-ezra-klein-show/2026-12-23-how-the-democrats-did-it.md) |  | new |
+| 2026-12-23 | The Ezra Klein Show | [The End of Trumpism](episodes/the-ezra-klein-show/2026-12-23-the-end-of-trumpism.md) | us-decline, marker:apob | new |
 | 2026-12-22 | The AI Daily Brief: Artificial Intelligence News and Analysis | [Claude Opus 5.6: Everything You Need to Know](episodes/the-ai-daily-brief-artificial/2026-12-22-claude-opus-5-6-everything-you.md) | system:cognitive | new |
 | 2026-12-21 | The AI Daily Brief: Artificial Intelligence News and Analysis | [Why Anthropic Won't Let You Use Its Most Powerful Claude](episodes/the-ai-daily-brief-artificial/2026-12-21-why-anthropic-won-t-let-you-us.md) | .research.json, research/*.md, goal:risk-reduction | new |
 | 2026-12-21 | The Foreign Affairs Interview | [The World Xi Wants: A Conversation with Kevin Rudd](episodes/the-foreign-affairs-interview/2026-12-21-the-world-xi-wants-a-conversat.md) | .research.json, tags:, geopolitics, primary-source-video | new |
-| 2026-12-20 | October 30 | [#500 - The Playing Animal](episodes/october-30/2026-12-20-500-the-playing-animal.md) | primary-source-video, system:cognitive, intervention:lifestyle | new |
+| 2026-12-20 | Making Sense with Sam Harris - Subscriber Content | [#500 - The Playing Animal](episodes/making-sense-with-sam-harris-s/2026-12-20-500-the-playing-animal.md) | primary-source-video, system:cognitive, intervention:lifestyle | new |
 | 2026-12-20 | The AI Daily Brief: Artificial Intelligence News and Analysis | [12 Ways Real People Are Using AI](episodes/the-ai-daily-brief-artificial/2026-12-20-12-ways-real-people-are-using.md) | primary-source-video, system:cognitive, goal:risk-reduction | new |
 | 2026-12-19 | GZERO World with Ian Bremmer | [Are we entering a new world order? with Francis Fukuyama](episodes/gzero-world-with-ian-bremmer/2026-12-19-are-we-entering-a-new-world-or.md) | .research.json, research/*.md, china-decline, geopolitics | new |
 | 2026-12-17 | ChinaPower | [U.S.-China Relations After the Midterms: A Conversation wit…](episodes/chinapower/2026-12-17-u-s-china-relations-after-the.md) | .research.json, geopolitics, primary-source-video, system:<area> | new |
@@ -23,9 +23,9 @@ Total episodes: 430.
 | 2026-12-15 | Lenny's Podcast: Product \| Career \| Growth | [Google is cooking: Inside DeepMind’s non-stop push to win t…](episodes/lenny-s-podcast-product-career/2026-12-15-google-is-cooking-inside-deepm.md) | .research.json, primary-source-video, system:<area>, system:cognitive | new |
 | 2026-12-15 | Moonshots with Peter Diamandis | [OpenAI's GPT-6.3 Astra: The Model That Works for a Full Day…](episodes/moonshots-with-peter-diamandis/2026-12-15-openai-s-gpt-6-3-astra-the-mod.md) | .research.json, research/*.md, geopolitics, primary-source-video | new |
 | 2026-12-15 | The AI Daily Brief: Artificial Intelligence News and Analysis | [The Next Big Shift in How We Use AI](episodes/the-ai-daily-brief-artificial/2026-12-15-the-next-big-shift-in-how-we-u.md) | .research.json, research/*.md, system:cognitive, goal:risk-reduction | new |
-| 2026-12-14 | October 27 | [Nate Silver Predicts a ‘Momentous’ Midterm](episodes/october-27/2026-12-14-nate-silver-predicts-a-momento.md) | .research.json, research/*.md | new |
 | 2026-12-14 | Sean Carroll's Mindscape: Science, Society, Philosophy, Culture, Arts, and Ideas | [377 \| Slavoj Žižek on Ideology, Fascism, Humanism, and Hist…](episodes/sean-carroll-s-mindscape-scien/2026-12-14-377-slavoj-i-ek-on-ideology-fa.md) | .research.json, research/*.md, geopolitics, primary-source-video | new |
 | 2026-12-14 | The AI Daily Brief: Artificial Intelligence News and Analysis | [How GPT-6.3 Astra Changes What You Can Build With AI](episodes/the-ai-daily-brief-artificial/2026-12-14-how-gpt-6-3-astra-changes-what.md) | system:cognitive | new |
+| 2026-12-14 | The Ezra Klein Show | [Nate Silver Predicts a ‘Momentous’ Midterm](episodes/the-ezra-klein-show/2026-12-14-nate-silver-predicts-a-momento.md) | .research.json, research/*.md | new |
 | 2026-12-13 | Singularity.FM | [Ben Goertzel on AGI: We’re in the Late Pre-Singularity](episodes/singularity-fm/2026-12-13-ben-goertzel-on-agi-we-re-in-t.md) | .research.json, research/*.md, primary-source-video, system:cognitive | new |
 | 2026-12-13 | The AI Daily Brief: Artificial Intelligence News and Analysis | [The AI Gap Is Becoming a Chasm](episodes/the-ai-daily-brief-artificial/2026-12-13-the-ai-gap-is-becoming-a-chasm.md) | .research.json, research/*.md, primary-source-video, system:<area> | new |
 | 2026-12-12 | GZERO World with Ian Bremmer | [Who's winning the AI revolution?](episodes/gzero-world-with-ian-bremmer/2026-12-12-who-s-winning-the-ai-revolutio.md) | .research.json, tags:, research/*.md, primary-source-video | new |
@@ -37,8 +37,8 @@ Total episodes: 430.
 | 2026-12-11 | Tom Bilyeu's Impact Theory | [The Markets are Getting Hammered as an Avalanche of AI Warn…](episodes/tom-bilyeu-s-impact-theory/2026-12-11-the-markets-are-getting-hammer.md) | tags:, research/*.md, primary-source-video, us-decline | new |
 | 2026-12-11 | TRIGGERnometry | [Off the Fence Reacts to Konstantin's Communism Debate & New…](episodes/triggernometry/2026-12-11-off-the-fence-reacts-to-konsta.md) | .research.json, geopolitics, primary-source-video, system:cognitive | new |
 | 2026-12-09 | Moonshots with Peter Diamandis | [Why Elon Musk's Tesla–SpaceX Merger Collapsed (and When It …](episodes/moonshots-with-peter-diamandis/2026-12-09-why-elon-musk-s-tesla-spacex-m.md) | .research.json, tags:, research/*.md, system:<area> | new |
-| 2026-12-08 | October 16 | [Is There an A.I. Bubble? A Debate.](episodes/october-16/2026-12-08-is-there-an-a-i-bubble-a-debat.md) |  | new |
 | 2026-12-08 | The AI Daily Brief: Artificial Intelligence News and Analysis | [Apparently Anthropic Just Solved Math](episodes/the-ai-daily-brief-artificial/2026-12-08-apparently-anthropic-just-solv.md) | .research.json, research/*.md, system:cognitive, marker:<lab> | new |
+| 2026-12-08 | The Ezra Klein Show | [Is There an A.I. Bubble? A Debate.](episodes/the-ezra-klein-show/2026-12-08-is-there-an-a-i-bubble-a-debat.md) |  | new |
 | 2026-12-08 | The Prof G Pod with Scott Galloway | [Ross Douthat on How Trump Remade the American Right](episodes/the-prof-g-pod-with-scott-gall/2026-12-08-ross-douthat-on-how-trump-rema.md) | .research.json, research/*.md, primary-source-video, us-decline | new |
 | 2026-12-08 | TRIGGERnometry | [How I Learned to Stop Worrying and Love AI - Konstantin Kis…](episodes/triggernometry/2026-12-08-how-i-learned-to-stop-worrying.md) | geopolitics, system:cognitive | new |
 | 2026-12-07 | Hidden Forces | [The Agentic Economy, Cybersecurity, and the AI Risk Trade \|…](episodes/hidden-forces/2026-12-07-the-agentic-economy-cybersecur.md) | primary-source-video, system:<area>, system:cognitive, system:immune | new |
@@ -129,7 +129,7 @@ Total episodes: 430.
 | 2026-10-20 | Tom Bilyeu's Impact Theory | [The Debt Spiral Just Started — And the Bond Market Is Break…](episodes/tom-bilyeu-s-impact-theory/2026-10-20-the-debt-spiral-just-started-a.md) | geopolitics, primary-source-video, us-decline, china-decline | new |
 | 2026-10-19 | Hidden Brain | [Do You Have Trouble Sleeping?](episodes/hidden-brain/2026-10-19-do-you-have-trouble-sleeping.md) | system:cognitive, goal:risk-reduction, primary-source-video, intervention:lifestyle | new |
 | 2026-10-19 | Radio Atlantic | [Why Trump Is Making Deals With Putin](episodes/radio-atlantic/2026-10-19-why-trump-is-making-deals-with.md) |  | new |
-| 2026-10-18 | September 24 | [How Worried Should We Be About the Midterm Elections?](episodes/september-24/2026-10-18-how-worried-should-we-be-about.md) | primary-source-video, us-decline | new |
+| 2026-10-18 | Interesting Times with Ross Douthat | [How Worried Should We Be About the Midterm Elections?](episodes/interesting-times-with-ross-do/2026-10-18-how-worried-should-we-be-about.md) | primary-source-video, us-decline | new |
 | 2026-10-18 | The AI Daily Brief: Artificial Intelligence News and Analysis | [A Potentially Historic AI Breakthrough](episodes/the-ai-daily-brief-artificial/2026-10-18-a-potentially-historic-ai-brea.md) | .research.json, research/*.md, system:cognitive, goal:risk-reduction | new |
 | 2026-10-18 | The Peter Attia Drive | [#412 ‒ The evolving science of cancer: emerging approaches …](episodes/the-peter-attia-drive/2026-10-18-412-the-evolving-science-of-c.md) | .research.json, research/*.md, primary-source-video, system:immune | new |
 | 2026-10-16 | Modern Wisdom | [Why Pessimism Makes Dumb Ideas Sound Smart - David Deutsch …](episodes/modern-wisdom/2026-10-16-why-pessimism-makes-dumb-ideas.md) | primary-source-video, intervention:supplement, goal:risk-reduction | new |
@@ -222,9 +222,9 @@ Total episodes: 430.
 | 2026-08-28 | The Ezra Klein Show | [Trump vs. the Bond Market](episodes/the-ezra-klein-show/2026-08-28-trump-vs-the-bond-market.md) |  | new |
 | 2026-08-28 | The Gray Area with Sean Illing | [Straight dating isn’t broken](episodes/the-gray-area-with-sean-illing/2026-08-28-straight-dating-isn-t-broken.md) |  | new |
 | 2026-08-28 | The NPR Politics Podcast | [What happens if Trump tries to mess with the midterms?](episodes/the-npr-politics-podcast/2026-08-28-what-happens-if-trump-tries-to.md) |  | new |
-| 2026-08-27 | June 19 | [Episode 884: How Bad Is the MOU?](episodes/june-19/2026-08-27-episode-884-how-bad-is-the-mou.md) |  | new |
-| 2026-08-27 | June 19 | [I Keep Telling People We’re Living in This Dystopian Novel](episodes/june-19/2026-08-27-i-keep-telling-people-we-re-li.md) | primary-source-video, us-decline, goal:longevity | new |
 | 2026-08-27 | Moonshots with Peter Diamandis | [Sam Altman: Singularity Slow-Down, Emad Runs 18 Grokbots, W…](episodes/moonshots-with-peter-diamandis/2026-08-27-sam-altman-singularity-slow-do.md) |  | new |
+| 2026-08-27 | The Editors | [Episode 884: How Bad Is the MOU?](episodes/the-editors/2026-08-27-episode-884-how-bad-is-the-mou.md) |  | new |
+| 2026-08-27 | The Ezra Klein Show | [I Keep Telling People We’re Living in This Dystopian Novel](episodes/the-ezra-klein-show/2026-08-27-i-keep-telling-people-we-re-li.md) | primary-source-video, us-decline, goal:longevity | new |
 | 2026-08-26 | Modern Wisdom | [Female Psychopath Explains How She Manipulates Men - Kanika…](episodes/modern-wisdom/2026-08-26-female-psychopath-explains-how.md) |  | new |
 | 2026-08-25 | Dwarkesh Podcast | [Dylan Patel – Anthropic & OpenAI will have most of the worl…](episodes/dwarkesh-podcast/2026-08-25-dylan-patel-anthropic-openai-w.md) | geopolitics, primary-source-video, us-decline | new |
 | 2026-08-25 | Making Sense with Sam Harris - Subscriber Content | [#490 - Lies, Bulls**t, and the Rule of Law](episodes/making-sense-with-sam-harris-s/2026-08-25-490-lies-bulls-t-and-the-rule.md) |  | new |
@@ -270,7 +270,7 @@ Total episodes: 430.
 | 2026-07-08 | The AI Daily Brief: Artificial Intelligence News and Analysis | [AI Costs Are Surging and the Cheap Model Fix Might Not Last](episodes/the-ai-daily-brief-artificial/2026-07-08-ai-costs-are-surging-and-the-c.md) |  | new |
 | 2026-07-05 | The AI Daily Brief: Artificial Intelligence News and Analysis | [The Job Positions of the AI Future](episodes/the-ai-daily-brief-artificial/2026-07-05-the-job-positions-of-the-ai-fu.md) |  | new |
 | 2026-07-04 | TRIGGERnometry | [The Real Reason Putin Invaded Ukraine — Sir Bill Browder](episodes/triggernometry/2026-07-04-the-real-reason-putin-invaded.md) |  | new |
-| 2026-07-03 | May 14 | [China's Not the Problem. We Are.](episodes/may-14/2026-07-03-china-s-not-the-problem-we-are.md) |  | new |
+| 2026-07-03 | Interesting Times with Ross Douthat | [China's Not the Problem. We Are.](episodes/interesting-times-with-ross-do/2026-07-03-china-s-not-the-problem-we-are.md) |  | new |
 | 2026-07-03 | The AI Daily Brief: Artificial Intelligence News and Analysis | [The Big Ways AI Just Changed](episodes/the-ai-daily-brief-artificial/2026-07-03-the-big-ways-ai-just-changed.md) |  | new |
 | 2026-07-03 | The Dishcast with Andrew Sullivan (private feed for botemout@gmail.com) | [John Gray On Trump's New World Disorder](episodes/the-dishcast-with-andrew-sulli/2026-07-03-john-gray-on-trump-s-new-world.md) |  | new |
 | 2026-07-02 | Huberman Lab | [Essentials: Tools for Hormone Optimization in Males \| Dr. K…](episodes/huberman-lab/2026-07-02-essentials-tools-for-hormone-o.md) | system:metabolic, intervention:supplement, intervention:medication, intervention:lifestyle | new |
