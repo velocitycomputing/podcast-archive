@@ -31,7 +31,7 @@ item_status: ready
 wealth_eligible: false
 summary_model: Qwen4-35B-A3B-8bit
 tagging_model: kev-latest
-proposed_tags: [.research.json, research/*.md, "goal:risk-reduction"]
+proposed_tags: ["goal:risk-reduction"]
 proposed_entities: []
 status: new
 routed_to: null

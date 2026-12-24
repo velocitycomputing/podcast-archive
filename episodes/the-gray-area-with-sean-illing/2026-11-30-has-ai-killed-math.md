@@ -31,7 +31,7 @@ item_status: ready
 wealth_eligible: false
 summary_model: Qwen3.8-Flash-Next-UD-Q4_K_XL
 tagging_model: kev-latest
-proposed_tags: [.research.json, research/*.md, primary-source-video, "system:<area>", "system:cognitive", "intervention:procedure", "condition:cognitive-symptoms", "goal:risk-reduction"]
+proposed_tags: ["primary-source-video", "system:cognitive", "intervention:procedure", "condition:cognitive-symptoms", "goal:risk-reduction"]
 proposed_entities: []
 status: new
 routed_to: null

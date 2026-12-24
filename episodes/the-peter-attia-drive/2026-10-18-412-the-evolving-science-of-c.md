@@ -31,7 +31,7 @@ item_status: ready
 wealth_eligible: false
 summary_model: Qwen3.8-Flash-Next-UD-Q4_K_XL
 tagging_model: kev-latest
-proposed_tags: [.research.json, research/*.md, primary-source-video, "system:immune", "system:metabolic", "intervention:<kind>", "intervention:medication", "intervention:procedure", "intervention:lifestyle", "condition:<name>"]
+proposed_tags: ["primary-source-video", "system:immune", "system:metabolic", "intervention:medication", "intervention:procedure", "intervention:lifestyle"]
 proposed_entities: [ent-initiative-cancer-screening]
 status: new
 routed_to: null

@@ -31,7 +31,7 @@ item_status: ready
 wealth_eligible: false
 summary_model: Qwen4-35B-A3B-8bit
 tagging_model: kev-latest
-proposed_tags: [.research.json, "tags:", geopolitics, primary-source-video, us-decline, "system:<area>", "marker:<lab>", "goal:risk-reduction"]
+proposed_tags: ["geopolitics", "primary-source-video", "us-decline", "goal:risk-reduction"]
 proposed_entities: []
 status: new
 routed_to: null

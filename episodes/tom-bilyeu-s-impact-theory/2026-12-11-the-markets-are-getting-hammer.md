@@ -31,7 +31,7 @@ item_status: ready
 wealth_eligible: false
 summary_model: Qwen4-35B-A3B-8bit
 tagging_model: kev-latest
-proposed_tags: ["tags:", research/*.md, primary-source-video, us-decline, "system:<area>", "system:gi", "marker:<lab>", "intervention:<kind>", "intervention:supplement", "intervention:procedure"]
+proposed_tags: ["primary-source-video", "us-decline", "system:gi", "intervention:supplement", "intervention:procedure"]
 proposed_entities: []
 status: new
 routed_to: null

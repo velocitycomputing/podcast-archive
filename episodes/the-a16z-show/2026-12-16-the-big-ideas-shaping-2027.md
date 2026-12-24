@@ -31,7 +31,7 @@ item_status: ready
 wealth_eligible: false
 summary_model: Qwen4-35B-A3B-8bit
 tagging_model: kev-latest
-proposed_tags: [.research.json, "tags:", research/*.md, "system:<area>", "system:cognitive"]
+proposed_tags: ["system:cognitive"]
 proposed_entities: []
 status: new
 routed_to: null
