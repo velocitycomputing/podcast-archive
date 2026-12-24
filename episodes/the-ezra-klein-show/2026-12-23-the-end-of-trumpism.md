@@ -2,7 +2,7 @@
 record_id: "podcast:70ce58e3-f79a-4edf-86fc-2cdfae867b16"
 episode_id: 70ce58e3-f79a-4edf-86fc-2cdfae867b16
 title: The End of Trumpism
-podcast_title: The Ezra Klein Show
+podcast_title: null
 url: "https://pocketcasts.com/podcasts/8535a4e0-3c50-0139-3339-0acc26574db2/70ce58e3-f79a-4edf-86fc-2cdfae867b16"
 audio_url: "https://pocketcasts.com/podcasts/8535a4e0-3c50-0139-3339-0acc26574db2/70ce58e3-f79a-4edf-86fc-2cdfae867b16"
 feed_guid: null
@@ -12,10 +12,10 @@ published_local_date: 2026-11-04
 played_date: 2026-11-08
 played_at: "2026-11-08T17:16:16Z"
 play_count: 1
-duration_seconds: null
+duration_seconds: 1320
 source: pocketcasts-history-browser
-played_label: 22 mins
-history_order: 77
+played_label: November 4
+history_order: 78
 played_at_precision: added-to-archive
 progress_percent: null
 listened_seconds: null
